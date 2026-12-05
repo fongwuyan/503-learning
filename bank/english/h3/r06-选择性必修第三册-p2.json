@@ -1,0 +1,730 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r06-选择性必修第三册-p2",
+  "title": "选择性必修第三册（2）",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "想强调船员确实到达了岛上，哪一句合适？",
+      "options": [
+        "The crew did reached the island",
+        "Reached did the crew",
+        "The crew does reached",
+        "The crew did reach the island"
+      ],
+      "answer": "D",
+      "analysis": "did reach 强调谓语。",
+      "difficulty": 2,
+      "tags": [
+        "讨论逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "想说如果当时知道就会改变航线，并省略 if，哪一句合适？",
+      "options": [
+        "Had they known, they would have changed course",
+        "Had they known, they changed course",
+        "If had they known, they would have changed",
+        "Known had they, they would changed"
+      ],
+      "answer": "A",
+      "analysis": "Had they known 等于 If they had known。",
+      "difficulty": 2,
+      "tags": [
+        "讨论逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "想说毅力给了他们希望，哪一句合适？",
+      "options": [
+        "Perseverrance gave them hope",
+        "Perseverance gave them hope",
+        "Gave perseverance them",
+        "Persevere gave them hope"
+      ],
+      "answer": "B",
+      "analysis": "gave them hope 说明毅力的作用。",
+      "difficulty": 3,
+      "tags": [
+        "讨论逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "想用强调句强调是勇气而不是运气，哪一句合适？",
+      "options": [
+        "It was courage which kept them going as a cleft",
+        "Courage that it was kept",
+        "It was courage that kept them going",
+        "It was courage what kept"
+      ],
+      "answer": "C",
+      "analysis": "强调用 It was courage that。",
+      "difficulty": 3,
+      "tags": [
+        "讨论逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "Had the crew lost hope, they would not have survived. They did keep a small fire at night. It was perseverance that carried them through the ordeal. 如果船员失去希望，结果会怎样？",
+      "options": [
+        "就不会幸存",
+        "仍然会生火",
+        "毅力会消失",
+        "短文说他们失去了希望"
+      ],
+      "answer": "A",
+      "analysis": "would not have survived 是假设的结果。",
+      "difficulty": 2,
+      "tags": [
+        "读逆境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "Had the crew lost hope, they would not have survived. They did keep a small fire at night. It was perseverance that carried them through the ordeal. 他们夜里确实做了什么？",
+      "options": [
+        "离开了岛",
+        "保持了一小堆火",
+        "放弃了",
+        "没有做事"
+      ],
+      "answer": "B",
+      "analysis": "did keep a small fire 表示确实保持了火。",
+      "difficulty": 2,
+      "tags": [
+        "读逆境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "Had the crew lost hope, they would not have survived. They did keep a small fire at night. It was perseverance that carried them through the ordeal. 作者强调是什么支撑他们度过磨难？",
+      "options": [
+        "运气",
+        "火本身单独",
+        "毅力",
+        "绝望"
+      ],
+      "answer": "C",
+      "analysis": "It was perseverance that carried them。",
+      "difficulty": 3,
+      "tags": [
+        "读逆境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "Had the crew lost hope, they would not have survived. They did keep a small fire at night. It was perseverance that carried them through the ordeal. 哪一句是已经发生的事实？",
+      "options": [
+        "他们失去了希望",
+        "他们没有幸存",
+        "毅力没有起作用",
+        "他们夜里留着火"
+      ],
+      "answer": "D",
+      "analysis": "did keep 是事实。Had the crew lost hope 是假设。",
+      "difficulty": 3,
+      "tags": [
+        "读逆境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "要点：失去希望就不会幸存、夜里确实留了火、毅力支撑他们。哪一句三个要点都有？",
+      "options": [
+        "They kept a fire",
+        "Had they lost hope they would not have survived, they did keep a fire, and it was perseverance that carried them",
+        "Hope matters",
+        "The ordeal was long"
+      ],
+      "answer": "B",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写读后感"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "读后感省略 if，哪一句正确？",
+      "options": [
+        "Were I there, I would have tried tomorrow as now",
+        "If were I there, I would try",
+        "Were I there, I would try to help",
+        "Was I there, I would try"
+      ],
+      "answer": "C",
+      "analysis": "Were I there 等于 If I were there。",
+      "difficulty": 2,
+      "tags": [
+        "写读后感"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为读后感的第一句？",
+      "options": [
+        "The story show courage in adversity",
+        "The story shows courage in adverse",
+        "The story shows courage on adversity",
+        "The story shows courage in adversity"
+      ],
+      "answer": "D",
+      "analysis": "读后感可以先写出主题。",
+      "difficulty": 3,
+      "tags": [
+        "写读后感"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句用 do 强调谓语？",
+      "options": [
+        "I do admire their perseverance",
+        "It is perseverance that I admire",
+        "I admire their perseverance",
+        "Do I admire their perseverance"
+      ],
+      "answer": "A",
+      "analysis": "do admire 是强调谓语。问句 Do I admire 不是强调。",
+      "difficulty": 3,
+      "tags": [
+        "写读后感"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「诗」？",
+      "options": [
+        "rhyme",
+        "verse",
+        "poem",
+        "imagery"
+      ],
+      "answer": "C",
+      "analysis": "poem 的意思是诗。",
+      "difficulty": 2,
+      "tags": [
+        "诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "「rhyme」的中文意思是哪一个？",
+      "options": [
+        "诗",
+        "诗行",
+        "意象",
+        "韵"
+      ],
+      "answer": "D",
+      "analysis": "rhyme 的意思是韵。",
+      "difficulty": 2,
+      "tags": [
+        "诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「诗行」的单词。",
+      "options": [
+        "verse",
+        "poem",
+        "rhyme",
+        "imagery"
+      ],
+      "answer": "A",
+      "analysis": "表示诗行的单词是 verse。",
+      "difficulty": 3,
+      "tags": [
+        "诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「意象」？",
+      "options": [
+        "poem",
+        "imagery",
+        "rhyme",
+        "verse"
+      ],
+      "answer": "B",
+      "analysis": "imagery 的意思是意象。",
+      "difficulty": 3,
+      "tags": [
+        "诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「比喻」？",
+      "options": [
+        "rhythm",
+        "recite",
+        "emotion",
+        "metaphor"
+      ],
+      "answer": "D",
+      "analysis": "metaphor 的意思是比喻。",
+      "difficulty": 2,
+      "tags": [
+        "诗歌赏析"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "「rhythm」的中文意思是哪一个？",
+      "options": [
+        "节奏",
+        "比喻",
+        "朗诵",
+        "情感"
+      ],
+      "answer": "A",
+      "analysis": "rhythm 的意思是节奏。",
+      "difficulty": 2,
+      "tags": [
+        "诗歌赏析"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「朗诵」的单词。",
+      "options": [
+        "metaphor",
+        "recite",
+        "rhythm",
+        "emotion"
+      ],
+      "answer": "B",
+      "analysis": "表示朗诵的单词是 recite。",
+      "difficulty": 3,
+      "tags": [
+        "诗歌赏析"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「情感」？",
+      "options": [
+        "metaphor",
+        "rhythm",
+        "emotion",
+        "recite"
+      ],
+      "answer": "C",
+      "analysis": "emotion 的意思是情感。",
+      "difficulty": 3,
+      "tags": [
+        "诗歌赏析"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "I wanted to recite the poem, and he wanted ___. 横线处填哪一个？",
+      "options": [
+        "to",
+        "to recite the poem again in full",
+        "recite",
+        "/"
+      ],
+      "answer": "A",
+      "analysis": "省略不定式时保留 to。",
+      "difficulty": 2,
+      "tags": [
+        "省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句省略得正确？",
+      "options": [
+        "She can recite, and so he",
+        "She can recite, and so can he",
+        "She can recite, and so can",
+        "She can, and he can recite so"
+      ],
+      "answer": "B",
+      "analysis": "so can he 省略了 recite。",
+      "difficulty": 2,
+      "tags": [
+        "省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "He didn't join the reading, but I wanted him ___. 横线处填哪一个？",
+      "options": [
+        "to join",
+        "join",
+        "to",
+        "joining"
+      ],
+      "answer": "C",
+      "analysis": "wanted him to 可以省去后面的 join，但要留 to。题目只留 to 是完整的省略。",
+      "difficulty": 3,
+      "tags": [
+        "省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句不该把 to 省掉？",
+      "options": [
+        "I can swim and she can too",
+        "He is tired and she is too",
+        "Some stayed and others left",
+        "I asked her to, but she refused"
+      ],
+      "answer": "D",
+      "analysis": "asked her to 的 to 要保留。其余几句省略的是重复的动词或表语，本来就没有 to。",
+      "difficulty": 3,
+      "tags": [
+        "省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "这首诗比那首更难朗诵。哪一句正确？",
+      "options": [
+        "This poem is harder to recite than that one",
+        "This poem is harder to recite than that one is",
+        "This poem is more harder to recite than that",
+        "This poem is harder to recite than recite that one"
+      ],
+      "answer": "B",
+      "analysis": "than that one is 省略了 hard，比较对象是另一首诗。",
+      "difficulty": 2,
+      "tags": [
+        "比较句中的省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "她读得比以前好。哪一句正确？",
+      "options": [
+        "She reads better than before she did the poem",
+        "She reads more better than she did",
+        "She reads better than she did before",
+        "She reads better than did"
+      ],
+      "answer": "C",
+      "analysis": "than she did before 里 did 代替 read。",
+      "difficulty": 2,
+      "tags": [
+        "比较句中的省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的比较对象是清楚的？",
+      "options": [
+        "The rhythm is stronger than the imagery",
+        "Stronger the rhythm is than",
+        "The rhythm is more strong than imagery is it",
+        "The rhythm is stronger than the imagery is"
+      ],
+      "answer": "D",
+      "analysis": "than the imagery is 明确在比较节奏和意象。",
+      "difficulty": 3,
+      "tags": [
+        "比较句中的省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "比较句里省略的主要目的是什么？",
+      "options": [
+        "避免重复已经出现的动词或形容词",
+        "让句子变成倒装疑问",
+        "取消比较对象",
+        "强调虚拟"
+      ],
+      "answer": "A",
+      "analysis": "省略是为了不重复，但比较对象要还在。",
+      "difficulty": 3,
+      "tags": [
+        "比较句中的省略"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "想说自己也想朗诵，并省略重复动词，哪一句合适？",
+      "options": [
+        "She wants to recite, and I want as well",
+        "She wants to recite, and I want to recite to",
+        "She wants to recite, and I want to as well",
+        "Want to I and she recite"
+      ],
+      "answer": "C",
+      "analysis": "I want to 保留 to，省去 recite。",
+      "difficulty": 2,
+      "tags": [
+        "谈论诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "想说这首比那首节奏更强，哪一句合适？",
+      "options": [
+        "This poem has a stronger rhythm than that one",
+        "This poem has more stronger rhythm than that",
+        "Stronger has this poem than does",
+        "This poem has a stronger rhythm than that one does"
+      ],
+      "answer": "D",
+      "analysis": "than that one does 代替 has a strong rhythm。",
+      "difficulty": 2,
+      "tags": [
+        "谈论诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "想说明比喻表达了情感，哪一句合适？",
+      "options": [
+        "The metaphor carries the emotion of the verse",
+        "The metaphor carrie the emotion of the verse",
+        "The metafor carries the emotion of the verse",
+        "The mettaphor carries the emotion of the verse"
+      ],
+      "answer": "A",
+      "analysis": "carries the emotion 用来解释比喻的作用。",
+      "difficulty": 3,
+      "tags": [
+        "谈论诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "朋友背得出，你也背得出，哪一句省略得对？",
+      "options": [
+        "He can recite the verse, and so I",
+        "He can recite the verse, and so can I",
+        "He can recite, and so can",
+        "So can I recite he"
+      ],
+      "answer": "B",
+      "analysis": "so can I 省略 recite the verse。",
+      "difficulty": 3,
+      "tags": [
+        "谈论诗歌"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "The first poem is harder to recite than the second is. Lin wanted to try the long verse, and her friend wanted to as well. Its imagery is quiet, but the rhythm is strong. 哪一首更难朗诵？",
+      "options": [
+        "第二首",
+        "两首一样",
+        "短文没有比较",
+        "第一首"
+      ],
+      "answer": "D",
+      "analysis": "The first poem is harder ... than the second。",
+      "difficulty": 2,
+      "tags": [
+        "读诗歌短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "The first poem is harder to recite than the second is. Lin wanted to try the long verse, and her friend wanted to as well. Its imagery is quiet, but the rhythm is strong. 朋友也想做什么？",
+      "options": [
+        "试一试那首长诗",
+        "放弃朗诵",
+        "改写节奏",
+        "只看意象"
+      ],
+      "answer": "A",
+      "analysis": "wanted to as well 省去的是 try the long verse。",
+      "difficulty": 2,
+      "tags": [
+        "读诗歌短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "The first poem is harder to recite than the second is. Lin wanted to try the long verse, and her friend wanted to as well. Its imagery is quiet, but the rhythm is strong. 意象和节奏分别怎样？",
+      "options": [
+        "都很安静",
+        "意象安静，节奏强",
+        "节奏很弱",
+        "没有意象"
+      ],
+      "answer": "B",
+      "analysis": "imagery is quiet, but the rhythm is strong。",
+      "difficulty": 3,
+      "tags": [
+        "读诗歌短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "The first poem is harder to recite than the second is. Lin wanted to try the long verse, and her friend wanted to as well. Its imagery is quiet, but the rhythm is strong. wanted to 后面省去的是哪一个意思？",
+      "options": [
+        "比第二首难",
+        "节奏很强",
+        "试那首长诗",
+        "没有省略"
+      ],
+      "answer": "C",
+      "analysis": "and her friend wanted to 承接 wanted to try the long verse。",
+      "difficulty": 3,
+      "tags": [
+        "读诗歌短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "要点：第一首更难朗诵、朋友也想试长诗、意象安静但节奏强。哪一句三个要点都有？",
+      "options": [
+        "The first is harder to recite than the second is, her friend wanted to try the long verse too, and the imagery is quiet but the rhythm is strong",
+        "The first poem is hard",
+        "Her friend likes poetry",
+        "Rhythm matters"
+      ],
+      "answer": "A",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写赏析句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "赏析里省略不定式，哪一句正确？",
+      "options": [
+        "I hoped to read it aloud, and she hoped as well",
+        "I hoped to read it aloud, and she hoped to as well",
+        "I hoped to, and she hoped recite",
+        "Hoped to she and I"
+      ],
+      "answer": "B",
+      "analysis": "hoped to 保留 to。",
+      "difficulty": 2,
+      "tags": [
+        "写赏析句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为赏析的第一句？",
+      "options": [
+        "The poem uses quiet imagery and an strong rhythm",
+        "The poem uses quiet immagery and a strong rhythm",
+        "The poem uses quiet imagery and a strong rhythm",
+        "The poem uses quiet imaginary and a strong rhythm"
+      ],
+      "answer": "C",
+      "analysis": "赏析可以先概括意象和节奏。",
+      "difficulty": 3,
+      "tags": [
+        "写赏析句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的比较是清楚的？",
+      "options": [
+        "She recites more clearly than last year she did the poem better",
+        "She recites more clearer than she did",
+        "More clearly she recites than did",
+        "She recites more clearly than she did last year"
+      ],
+      "answer": "D",
+      "analysis": "than she did last year 代替 recited。",
+      "difficulty": 3,
+      "tags": [
+        "写赏析句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第5单元 Poems",
+      "id": "english-h3-r06-选择性必修第三册-p2-040"
+    }
+  ]
+}

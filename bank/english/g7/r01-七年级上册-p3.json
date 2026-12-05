@@ -1,0 +1,874 @@
+{
+  "subject": "english",
+  "grade": "g7",
+  "id": "r01-七年级上册-p3",
+  "title": "七年级上册（3）",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "Lisa lives 5 kilometers from school. She rides her bike. It takes her 15 minutes. 她怎么上学？",
+      "options": [
+        "乘地铁",
+        "骑自行车",
+        "乘火车",
+        "步行"
+      ],
+      "answer": "B",
+      "analysis": "rides her bike 是骑自行车。",
+      "difficulty": 2,
+      "tags": [
+        "读上学方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-001"
+    },
+    {
+      "type": "single",
+      "stem": "Lisa lives 5 kilometers from school. She rides her bike. It takes her 15 minutes. 大约要多久？",
+      "options": [
+        "5 分钟",
+        "50 分钟",
+        "15 分钟",
+        "15 公里"
+      ],
+      "answer": "C",
+      "analysis": "15 minutes 是时间，5 kilometers 是距离。",
+      "difficulty": 2,
+      "tags": [
+        "读上学方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-002"
+    },
+    {
+      "type": "single",
+      "stem": "Tom takes the bus. The bus ride takes about 20 minutes. Tom 乘什么？",
+      "options": [
+        "自行车",
+        "火车",
+        "地铁",
+        "公共汽车"
+      ],
+      "answer": "D",
+      "analysis": "takes the bus。",
+      "difficulty": 3,
+      "tags": [
+        "读上学方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-003"
+    },
+    {
+      "type": "single",
+      "stem": "Tom takes the bus. The bus ride takes about 20 minutes. 哪一句和短文一致？",
+      "options": [
+        "Tom's bus ride is about 20 minutes.",
+        "Tom walks for 20 minutes.",
+        "Tom lives 20 kilometers away.",
+        "Tom rides a bike."
+      ],
+      "answer": "A",
+      "analysis": "takes about 20 minutes 指乘车时间。",
+      "difficulty": 3,
+      "tags": [
+        "读上学方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-004"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「礼堂」？",
+      "options": [
+        "hall",
+        "building",
+        "dining hall",
+        "reading corner"
+      ],
+      "answer": "A",
+      "analysis": "hall 的意思是礼堂。",
+      "difficulty": 2,
+      "tags": [
+        "学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-005"
+    },
+    {
+      "type": "single",
+      "stem": "「building」的中文意思是哪一个？",
+      "options": [
+        "礼堂",
+        "建筑物",
+        "餐厅",
+        "阅读角"
+      ],
+      "answer": "B",
+      "analysis": "building 的意思是建筑物。",
+      "difficulty": 2,
+      "tags": [
+        "学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-006"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「餐厅」的单词。",
+      "options": [
+        "hall",
+        "building",
+        "dining hall",
+        "reading corner"
+      ],
+      "answer": "C",
+      "analysis": "表示餐厅的单词是 dining hall。",
+      "difficulty": 3,
+      "tags": [
+        "学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「阅读角」？",
+      "options": [
+        "hall",
+        "building",
+        "dining hall",
+        "reading corner"
+      ],
+      "answer": "D",
+      "analysis": "reading corner 的意思是阅读角。",
+      "difficulty": 3,
+      "tags": [
+        "学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-008"
+    },
+    {
+      "type": "single",
+      "stem": "学校里有一座礼堂。哪一句正确？",
+      "options": [
+        "There are a hall in the school.",
+        "There is a hall in the school.",
+        "There have a hall in the school.",
+        "There is hall in the school."
+      ],
+      "answer": "B",
+      "analysis": "单数用 There is a hall。",
+      "difficulty": 2,
+      "tags": [
+        "There be 句型"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-009"
+    },
+    {
+      "type": "single",
+      "stem": "教学楼前面有两棵树。哪一句正确？",
+      "options": [
+        "There is two trees in front of the building.",
+        "There are two tree in front of the building.",
+        "There are two trees in front of the building.",
+        "There have two trees in front of the building."
+      ],
+      "answer": "C",
+      "analysis": "复数用 There are，trees 用复数。",
+      "difficulty": 2,
+      "tags": [
+        "There be 句型"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-010"
+    },
+    {
+      "type": "single",
+      "stem": "Is there a dining hall in your school? 肯定回答是哪一句？",
+      "options": [
+        "Yes, there are.",
+        "Yes, it is.",
+        "Yes, there has.",
+        "Yes, there is."
+      ],
+      "answer": "D",
+      "analysis": "Is there 用 Yes, there is 回答。",
+      "difficulty": 3,
+      "tags": [
+        "There be 句型"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的否定句？",
+      "options": [
+        "There isn't a reading corner in this building.",
+        "There aren't a reading corner in this building.",
+        "There not a reading corner in this building.",
+        "There isn't any reading corner are in this building."
+      ],
+      "answer": "A",
+      "analysis": "单数否定用 There isn't a。",
+      "difficulty": 3,
+      "tags": [
+        "There be 句型"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-012"
+    },
+    {
+      "type": "single",
+      "stem": "想问学校里有没有餐厅，哪一句合适？",
+      "options": [
+        "Are there a dining hall in your school?",
+        "Is there dining hall in your school?",
+        "Is there a dining hall in your school?",
+        "Does there a dining hall in your school?"
+      ],
+      "answer": "C",
+      "analysis": "Is there a dining hall。",
+      "difficulty": 2,
+      "tags": [
+        "询问学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-013"
+    },
+    {
+      "type": "single",
+      "stem": "餐厅在教学楼对面，应怎么说？",
+      "options": [
+        "The dining hall is across to the building.",
+        "The dining hall across from the building.",
+        "The dining hall is across from building the.",
+        "The dining hall is across from the building."
+      ],
+      "answer": "D",
+      "analysis": "across from 表示在对面。",
+      "difficulty": 2,
+      "tags": [
+        "询问学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-014"
+    },
+    {
+      "type": "single",
+      "stem": "Where is the reading corner? 这句在问什么？",
+      "options": [
+        "阅读角在哪里",
+        "阅读角多少钱",
+        "阅读角是谁的",
+        "阅读角几点开门，这句没问时间"
+      ],
+      "answer": "A",
+      "analysis": "Where 问位置。",
+      "difficulty": 3,
+      "tags": [
+        "询问学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-015"
+    },
+    {
+      "type": "single",
+      "stem": "想说礼堂在餐厅旁边，哪一句合适？",
+      "options": [
+        "The hall is next the dining hall.",
+        "The hall is next to the dining hall.",
+        "The hall next to the dining hall.",
+        "The hall are next to the dining hall."
+      ],
+      "answer": "B",
+      "analysis": "next to 表示在旁边。",
+      "difficulty": 3,
+      "tags": [
+        "询问学校场所"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-016"
+    },
+    {
+      "type": "single",
+      "stem": "Our hall is in front of the building. The dining hall is across from the hall. The reading corner is next to the library. 礼堂在哪里？",
+      "options": [
+        "在餐厅里面",
+        "在图书馆对面",
+        "在阅读角里面",
+        "在教学楼前面"
+      ],
+      "answer": "D",
+      "analysis": "in front of the building。",
+      "difficulty": 2,
+      "tags": [
+        "读学校位置"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-017"
+    },
+    {
+      "type": "single",
+      "stem": "Our hall is in front of the building. The dining hall is across from the hall. The reading corner is next to the library. 餐厅在礼堂的哪一边？",
+      "options": [
+        "在对面",
+        "在前面",
+        "在里面",
+        "在楼上"
+      ],
+      "answer": "A",
+      "analysis": "across from the hall。",
+      "difficulty": 2,
+      "tags": [
+        "读学校位置"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-018"
+    },
+    {
+      "type": "single",
+      "stem": "Our hall is in front of the building. The dining hall is across from the hall. The reading corner is next to the library. 阅读角在哪里？",
+      "options": [
+        "在礼堂里面",
+        "在图书馆旁边",
+        "在餐厅对面",
+        "在教学楼后面"
+      ],
+      "answer": "B",
+      "analysis": "next to the library。",
+      "difficulty": 3,
+      "tags": [
+        "读学校位置"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-019"
+    },
+    {
+      "type": "single",
+      "stem": "Our hall is in front of the building. The dining hall is across from the hall. The reading corner is next to the library. 哪一句和短文一致？",
+      "options": [
+        "The hall is across from the building.",
+        "The reading corner is in the hall.",
+        "The dining hall is across from the hall.",
+        "The library is in front of the hall."
+      ],
+      "answer": "C",
+      "analysis": "餐厅在礼堂对面。礼堂在教学楼前面，不是在对面。",
+      "difficulty": 3,
+      "tags": [
+        "读学校位置"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-p3-020"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「英俊的」？",
+      "options": [
+        "handsome",
+        "tall",
+        "short",
+        "hair"
+      ],
+      "answer": "A",
+      "analysis": "handsome 的意思是英俊的。",
+      "difficulty": 2,
+      "tags": [
+        "外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-021"
+    },
+    {
+      "type": "single",
+      "stem": "「tall」的中文意思是哪一个？",
+      "options": [
+        "英俊的",
+        "高的",
+        "矮的",
+        "头发"
+      ],
+      "answer": "B",
+      "analysis": "tall 的意思是高的。",
+      "difficulty": 2,
+      "tags": [
+        "外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-022"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「矮的」的单词。",
+      "options": [
+        "handsome",
+        "tall",
+        "short",
+        "hair"
+      ],
+      "answer": "C",
+      "analysis": "表示矮的的单词是 short。",
+      "difficulty": 3,
+      "tags": [
+        "外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「头发」？",
+      "options": [
+        "handsome",
+        "tall",
+        "short",
+        "hair"
+      ],
+      "answer": "D",
+      "analysis": "hair 的意思是头发。",
+      "difficulty": 3,
+      "tags": [
+        "外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-024"
+    },
+    {
+      "type": "single",
+      "stem": "他很英俊。哪一句正确？",
+      "options": [
+        "He has handsome.",
+        "He is handsome.",
+        "He is a handsome.",
+        "He wears handsome."
+      ],
+      "answer": "B",
+      "analysis": "英俊用 be 加形容词。",
+      "difficulty": 2,
+      "tags": [
+        "描述外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-025"
+    },
+    {
+      "type": "single",
+      "stem": "她留着长发。哪一句正确？",
+      "options": [
+        "She is long hair.",
+        "She has long hairs.",
+        "She has long hair.",
+        "She is has long hair."
+      ],
+      "answer": "C",
+      "analysis": "有某种头发用 has，hair 通常不可数。",
+      "difficulty": 2,
+      "tags": [
+        "描述外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-026"
+    },
+    {
+      "type": "single",
+      "stem": "我爷爷又高又英俊。哪一句正确？",
+      "options": [
+        "My grandfather has tall and handsome.",
+        "My grandfather is tall and handsome hair.",
+        "My grandfather are tall and handsome.",
+        "My grandfather is tall and handsome."
+      ],
+      "answer": "D",
+      "analysis": "高和英俊都用 is，不用 has。",
+      "difficulty": 3,
+      "tags": [
+        "描述外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-027"
+    },
+    {
+      "type": "single",
+      "stem": "What does he look like? 这句在问什么？",
+      "options": [
+        "他长什么样",
+        "他喜欢什么",
+        "他看起来在看书",
+        "他来自哪里"
+      ],
+      "answer": "A",
+      "analysis": "look like 问外貌，不是问喜好。",
+      "difficulty": 3,
+      "tags": [
+        "描述外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-028"
+    },
+    {
+      "type": "single",
+      "stem": "想问你哥哥长什么样，哪一句合适？",
+      "options": [
+        "What does your brother like?",
+        "What is your brother look like?",
+        "What does your brother look like?",
+        "How does your brother look like?"
+      ],
+      "answer": "C",
+      "analysis": "问外貌用 What does ... look like。What does he like 是问喜好。",
+      "difficulty": 2,
+      "tags": [
+        "询问长什么样"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-029"
+    },
+    {
+      "type": "single",
+      "stem": "她个子矮，应怎么说？",
+      "options": [
+        "She has short.",
+        "She is a short.",
+        "She wears short.",
+        "She is short."
+      ],
+      "answer": "D",
+      "analysis": "矮用 is short。",
+      "difficulty": 2,
+      "tags": [
+        "询问长什么样"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-030"
+    },
+    {
+      "type": "single",
+      "stem": "He has short grey hair. 这句话的意思是什么？",
+      "options": [
+        "他留着花白的短发",
+        "他很高",
+        "他很英俊所以头发长",
+        "他戴着帽子"
+      ],
+      "answer": "A",
+      "analysis": "short grey hair 是花白短发。",
+      "difficulty": 3,
+      "tags": [
+        "询问长什么样"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-031"
+    },
+    {
+      "type": "single",
+      "stem": "想说那个男孩又高又英俊，哪一句合适？",
+      "options": [
+        "The boy has tall and handsome.",
+        "The boy is tall and handsome.",
+        "The boy is tall and handsome hair.",
+        "The boy are tall and handsome."
+      ],
+      "answer": "B",
+      "analysis": "is 加两个形容词。",
+      "difficulty": 3,
+      "tags": [
+        "询问长什么样"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-032"
+    },
+    {
+      "type": "single",
+      "stem": "This is my family. My grandfather is tall and handsome. He has short grey hair. My sister is short. She has long brown hair. 爷爷高吗？",
+      "options": [
+        "矮",
+        "和姐姐一样矮",
+        "短文没说",
+        "高"
+      ],
+      "answer": "D",
+      "analysis": "My grandfather is tall。",
+      "difficulty": 2,
+      "tags": [
+        "读人物外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-033"
+    },
+    {
+      "type": "single",
+      "stem": "This is my family. My grandfather is tall and handsome. He has short grey hair. My sister is short. She has long brown hair. 姐姐的头发是什么样的？",
+      "options": [
+        "长的棕色头发",
+        "花白短发",
+        "短的黑发",
+        "没有头发"
+      ],
+      "answer": "A",
+      "analysis": "long brown hair。",
+      "difficulty": 2,
+      "tags": [
+        "读人物外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-034"
+    },
+    {
+      "type": "single",
+      "stem": "This is my family. My grandfather is tall and handsome. He has short grey hair. My sister is short. She has long brown hair. 爷爷的头发是什么样的？",
+      "options": [
+        "棕色长发",
+        "花白的短发",
+        "金色卷发",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "short grey hair。",
+      "difficulty": 3,
+      "tags": [
+        "读人物外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-035"
+    },
+    {
+      "type": "single",
+      "stem": "This is my family. My grandfather is tall and handsome. He has short grey hair. My sister is short. She has long brown hair. 哪一句和短文一致？",
+      "options": [
+        "My sister is tall.",
+        "Grandfather has long hair.",
+        "My sister is short.",
+        "My sister is handsome in this text."
+      ],
+      "answer": "C",
+      "analysis": "姐姐个子矮。爷爷高，而且头发短。",
+      "difficulty": 3,
+      "tags": [
+        "读人物外貌"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-036"
+    },
+    {
+      "type": "single",
+      "stem": "an apple 里，哪个音可以和后面的元音连读？",
+      "options": [
+        "a 和 n 拆开重读",
+        "两个词都要停顿",
+        "只连读 pple",
+        "n 和 a"
+      ],
+      "answer": "D",
+      "analysis": "an 以辅音 n 结尾，apple 以元音开头，n 可以连到后面。",
+      "difficulty": 2,
+      "tags": [
+        "辅音与元音连读"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-037"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个短语适合把前一个词的辅音连到后一个词？",
+      "options": [
+        "look at",
+        "big dog",
+        "stop class",
+        "good time"
+      ],
+      "answer": "A",
+      "analysis": "look 以辅音结尾，at 以元音开头。其余短语是辅音接辅音。",
+      "difficulty": 2,
+      "tags": [
+        "辅音与元音连读"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-038"
+    },
+    {
+      "type": "single",
+      "stem": "not at all 连读时，主要连在哪里？",
+      "options": [
+        "n 和 o 之间",
+        "t 和 a 之间",
+        "ll 后面再加一个词",
+        "三个词各自停住"
+      ],
+      "answer": "B",
+      "analysis": "at 的 t 和 all 的 a 可以连读。",
+      "difficulty": 3,
+      "tags": [
+        "辅音与元音连读"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪一种情况通常可以连读？",
+      "options": [
+        "两个单词都以辅音结尾",
+        "句号后面必须连读",
+        "辅音结尾，后面单词以元音开头",
+        "每个音节都重读"
+      ],
+      "answer": "C",
+      "analysis": "连读常见于辅音加元音。",
+      "difficulty": 3,
+      "tags": [
+        "辅音与元音连读"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-040"
+    },
+    {
+      "type": "single",
+      "stem": "sit down 里，哪一个音常常不完全发出来？",
+      "options": [
+        "sit 里的 t",
+        "down 里的 n",
+        "sit 里的 s",
+        "down 里的 d"
+      ],
+      "answer": "A",
+      "analysis": "t 后面紧接爆破音 d，t 通常不完全爆破。",
+      "difficulty": 2,
+      "tags": [
+        "不完全爆破"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-041"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个短语有不完全爆破？",
+      "options": [
+        "my apple",
+        "good time",
+        "to a park",
+        "an old man"
+      ],
+      "answer": "B",
+      "analysis": "good 的 d 和 time 的 t 都是爆破音，相邻时前一个不完全爆破。",
+      "difficulty": 2,
+      "tags": [
+        "不完全爆破"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-042"
+    },
+    {
+      "type": "single",
+      "stem": "big kite 里，不完全爆破发生在哪里？",
+      "options": [
+        "b 和 i 之间",
+        "k 和 i 之间",
+        "g 和 k 之间",
+        "词尾 e 后面"
+      ],
+      "answer": "C",
+      "analysis": "big 的 g 和 kite 的 k 是相邻爆破音。",
+      "difficulty": 3,
+      "tags": [
+        "不完全爆破"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-043"
+    },
+    {
+      "type": "single",
+      "stem": "不完全爆破通常出现在什么时候？",
+      "options": [
+        "元音后面是句号",
+        "单词只有一个音节",
+        "句末用升调",
+        "两个爆破音挨在一起"
+      ],
+      "answer": "D",
+      "analysis": "前一个爆破音受后一个爆破音影响，常常听不全。",
+      "difficulty": 3,
+      "tags": [
+        "不完全爆破"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p3-044"
+    },
+    {
+      "type": "single",
+      "stem": "This is ____ bike. 这是 Lucy 的自行车。",
+      "options": [
+        "Lucy's",
+        "Lucys",
+        "Lucy",
+        "Lucys'"
+      ],
+      "answer": "A",
+      "analysis": "单个人名后加 's。",
+      "difficulty": 2,
+      "tags": [
+        "名词所有格 's"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-045"
+    },
+    {
+      "type": "single",
+      "stem": "「我父母的房间」正确写法是？",
+      "options": [
+        "my parents's room",
+        "my parents room's",
+        "my parent's room",
+        "my parents' room"
+      ],
+      "answer": "D",
+      "analysis": "以 s 结尾的复数名词只加 '。",
+      "difficulty": 2,
+      "tags": [
+        "名词所有格 's"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-046"
+    },
+    {
+      "type": "single",
+      "stem": "Jack's sister is 12. 句中 's 表示？",
+      "options": [
+        "所属关系「的」",
+        "复数",
+        "is 的缩写",
+        "has 的缩写"
+      ],
+      "answer": "A",
+      "analysis": "Jack's sister 是杰克的姐姐。",
+      "difficulty": 3,
+      "tags": [
+        "名词所有格 's"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-047"
+    },
+    {
+      "type": "single",
+      "stem": "Lily and Lucy's room 表示？",
+      "options": [
+        "两人共有的一个房间",
+        "Lucy 不在房间",
+        "Lily 一人的房间",
+        "两人各自的房间"
+      ],
+      "answer": "A",
+      "analysis": "共有只在最后一个名词后加 's。",
+      "difficulty": 3,
+      "tags": [
+        "名词所有格 's"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-p3-048"
+    }
+  ]
+}

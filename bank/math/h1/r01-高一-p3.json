@@ -1,0 +1,1390 @@
+{
+  "subject": "math",
+  "grade": "h1",
+  "id": "r01-高一-p3",
+  "title": "高一（3）",
+  "origin": "taxonomy-senior-high-math",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "fill",
+      "stem": "某种细菌每小时数量变为原来的 2 倍，开始有 100 个。3 小时后有多少个？",
+      "answer": "800",
+      "analysis": "指数模型 100×2³=800。",
+      "difficulty": 2,
+      "tags": [
+        "选择函数模型"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-001"
+    },
+    {
+      "type": "fill",
+      "stem": "匀速行驶 s=40t。3 小时的路程是多少？",
+      "answer": "120",
+      "analysis": "一次模型，40×3=120。",
+      "difficulty": 2,
+      "tags": [
+        "选择函数模型"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-002"
+    },
+    {
+      "type": "fill",
+      "stem": "正方形边长每增加 1，面积按平方增加。边长从 0 增到 6 时面积是多少？",
+      "answer": "36",
+      "analysis": "面积模型 s=x²，x=6 时面积 36。",
+      "difficulty": 3,
+      "tags": [
+        "选择函数模型"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-003"
+    },
+    {
+      "type": "single",
+      "stem": "数量每经过相同时间就乘同一个大于 1 的常数，更适合？",
+      "options": [
+        "一次函数模型",
+        "反比例函数模型",
+        "常数函数模型",
+        "指数函数模型"
+      ],
+      "answer": "D",
+      "analysis": "成倍增长是指数变化，不是每次加同一个数。",
+      "difficulty": 3,
+      "tags": [
+        "选择函数模型"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-004"
+    },
+    {
+      "type": "fill",
+      "stem": "按模型 P=20+3t，t=10 时的值是多少？",
+      "answer": "50",
+      "analysis": "20+30=50。",
+      "difficulty": 2,
+      "tags": [
+        "函数模型的拟合与预测"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-005"
+    },
+    {
+      "type": "fill",
+      "stem": "按模型 N=5·2^t，t=4 时的值是多少？",
+      "answer": "80",
+      "analysis": "5×16=80。",
+      "difficulty": 2,
+      "tags": [
+        "函数模型的拟合与预测"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-006"
+    },
+    {
+      "type": "fill",
+      "stem": "模型 y=100−8t 在 t=5 时的值是多少？",
+      "answer": "60",
+      "analysis": "100−40=60。",
+      "difficulty": 3,
+      "tags": [
+        "函数模型的拟合与预测"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-007"
+    },
+    {
+      "type": "single",
+      "stem": "用函数模型预测之后，还应该？",
+      "options": [
+        "用新的实际数据检验模型是否合适",
+        "把计算结果当成绝对事实",
+        "改掉所有不符合的数据",
+        "不再收集数据"
+      ],
+      "answer": "A",
+      "analysis": "模型是近似。预测要接受检验，不合适就修改模型。",
+      "difficulty": 3,
+      "tags": [
+        "函数模型的拟合与预测"
+      ],
+      "source": "教材同步 · 高一 第四章 指数函数与对数函数 4.5",
+      "id": "math-h1-r01-高一-p3-008"
+    },
+    {
+      "type": "single",
+      "stem": "数学建模的合理顺序是？",
+      "options": [
+        "先写结论再找问题",
+        "只收集数据不必建立模型",
+        "提出问题，收集数据，建立模型，求解并检验",
+        "检验失败就停止、不能修改模型"
+      ],
+      "answer": "C",
+      "analysis": "建模是一个来回修正的过程，检验之后还可以修改模型。",
+      "difficulty": 2,
+      "tags": [
+        "数学建模的过程"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-009"
+    },
+    {
+      "type": "fill",
+      "stem": "某建模小组记录了 4 组数据。若还缺少「检验」这一步，已完成的步骤数按「提问、收集、建模、求解」算是多少？",
+      "answer": "4",
+      "analysis": "题中列出的四步已经做了，但还没有检验，所以已完成 4 步、并未结束。",
+      "difficulty": 2,
+      "tags": [
+        "数学建模的过程"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-010"
+    },
+    {
+      "type": "single",
+      "stem": "建立函数模型之后，计算结果和实测差很多，应该？",
+      "options": [
+        "回到假设或模型，修改后再检验",
+        "改实测数据去迎合模型",
+        "宣布问题无解",
+        "把差忽略不计"
+      ],
+      "answer": "A",
+      "analysis": "偏差大说明模型或假设不合适，要修改而不是改数据。",
+      "difficulty": 3,
+      "tags": [
+        "数学建模的过程"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-011"
+    },
+    {
+      "type": "single",
+      "stem": "数学建模活动的结果主要是？",
+      "options": [
+        "一个没有单位的算式",
+        "一个经过检验的模型和它的适用范围",
+        "只是一张没有解释的表格",
+        "必须是精确相等的定理"
+      ],
+      "answer": "B",
+      "analysis": "模型回答实际问题，要说明假设和适用边界。",
+      "difficulty": 3,
+      "tags": [
+        "数学建模的过程"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-012"
+    },
+    {
+      "type": "fill",
+      "stem": "水位每小时上升 3 厘米，开始时 20 厘米。4 小时后按一次模型是多少厘米？",
+      "answer": "32",
+      "analysis": "每次加同一个数，用 y=20+3t，t=4 时是 32。",
+      "difficulty": 2,
+      "tags": [
+        "用函数模型解决实际问题"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-013"
+    },
+    {
+      "type": "fill",
+      "stem": "某种藻类每天变为原来的 2 倍，开始 6 单位。3 天后按指数模型是多少？",
+      "answer": "48",
+      "analysis": "每次乘 2，用 6×2^t，t=3 时是 48。",
+      "difficulty": 2,
+      "tags": [
+        "用函数模型解决实际问题"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-014"
+    },
+    {
+      "type": "fill",
+      "stem": "模型 y=20+3t 与实测在 t=2 时的值相同。这个共同值是多少？",
+      "answer": "26",
+      "analysis": "20+6=26。相符只说明这一点拟合，不代表以后都准确。",
+      "difficulty": 3,
+      "tags": [
+        "用函数模型解决实际问题"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-015"
+    },
+    {
+      "type": "single",
+      "stem": "数据大约每次增加同一个数，应优先尝试？",
+      "options": [
+        "指数函数模型",
+        "对数函数模型",
+        "一次函数模型",
+        "常数函数"
+      ],
+      "answer": "C",
+      "analysis": "固定增量是线性变化。固定倍数才优先考虑指数模型。",
+      "difficulty": 3,
+      "tags": [
+        "用函数模型解决实际问题"
+      ],
+      "source": "教材同步 · 高一 数学建模 建立函数模型",
+      "id": "math-h1-r01-高一-p3-016"
+    },
+    {
+      "type": "single",
+      "stem": "按逆时针方向旋转形成的角是？",
+      "options": [
+        "正角",
+        "负角",
+        "零角",
+        "直角"
+      ],
+      "answer": "A",
+      "analysis": "本图谱按教材约定：逆时针为正角，顺时针为负角。",
+      "difficulty": 2,
+      "tags": [
+        "任意角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-017"
+    },
+    {
+      "type": "fill",
+      "stem": "30° 再逆时针旋转一周，得到的角度数是多少？",
+      "answer": "390",
+      "analysis": "一周是 360°，30+360=390。",
+      "difficulty": 2,
+      "tags": [
+        "任意角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-018"
+    },
+    {
+      "type": "fill",
+      "stem": "30° 再顺时针旋转一周，得到的角度数是多少？",
+      "answer": "-330",
+      "analysis": "顺时针为负，30−360=−330。",
+      "difficulty": 3,
+      "tags": [
+        "任意角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-019"
+    },
+    {
+      "type": "single",
+      "stem": "任意角与 0° 到 360° 内的角相比？",
+      "options": [
+        "只能是锐角",
+        "不能超过 180°",
+        "不能是 0°",
+        "还可以是负角或超过一周的角"
+      ],
+      "answer": "D",
+      "analysis": "任意角把旋转继续下去，不限制在一周以内。",
+      "difficulty": 3,
+      "tags": [
+        "任意角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-020"
+    },
+    {
+      "type": "fill",
+      "stem": "与 400° 终边相同、且在 0° 到 360° 之间的角是多少度？",
+      "answer": "40",
+      "analysis": "400−360=40，两者相差一整周。",
+      "difficulty": 2,
+      "tags": [
+        "终边相同的角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-021"
+    },
+    {
+      "type": "fill",
+      "stem": "与 60° 终边相同的角 −300°，两者相差多少度？",
+      "answer": "360",
+      "analysis": "60−(−300)=360，正好相差一周。",
+      "difficulty": 2,
+      "tags": [
+        "终边相同的角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-022"
+    },
+    {
+      "type": "single",
+      "stem": "终边相同的两个角相差？",
+      "options": [
+        "180° 的整数倍",
+        "90°",
+        "必须相等",
+        "360° 的整数倍"
+      ],
+      "answer": "D",
+      "analysis": "多转或少转若干整周，终边回到同一位置。",
+      "difficulty": 3,
+      "tags": [
+        "终边相同的角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-023"
+    },
+    {
+      "type": "fill",
+      "stem": "−20° 加上多少度后，落在 0° 到 360° 内并与它终边相同？",
+      "answer": "360",
+      "analysis": "−20+360=340，加的是一周。",
+      "difficulty": 3,
+      "tags": [
+        "终边相同的角"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-024"
+    },
+    {
+      "type": "fill",
+      "stem": "π 弧度等于多少度？",
+      "answer": "180",
+      "analysis": "按照换算，π 弧度是 180°。",
+      "difficulty": 2,
+      "tags": [
+        "弧度制"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-025"
+    },
+    {
+      "type": "fill",
+      "stem": "半径等于弧长时，圆心角是多少弧度？",
+      "answer": "1",
+      "analysis": "弧度等于弧长除以半径。两者相等时，圆心角是 1 弧度。",
+      "difficulty": 2,
+      "tags": [
+        "弧度制"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-026"
+    },
+    {
+      "type": "single",
+      "stem": "弧度制用什么来度量角？",
+      "options": [
+        "弧长与半径的比",
+        "弧长与直径的和",
+        "角度数本身",
+        "扇形面积"
+      ],
+      "answer": "A",
+      "analysis": "θ=l/r，这个比是不名数，单位记为弧度。",
+      "difficulty": 3,
+      "tags": [
+        "弧度制"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-027"
+    },
+    {
+      "type": "fill",
+      "stem": "2π 弧度等于多少度？",
+      "answer": "360",
+      "analysis": "两周的一半是一周，2π 弧度等于 360°。",
+      "difficulty": 3,
+      "tags": [
+        "弧度制"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-028"
+    },
+    {
+      "type": "fill",
+      "stem": "π/6 弧度等于多少度？",
+      "answer": "30",
+      "analysis": "180°/6=30°。",
+      "difficulty": 2,
+      "tags": [
+        "角度与弧度的换算"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-029"
+    },
+    {
+      "type": "fill",
+      "stem": "90° 等于多少个 π 弧度？只写 π 前面的系数。",
+      "answer": "1/2",
+      "analysis": "90/180=1/2，即 π/2 弧度。",
+      "difficulty": 2,
+      "tags": [
+        "角度与弧度的换算"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-030"
+    },
+    {
+      "type": "fill",
+      "stem": "π/2 弧度等于多少度？",
+      "answer": "90",
+      "analysis": "π/2 弧度是 90°。",
+      "difficulty": 3,
+      "tags": [
+        "角度与弧度的换算"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-031"
+    },
+    {
+      "type": "single",
+      "stem": "30° 等于多少弧度？",
+      "options": [
+        "π/3",
+        "π/4",
+        "π/6",
+        "π/2"
+      ],
+      "answer": "C",
+      "analysis": "30° 是 180° 的 1/6，所以是 π/6。",
+      "difficulty": 3,
+      "tags": [
+        "角度与弧度的换算"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-032"
+    },
+    {
+      "type": "fill",
+      "stem": "半径为 5、圆心角为 2 弧度，弧长是多少？",
+      "answer": "10",
+      "analysis": "弧度制下弧长 = 半径 × 圆心角，5×2=10。",
+      "difficulty": 2,
+      "tags": [
+        "弧长公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-033"
+    },
+    {
+      "type": "fill",
+      "stem": "半径为 4、弧长为 8，圆心角是多少弧度？",
+      "answer": "2",
+      "analysis": "圆心角 = 弧长 / 半径 = 2。",
+      "difficulty": 2,
+      "tags": [
+        "弧长公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-034"
+    },
+    {
+      "type": "fill",
+      "stem": "半径为 3、圆心角为 1 弧度，弧长是多少？",
+      "answer": "3",
+      "analysis": "弧长等于半径 3。",
+      "difficulty": 3,
+      "tags": [
+        "弧长公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-035"
+    },
+    {
+      "type": "single",
+      "stem": "公式 l=|α|r 里的 α 必须用？",
+      "options": [
+        "角度",
+        "百分数",
+        "弧长本身",
+        "弧度"
+      ],
+      "answer": "D",
+      "analysis": "这个公式只在 α 用弧度时成立。用角度要先换算。",
+      "difficulty": 3,
+      "tags": [
+        "弧长公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.1",
+      "id": "math-h1-r01-高一-p3-036"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin90°。",
+      "answer": "1",
+      "analysis": "终边在 y 轴正方向，单位圆交点是 (0，1)，正弦是 1。",
+      "difficulty": 2,
+      "tags": [
+        "三角函数的定义"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-037"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin30°。",
+      "answer": "1/2",
+      "analysis": "sin30°=1/2。",
+      "difficulty": 2,
+      "tags": [
+        "三角函数的定义"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-038"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos0°。",
+      "answer": "1",
+      "analysis": "终边在 x 轴正方向，交点是 (1，0)，余弦是 1。",
+      "difficulty": 3,
+      "tags": [
+        "三角函数的定义"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-039"
+    },
+    {
+      "type": "single",
+      "stem": "单位圆上，正弦对应该点的？",
+      "options": [
+        "纵坐标",
+        "横坐标",
+        "到原点的距离",
+        "圆心角的度数"
+      ],
+      "answer": "A",
+      "analysis": "余弦是横坐标，正弦是纵坐标。单位圆上这点到原点的距离是 1。",
+      "difficulty": 3,
+      "tags": [
+        "三角函数的定义"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-040"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin180°。",
+      "answer": "0",
+      "analysis": "终边在 x 轴负方向，交点 (−1，0)，正弦是 0。",
+      "difficulty": 2,
+      "tags": [
+        "三角函数的符号"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-041"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos180°。",
+      "answer": "-1",
+      "analysis": "交点的横坐标是 −1。",
+      "difficulty": 2,
+      "tags": [
+        "三角函数的符号"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-042"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin270°。",
+      "answer": "-1",
+      "analysis": "终边在 y 轴负方向，纵坐标是 −1。",
+      "difficulty": 3,
+      "tags": [
+        "三角函数的符号"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-043"
+    },
+    {
+      "type": "single",
+      "stem": "第二象限内，正弦和余弦的符号是？",
+      "options": [
+        "都为正",
+        "正弦为正，余弦为负",
+        "正弦为负，余弦为正",
+        "都为负"
+      ],
+      "answer": "B",
+      "analysis": "第二象限的点横坐标为负、纵坐标为正。",
+      "difficulty": 3,
+      "tags": [
+        "三角函数的符号"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-044"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 sin²30°+cos²30°。",
+      "answer": "1",
+      "analysis": "同角的正弦平方与余弦平方之和恒为 1。",
+      "difficulty": 2,
+      "tags": [
+        "同角三角函数关系"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-045"
+    },
+    {
+      "type": "fill",
+      "stem": "sinθ=3/5，求 25cos²θ。",
+      "answer": "16",
+      "analysis": "cos²θ=1−(3/5)²=1−9/25=16/25，所以 25cos²θ=16。",
+      "difficulty": 2,
+      "tags": [
+        "同角三角函数关系"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-046"
+    },
+    {
+      "type": "fill",
+      "stem": "cosθ=0 时，sin²θ 是多少？",
+      "answer": "1",
+      "analysis": "由平方和为 1，sin²θ=1。",
+      "difficulty": 3,
+      "tags": [
+        "同角三角函数关系"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-047"
+    },
+    {
+      "type": "single",
+      "stem": "sin²θ+cos²θ 恒等于？",
+      "options": [
+        "0",
+        "θ",
+        "1",
+        "2"
+      ],
+      "answer": "C",
+      "analysis": "这是同角三角函数的基本关系，对使式子有意义的角都成立。",
+      "difficulty": 3,
+      "tags": [
+        "同角三角函数关系"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-048"
+    },
+    {
+      "type": "fill",
+      "stem": "θ 为锐角，sinθ=1/2。求 2sinθ。",
+      "answer": "1",
+      "analysis": "2×1/2=1。",
+      "difficulty": 2,
+      "tags": [
+        "由一个三角函数求其他值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-049"
+    },
+    {
+      "type": "fill",
+      "stem": "求 tan45°。",
+      "answer": "1",
+      "analysis": "45° 时正弦和余弦相等，正切是 1。",
+      "difficulty": 2,
+      "tags": [
+        "由一个三角函数求其他值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-050"
+    },
+    {
+      "type": "fill",
+      "stem": "θ 在 0° 到 90° 之间（含端点），且 cosθ=1。求 sinθ。",
+      "answer": "0",
+      "analysis": "在这个范围内 cosθ=1 只有 θ=0°，正弦是 0。",
+      "difficulty": 3,
+      "tags": [
+        "由一个三角函数求其他值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-051"
+    },
+    {
+      "type": "single",
+      "stem": "已知 sinθ=1/2，且 θ 在第二象限。cosθ 的符号是？",
+      "options": [
+        "正",
+        "零",
+        "可正可负",
+        "负"
+      ],
+      "answer": "D",
+      "analysis": "第二象限余弦为负。余弦的绝对值由平方关系决定，符号由象限决定。",
+      "difficulty": 3,
+      "tags": [
+        "由一个三角函数求其他值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.2",
+      "id": "math-h1-r01-高一-p3-052"
+    },
+    {
+      "type": "single",
+      "stem": "sin(180°−α) 等于？",
+      "options": [
+        "−sinα",
+        "sinα",
+        "cosα",
+        "−cosα"
+      ],
+      "answer": "B",
+      "analysis": "180°−α 与 α 的正弦相等。",
+      "difficulty": 2,
+      "tags": [
+        "诱导公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-053"
+    },
+    {
+      "type": "single",
+      "stem": "cos(180°−α) 等于？",
+      "options": [
+        "cosα",
+        "sinα",
+        "−cosα",
+        "−sinα"
+      ],
+      "answer": "C",
+      "analysis": "落到第二象限时，余弦变号。",
+      "difficulty": 2,
+      "tags": [
+        "诱导公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-054"
+    },
+    {
+      "type": "fill",
+      "stem": "用诱导公式，sin150° 等于 sin 多少度？只写这个锐角的度数。",
+      "answer": "30",
+      "analysis": "sin(180°−30°)=sin30°，对应的锐角是 30°。",
+      "difficulty": 3,
+      "tags": [
+        "诱导公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-055"
+    },
+    {
+      "type": "single",
+      "stem": "诱导公式的作用主要是？",
+      "options": [
+        "把任意角的三角函数化为锐角三角函数",
+        "只用来求 90°",
+        "代替弧度制",
+        "只能用于正切"
+      ],
+      "answer": "A",
+      "analysis": "公式把角变到 0° 到 90°，再使用特殊角的值。",
+      "difficulty": 3,
+      "tags": [
+        "诱导公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-056"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin150°。",
+      "answer": "1/2",
+      "analysis": "sin(180°−30°)=sin30°=1/2。",
+      "difficulty": 2,
+      "tags": [
+        "用诱导公式求值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-057"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos120°。",
+      "answer": "-1/2",
+      "analysis": "cos(180°−60°)=−cos60°=−1/2。",
+      "difficulty": 2,
+      "tags": [
+        "用诱导公式求值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-058"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin210°。",
+      "answer": "-1/2",
+      "analysis": "sin(180°+30°)=−sin30°=−1/2。",
+      "difficulty": 3,
+      "tags": [
+        "用诱导公式求值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-059"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos360°。",
+      "answer": "1",
+      "analysis": "与 0° 终边相同，余弦是 1。",
+      "difficulty": 3,
+      "tags": [
+        "用诱导公式求值"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.3",
+      "id": "math-h1-r01-高一-p3-060"
+    },
+    {
+      "type": "fill",
+      "stem": "y=sin x 的最大值是多少？",
+      "answer": "1",
+      "analysis": "正弦的最大值为 1。",
+      "difficulty": 2,
+      "tags": [
+        "正弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-061"
+    },
+    {
+      "type": "fill",
+      "stem": "y=sin x 的最小值是多少？",
+      "answer": "-1",
+      "analysis": "正弦的最小值为 −1。",
+      "difficulty": 2,
+      "tags": [
+        "正弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-062"
+    },
+    {
+      "type": "fill",
+      "stem": "y=sin x（x 为弧度）的最小正周期除以 π，结果是多少？",
+      "answer": "2",
+      "analysis": "最小正周期是 2π，除以 π 得 2。",
+      "difficulty": 3,
+      "tags": [
+        "正弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-063"
+    },
+    {
+      "type": "single",
+      "stem": "y=sin x 的定义域是？",
+      "options": [
+        "全体正数",
+        "不等于 π/2 的实数",
+        "全体实数",
+        "0 到 π"
+      ],
+      "answer": "C",
+      "analysis": "任意实数都有正弦。正切才在 π/2 等处没有定义。",
+      "difficulty": 3,
+      "tags": [
+        "正弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-064"
+    },
+    {
+      "type": "single",
+      "stem": "y=sin x 在 [−π/2，π/2] 上是？",
+      "options": [
+        "增函数",
+        "减函数",
+        "先增后减",
+        "先减后增"
+      ],
+      "answer": "A",
+      "analysis": "这一段从最小值 −1 升到最大值 1。",
+      "difficulty": 2,
+      "tags": [
+        "正弦函数的单调区间"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-065"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin0°。",
+      "answer": "0",
+      "analysis": "0° 的终边在 x 轴正方向，纵坐标是 0。",
+      "difficulty": 2,
+      "tags": [
+        "正弦函数的单调区间"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-066"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin(−90°)，也就是 −π/2 弧度的正弦。",
+      "answer": "-1",
+      "analysis": "正弦是奇函数，sin(−90°)=−sin90°=−1。",
+      "difficulty": 3,
+      "tags": [
+        "正弦函数的单调区间"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-067"
+    },
+    {
+      "type": "single",
+      "stem": "y=sin x 在 [π/2，3π/2] 上整体是？",
+      "options": [
+        "增函数",
+        "先减后增",
+        "常函数",
+        "减函数"
+      ],
+      "answer": "D",
+      "analysis": "这一段正弦从 1 减到 −1，余弦不为正，整个区间递减。",
+      "difficulty": 3,
+      "tags": [
+        "正弦函数的单调区间"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-068"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos0°。",
+      "answer": "1",
+      "analysis": "单位圆交点 (1，0)，余弦是 1。",
+      "difficulty": 2,
+      "tags": [
+        "余弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-069"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos60°。",
+      "answer": "1/2",
+      "analysis": "cos60°=1/2。",
+      "difficulty": 2,
+      "tags": [
+        "余弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-070"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos180°。",
+      "answer": "-1",
+      "analysis": "交点 (−1，0)，余弦是 −1。",
+      "difficulty": 3,
+      "tags": [
+        "余弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-071"
+    },
+    {
+      "type": "single",
+      "stem": "y=cos x 的奇偶性是？",
+      "options": [
+        "偶函数",
+        "奇函数",
+        "既奇又偶",
+        "非奇非偶"
+      ],
+      "answer": "A",
+      "analysis": "cos(−x)=cos x，图象关于 y 轴对称。",
+      "difficulty": 3,
+      "tags": [
+        "余弦函数的图象与性质"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-072"
+    },
+    {
+      "type": "fill",
+      "stem": "求 tan0°。",
+      "answer": "0",
+      "analysis": "sin0°=0，cos0°=1，正切是 0。",
+      "difficulty": 2,
+      "tags": [
+        "正切函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-073"
+    },
+    {
+      "type": "fill",
+      "stem": "求 tan45°。",
+      "answer": "1",
+      "analysis": "sin45° 与 cos45° 相等，正切是 1。",
+      "difficulty": 2,
+      "tags": [
+        "正切函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-074"
+    },
+    {
+      "type": "fill",
+      "stem": "在 0° 到 90° 之间，tan x=1 的角度数是多少？",
+      "answer": "45",
+      "analysis": "45° 的正切等于 1，这一范围内没有第二个解。",
+      "difficulty": 3,
+      "tags": [
+        "正切函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-075"
+    },
+    {
+      "type": "single",
+      "stem": "y=tan x 在 x=90° 处？",
+      "options": [
+        "等于 0",
+        "没有定义",
+        "等于 1",
+        "等于 −1"
+      ],
+      "answer": "B",
+      "analysis": "90° 的余弦是 0，正切的分母为 0，没有定义。",
+      "difficulty": 3,
+      "tags": [
+        "正切函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.4",
+      "id": "math-h1-r01-高一-p3-076"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 sin60°cos30°−cos60°sin30°。已知 sin60°=cos30°=√3/2，cos60°=sin30°=1/2。",
+      "answer": "1/2",
+      "analysis": "(√3/2)·(√3/2)−(1/2)·(1/2)=3/4−1/4=1/2。这就是 sin30°。",
+      "difficulty": 2,
+      "tags": [
+        "两角差的正弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-077"
+    },
+    {
+      "type": "fill",
+      "stem": "sin(90°−30°) 等于 cos 多少度？只写这个角度数。",
+      "answer": "30",
+      "analysis": "sin(90°−α)=cosα，这里 α=30°。",
+      "difficulty": 2,
+      "tags": [
+        "两角差的正弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-078"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 sin45°cos45°−cos45°sin45°。",
+      "answer": "0",
+      "analysis": "两项相同，差是 0。这也是 sin0°。",
+      "difficulty": 3,
+      "tags": [
+        "两角差的正弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-079"
+    },
+    {
+      "type": "single",
+      "stem": "sin(α−β) 等于？",
+      "options": [
+        "sinα cosβ + cosα sinβ",
+        "cosα cosβ − sinα sinβ",
+        "sinα cosβ − cosα sinβ",
+        "sinα sinβ − cosα cosβ"
+      ],
+      "answer": "C",
+      "analysis": "差角的正弦是正弦余弦交叉相乘再相减。和角才是中间的加号。",
+      "difficulty": 3,
+      "tags": [
+        "两角差的正弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-080"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 sin30°cos60°+cos30°sin60°。已知 sin30°=cos60°=1/2，cos30°=sin60°=√3/2。",
+      "answer": "1",
+      "analysis": "(1/2)·(1/2)+(√3/2)·(√3/2)=1/4+3/4=1。这就是 sin90°。",
+      "difficulty": 2,
+      "tags": [
+        "两角和的正弦与余弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-081"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 cos60°cos0°+sin60°sin0°。已知 cos0°=1，sin0°=0，cos60°=1/2。",
+      "answer": "1/2",
+      "analysis": "第二项是 0，第一项是 1/2。结果等于 cos60°。",
+      "difficulty": 2,
+      "tags": [
+        "两角和的正弦与余弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-082"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin(45°+45°)。",
+      "answer": "1",
+      "analysis": "45°+45°=90°，sin90°=1。",
+      "difficulty": 3,
+      "tags": [
+        "两角和的正弦与余弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-083"
+    },
+    {
+      "type": "single",
+      "stem": "sin(α+β) 等于？",
+      "options": [
+        "sinα cosβ − cosα sinβ",
+        "cosα cosβ − sinα sinβ",
+        "cosα cosβ + sinα sinβ",
+        "sinα cosβ + cosα sinβ"
+      ],
+      "answer": "D",
+      "analysis": "和角的正弦是两项都带正弦余弦、中间为加号。减号是差角公式。",
+      "difficulty": 3,
+      "tags": [
+        "两角和的正弦与余弦"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-084"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 (tan45°−tan0°)/(1+tan45°·tan0°)。",
+      "answer": "1",
+      "analysis": "tan45°=1，tan0°=0，分子分母都是 1，结果是 1。这就是 tan45°。",
+      "difficulty": 2,
+      "tags": [
+        "两角和与差的正切"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-085"
+    },
+    {
+      "type": "fill",
+      "stem": "求 tan(45°−45°)。",
+      "answer": "0",
+      "analysis": "0° 的正切是 0。",
+      "difficulty": 2,
+      "tags": [
+        "两角和与差的正切"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-086"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 1+tan45°·tan0°。",
+      "answer": "1",
+      "analysis": "tan0°=0，所以积是 0，和是 1。分母不为 0，公式可以用。",
+      "difficulty": 3,
+      "tags": [
+        "两角和与差的正切"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-087"
+    },
+    {
+      "type": "single",
+      "stem": "tan(α+β) 的公式在什么时候不能用？",
+      "options": [
+        "分母 1−tanα tanβ 等于 0",
+        "分子等于 0",
+        "α 是锐角",
+        "β=0°"
+      ],
+      "answer": "A",
+      "analysis": "分母为 0 时和角的正切没有定义，或公式不能直接除。",
+      "difficulty": 3,
+      "tags": [
+        "两角和与差的正切"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-088"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 2cos²60°−1。",
+      "answer": "-1/2",
+      "analysis": "cos60°=1/2，2×(1/2)²−1=1/2−1=−1/2。这就是 cos120°。",
+      "difficulty": 2,
+      "tags": [
+        "二倍角公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-089"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 1−2sin²30°。",
+      "answer": "1/2",
+      "analysis": "sin30°=1/2，1−2×(1/4)=1/2。这就是 cos60°。",
+      "difficulty": 2,
+      "tags": [
+        "二倍角公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-090"
+    },
+    {
+      "type": "fill",
+      "stem": "求 cos(2×0°)。",
+      "answer": "1",
+      "analysis": "0° 的二倍仍是 0°，余弦是 1。",
+      "difficulty": 3,
+      "tags": [
+        "二倍角公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-091"
+    },
+    {
+      "type": "single",
+      "stem": "cos2α 不可以写成？",
+      "options": [
+        "2cos²α−1",
+        "2sinα cosα",
+        "1−2sin²α",
+        "cos²α−sin²α"
+      ],
+      "answer": "B",
+      "analysis": "2sinα cosα 是 sin2α，不是 cos2α。",
+      "difficulty": 3,
+      "tags": [
+        "二倍角公式"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-092"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 1+cos60°。",
+      "answer": "3/2",
+      "analysis": "cos60°=1/2，1+1/2=3/2。",
+      "difficulty": 2,
+      "tags": [
+        "简单的三角恒等变换"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-093"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 1−cos180°。",
+      "answer": "2",
+      "analysis": "cos180°=−1，1−(−1)=2。",
+      "difficulty": 2,
+      "tags": [
+        "简单的三角恒等变换"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-094"
+    },
+    {
+      "type": "fill",
+      "stem": "计算 sin²0°+cos²0°。",
+      "answer": "1",
+      "analysis": "平方和恒为 1。",
+      "difficulty": 3,
+      "tags": [
+        "简单的三角恒等变换"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-095"
+    },
+    {
+      "type": "single",
+      "stem": "求值时如果出现 sin²α+cos²α，应先？",
+      "options": [
+        "换成 0",
+        "换成 2α",
+        "换成 1",
+        "换成 tanα"
+      ],
+      "answer": "C",
+      "analysis": "同角关系可以直接化简，不必再分别求正弦和余弦。",
+      "difficulty": 3,
+      "tags": [
+        "简单的三角恒等变换"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.5",
+      "id": "math-h1-r01-高一-p3-096"
+    },
+    {
+      "type": "fill",
+      "stem": "y=2sin x 的最大值是多少？",
+      "answer": "2",
+      "analysis": "A=2>0，最大值是振幅 2。",
+      "difficulty": 2,
+      "tags": [
+        "正弦型函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.6",
+      "id": "math-h1-r01-高一-p3-097"
+    },
+    {
+      "type": "fill",
+      "stem": "y=sin(2x) 的最小正周期除以 π，结果是多少？",
+      "answer": "1",
+      "analysis": "周期是 2π/2=π，再除以 π 得 1。",
+      "difficulty": 2,
+      "tags": [
+        "正弦型函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.6",
+      "id": "math-h1-r01-高一-p3-098"
+    },
+    {
+      "type": "fill",
+      "stem": "求 sin(0+π/2)。x 用弧度。",
+      "answer": "1",
+      "analysis": "sin(π/2)=1。",
+      "difficulty": 3,
+      "tags": [
+        "正弦型函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.6",
+      "id": "math-h1-r01-高一-p3-099"
+    },
+    {
+      "type": "single",
+      "stem": "y=Asin(ωx+φ) 里，振幅是？",
+      "options": [
+        "一定是 A 本身",
+        "ω",
+        "φ",
+        "A 的绝对值"
+      ],
+      "answer": "D",
+      "analysis": "A 为负时图象上下翻转，振幅仍取绝对值。",
+      "difficulty": 3,
+      "tags": [
+        "正弦型函数"
+      ],
+      "source": "教材同步 · 高一 第五章 三角函数 5.6",
+      "id": "math-h1-r01-高一-p3-100"
+    }
+  ]
+}

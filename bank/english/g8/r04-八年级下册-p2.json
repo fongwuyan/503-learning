@@ -1,0 +1,1522 @@
+{
+  "subject": "english",
+  "grade": "g8",
+  "id": "r04-八年级下册-p2",
+  "title": "八年级下册（2）",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "Qomolangma is the highest mountain in the world. It is higher than any other mountain. 它是什么？",
+      "options": [
+        "世界上最高的山",
+        "一条河",
+        "一片沙漠",
+        "一个海洋"
+      ],
+      "answer": "A",
+      "analysis": "the highest mountain。",
+      "difficulty": 2,
+      "tags": [
+        "读地理短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "The Nile is the longest river in the world. The Amazon is shorter than the Nile. 哪条河更短？",
+      "options": [
+        "尼罗河",
+        "亚马孙河",
+        "两样长",
+        "珠穆朗玛峰"
+      ],
+      "answer": "B",
+      "analysis": "The Amazon is shorter。",
+      "difficulty": 2,
+      "tags": [
+        "读地理短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "The Sahara is a great desert. We should protect the animals there. 我们应该做什么？",
+      "options": [
+        "离开所有沙漠",
+        "把河移走",
+        "保护那里的动物",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "protect the animals there。",
+      "difficulty": 3,
+      "tags": [
+        "读地理短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "The Nile is the longest river in the world. 哪一句和短文一致？",
+      "options": [
+        "The Amazon is longer than the Nile.",
+        "Qomolangma is a river.",
+        "The Sahara is an ocean.",
+        "No river in this text is longer than the Nile."
+      ],
+      "answer": "D",
+      "analysis": "Nile 是文中最长的河。",
+      "difficulty": 3,
+      "tags": [
+        "读地理短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "Tom ___ to the library yesterday. He read an old book about the ocean. 横线处选哪一个？",
+      "options": [
+        "goes",
+        "went",
+        "going",
+        "will go"
+      ],
+      "answer": "B",
+      "analysis": "yesterday 要用过去式 went。",
+      "difficulty": 2,
+      "tags": [
+        "选词补全短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "The Sahara is one of ___ deserts in the world. 横线处选哪一个？",
+      "options": [
+        "bigger",
+        "big",
+        "the biggest",
+        "the bigger"
+      ],
+      "answer": "C",
+      "analysis": "one of 后面用 the 加最高级。",
+      "difficulty": 2,
+      "tags": [
+        "选词补全短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "Mary was reading ___ the rainstorm came. 横线处选哪一个？",
+      "options": [
+        "but",
+        "unless",
+        "so that",
+        "when"
+      ],
+      "answer": "D",
+      "analysis": "一个短动作到来，用 when。",
+      "difficulty": 3,
+      "tags": [
+        "选词补全短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "We should ___ the animals in the desert. They are in danger. 横线处选哪一个？",
+      "options": [
+        "protect",
+        "protected",
+        "protecting",
+        "to protect"
+      ],
+      "answer": "A",
+      "analysis": "should 后面用动词原形 protect。",
+      "difficulty": 3,
+      "tags": [
+        "选词补全短文"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「宝藏」？",
+      "options": [
+        "island",
+        "classic",
+        "treasure",
+        "page"
+      ],
+      "answer": "C",
+      "analysis": "treasure 的意思是宝藏。",
+      "difficulty": 2,
+      "tags": [
+        "书籍与阅读"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "「island」的中文意思是哪一个？",
+      "options": [
+        "宝藏",
+        "名著",
+        "页",
+        "岛"
+      ],
+      "answer": "D",
+      "analysis": "island 的意思是岛。",
+      "difficulty": 2,
+      "tags": [
+        "书籍与阅读"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「名著」的单词。",
+      "options": [
+        "classic",
+        "treasure",
+        "island",
+        "page"
+      ],
+      "answer": "A",
+      "analysis": "表示名著的单词是 classic。",
+      "difficulty": 3,
+      "tags": [
+        "书籍与阅读"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「页」？",
+      "options": [
+        "treasure",
+        "page",
+        "island",
+        "classic"
+      ],
+      "answer": "B",
+      "analysis": "page 的意思是页。",
+      "difficulty": 3,
+      "tags": [
+        "书籍与阅读"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "我已经读完了这本书。哪一句正确？",
+      "options": [
+        "I have already readed this book.",
+        "I has already read this book.",
+        "I have already reading this book.",
+        "I have already read this book."
+      ],
+      "answer": "D",
+      "analysis": "have read，read 的过去分词与原形同形。",
+      "difficulty": 2,
+      "tags": [
+        "现在完成时"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "她已经看过这部电影。哪一句正确？",
+      "options": [
+        "She has already seen the film.",
+        "She has already saw the film.",
+        "She have already seen the film.",
+        "She has already see the film."
+      ],
+      "answer": "A",
+      "analysis": "has seen。",
+      "difficulty": 2,
+      "tags": [
+        "现在完成时"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "现在完成时的结构是哪一个？",
+      "options": [
+        "was 加动词 ing",
+        "have 或 has 加过去分词",
+        "will 加动词原形",
+        "did 加动词原形"
+      ],
+      "answer": "B",
+      "analysis": "have 或 has 加 done。",
+      "difficulty": 3,
+      "tags": [
+        "现在完成时"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "他们还没有找到宝藏。哪一句正确？",
+      "options": [
+        "They have not find the treasure yet.",
+        "They has not found the treasure yet.",
+        "They have not found the treasure yet.",
+        "They have not founded the treasure yet."
+      ],
+      "answer": "C",
+      "analysis": "have not found。",
+      "difficulty": 3,
+      "tags": [
+        "现在完成时"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "我已经做完作业了。哪一句正确？",
+      "options": [
+        "I have already finished my homework.",
+        "I have yet finished my homework.",
+        "I already have finished my homework yesterday.",
+        "I have finished already my homework yet."
+      ],
+      "answer": "A",
+      "analysis": "肯定句用 already。",
+      "difficulty": 2,
+      "tags": [
+        "already 与 yet"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "你读过《金银岛》了吗？哪一句正确？",
+      "options": [
+        "Have you read Treasure Island already yet?",
+        "Have you read Treasure Island yet?",
+        "Did you have read Treasure Island yet?",
+        "Have you readed Treasure Island yet?"
+      ],
+      "answer": "B",
+      "analysis": "疑问句用 yet，放在句末。",
+      "difficulty": 2,
+      "tags": [
+        "already 与 yet"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "他还没回来。哪一句正确？",
+      "options": [
+        "He has not come back already.",
+        "He has not came back yet.",
+        "He has not come back yet.",
+        "He not has come back yet."
+      ],
+      "answer": "C",
+      "analysis": "否定句用 yet。",
+      "difficulty": 3,
+      "tags": [
+        "already 与 yet"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "already 常用于哪一种句子？",
+      "options": [
+        "只用于过去进行时",
+        "只用于 if 从句",
+        "只用于最高级",
+        "肯定句"
+      ],
+      "answer": "D",
+      "analysis": "already 常放在肯定的现在完成时里。",
+      "difficulty": 3,
+      "tags": [
+        "already 与 yet"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方是否已经读过这本名著，哪一句合适？",
+      "options": [
+        "Did you have read this classic yet?",
+        "Have you read this classic yet?",
+        "Have you read this classic yesterday?",
+        "Have you readed this classic yet?"
+      ],
+      "answer": "B",
+      "analysis": "Have you read ... yet。",
+      "difficulty": 2,
+      "tags": [
+        "谈论读过的书"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "你刚读完，应怎么说？",
+      "options": [
+        "Yes, I have yet finished it.",
+        "Yes, I already finished it tomorrow.",
+        "Yes, I have already finished it.",
+        "Yes, I has already finished it."
+      ],
+      "answer": "C",
+      "analysis": "Yes, I have already finished it。",
+      "difficulty": 2,
+      "tags": [
+        "谈论读过的书"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "还没读到第 20 页，哪一句合适？",
+      "options": [
+        "I have not reach page 20 yet.",
+        "I has not reached page 20 yet.",
+        "I did not have reached page 20 yet.",
+        "I have not reached page 20 yet."
+      ],
+      "answer": "D",
+      "analysis": "have not reached ... yet。",
+      "difficulty": 3,
+      "tags": [
+        "谈论读过的书"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "What book have you read? 这句在问什么？",
+      "options": [
+        "你读过什么书",
+        "你正在写什么书",
+        "你明天要买什么书",
+        "这本书多少页"
+      ],
+      "answer": "A",
+      "analysis": "have you read 问到目前为止读过的书。",
+      "difficulty": 3,
+      "tags": [
+        "谈论读过的书"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "Amy has already read Treasure Island. Pete has not finished it yet. 谁已经读完了？",
+      "options": [
+        "Pete",
+        "两个人都读完了",
+        "Amy",
+        "没有人"
+      ],
+      "answer": "C",
+      "analysis": "Amy has already read。",
+      "difficulty": 2,
+      "tags": [
+        "读阅读记录"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "Amy has already read Treasure Island. Pete has not finished it yet. Pete 读完了吗？",
+      "options": [
+        "已经读完",
+        "读了两遍",
+        "短文没说",
+        "还没有"
+      ],
+      "answer": "D",
+      "analysis": "has not finished it yet。",
+      "difficulty": 2,
+      "tags": [
+        "读阅读记录"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "The book is a classic. It is about a boy and treasure on an island. 这本书讲什么？",
+      "options": [
+        "岛上的宝藏和一个男孩",
+        "一座现代城市",
+        "如何做饭",
+        "一场暴风雨"
+      ],
+      "answer": "A",
+      "analysis": "treasure on an island。",
+      "difficulty": 3,
+      "tags": [
+        "读阅读记录"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "Pete has not finished it yet. 哪一句和记录一致？",
+      "options": [
+        "Pete has already finished the book.",
+        "Pete is still reading the book.",
+        "Amy has not started.",
+        "The book is not about an island."
+      ],
+      "answer": "B",
+      "analysis": "not finished yet 说明还没读完。",
+      "difficulty": 3,
+      "tags": [
+        "读阅读记录"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「照相机」？",
+      "options": [
+        "progress",
+        "unusual",
+        "collect",
+        "camera"
+      ],
+      "answer": "D",
+      "analysis": "camera 的意思是照相机。",
+      "difficulty": 2,
+      "tags": [
+        "场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "「progress」的中文意思是哪一个？",
+      "options": [
+        "进步",
+        "照相机",
+        "不寻常的",
+        "收集"
+      ],
+      "answer": "A",
+      "analysis": "progress 的意思是进步。",
+      "difficulty": 2,
+      "tags": [
+        "场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「不寻常的」的单词。",
+      "options": [
+        "camera",
+        "unusual",
+        "progress",
+        "collect"
+      ],
+      "answer": "B",
+      "analysis": "表示不寻常的的单词是 unusual。",
+      "difficulty": 3,
+      "tags": [
+        "场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「收集」？",
+      "options": [
+        "camera",
+        "progress",
+        "collect",
+        "unusual"
+      ],
+      "answer": "C",
+      "analysis": "collect 的意思是收集。",
+      "difficulty": 3,
+      "tags": [
+        "场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "你曾经去过博物馆吗？哪一句正确？",
+      "options": [
+        "Have you ever been to a museum?",
+        "Have you never been to a museum as a yes-no with ever?",
+        "Did you ever been to a museum?",
+        "Have you ever went to a museum?"
+      ],
+      "answer": "A",
+      "analysis": "Have you ever been。",
+      "difficulty": 2,
+      "tags": [
+        "ever 与 never"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "我从未坐过地铁。哪一句正确？",
+      "options": [
+        "I have never took the subway.",
+        "I have never taken the subway.",
+        "I have ever taken the subway to mean never.",
+        "I has never taken the subway."
+      ],
+      "answer": "B",
+      "analysis": "have never taken。",
+      "difficulty": 2,
+      "tags": [
+        "ever 与 never"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "ever 常出现在哪一种句子里？",
+      "options": [
+        "只出现在最高级前",
+        "只出现在祈使句",
+        "疑问句",
+        "只和 yesterday 连用"
+      ],
+      "answer": "C",
+      "analysis": "Have you ever 用来问经历。",
+      "difficulty": 3,
+      "tags": [
+        "ever 与 never"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "她从未用过这台相机。哪一句正确？",
+      "options": [
+        "She has never use this camera.",
+        "She have never used this camera.",
+        "She has ever used this camera to mean not.",
+        "She has never used this camera."
+      ],
+      "answer": "D",
+      "analysis": "has never used。",
+      "difficulty": 3,
+      "tags": [
+        "ever 与 never"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "她现在不在这里，去了图书馆。哪一句正确？",
+      "options": [
+        "She has been to the library and is still there now.",
+        "She has gone to the library.",
+        "She has went to the library.",
+        "She has gone the library."
+      ],
+      "answer": "B",
+      "analysis": "人不在这里，用 has gone to。",
+      "difficulty": 2,
+      "tags": [
+        "been 与 gone"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "他去过上海，上周已经回来了。哪一句正确？",
+      "options": [
+        "He has gone to Shanghai and is back home now.",
+        "He has been in Shanghai for a finished trip last week without been.",
+        "He has been to Shanghai.",
+        "He has went to Shanghai."
+      ],
+      "answer": "C",
+      "analysis": "去过并回来了，用 has been to。",
+      "difficulty": 2,
+      "tags": [
+        "been 与 gone"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "Has she gone to the museum? 若回答 Yes，她现在在哪里？",
+      "options": [
+        "在家里",
+        "已经回来了",
+        "从未去过",
+        "在博物馆，还没回来"
+      ],
+      "answer": "D",
+      "analysis": "gone 表示人还在那里。",
+      "difficulty": 3,
+      "tags": [
+        "been 与 gone"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示去过那个地方而且人已经回来？",
+      "options": [
+        "They have been to the science museum.",
+        "They have gone to the science museum.",
+        "They have went to the science museum.",
+        "They have been the science museum."
+      ],
+      "answer": "A",
+      "analysis": "have been to 表示经历，人已回来。",
+      "difficulty": 3,
+      "tags": [
+        "been 与 gone"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方是否去过游乐园，哪一句合适？",
+      "options": [
+        "Have you ever gone to an amusement park and come back in the same word?",
+        "Did you ever been to an amusement park?",
+        "Have you ever been to an amusement park?",
+        "Have you ever be to an amusement park?"
+      ],
+      "answer": "C",
+      "analysis": "Have you ever been to。",
+      "difficulty": 2,
+      "tags": [
+        "询问去过哪里"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "你去过，而且是去年去的，应怎么说？",
+      "options": [
+        "Yes, I have gone there and I am back.",
+        "Yes, I went there next year.",
+        "Yes, I have never been there last year.",
+        "Yes, I have. I went there last year."
+      ],
+      "answer": "D",
+      "analysis": "先说 have，再用 went 补过去的时间。",
+      "difficulty": 2,
+      "tags": [
+        "询问去过哪里"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "Me neither. 用在什么时候？",
+      "options": [
+        "对方说从未做过，你也没有",
+        "对方说去过，你也去过",
+        "你正在出发",
+        "你拒绝邀请"
+      ],
+      "answer": "A",
+      "analysis": "Neither 表示也不。",
+      "difficulty": 3,
+      "tags": [
+        "询问去过哪里"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "想说这是不寻常的经历，哪一句合适？",
+      "options": [
+        "It was an unusual experiences.",
+        "It was an unusual experience.",
+        "It were an unusual experience.",
+        "It was a unusual experience."
+      ],
+      "answer": "B",
+      "analysis": "an unusual experience。",
+      "difficulty": 3,
+      "tags": [
+        "询问去过哪里"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-044"
+    },
+    {
+      "type": "single",
+      "stem": "Kate has been to the science museum. She took photos there last month. 她现在还在馆里吗？",
+      "options": [
+        "还在馆里",
+        "从未去过",
+        "短文没说她去过",
+        "不在，她已经回来了"
+      ],
+      "answer": "D",
+      "analysis": "has been to，并且上个月拍了照。",
+      "difficulty": 2,
+      "tags": [
+        "读场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-045"
+    },
+    {
+      "type": "single",
+      "stem": "Leo has gone to the film museum. He is not at home. Leo 在哪里？",
+      "options": [
+        "在电影博物馆",
+        "在家里",
+        "在科学博物馆",
+        "在学校"
+      ],
+      "answer": "A",
+      "analysis": "has gone，人不在家。",
+      "difficulty": 2,
+      "tags": [
+        "读场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-046"
+    },
+    {
+      "type": "single",
+      "stem": "Kate has never been to a space museum. 她去过太空博物馆吗？",
+      "options": [
+        "去过",
+        "没有",
+        "和 Leo 一起去了",
+        "上周去了"
+      ],
+      "answer": "B",
+      "analysis": "never been。",
+      "difficulty": 3,
+      "tags": [
+        "读场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-047"
+    },
+    {
+      "type": "single",
+      "stem": "Leo has gone to the film museum. 哪一句和短文一致？",
+      "options": [
+        "Leo has come back home.",
+        "Kate is at the film museum now.",
+        "Leo is away at the film museum.",
+        "Kate has been to a space museum."
+      ],
+      "answer": "C",
+      "analysis": "gone 说明他还没回来。",
+      "difficulty": 3,
+      "tags": [
+        "读场馆经历"
+      ],
+      "source": "教材同步 · 八年级下册 第7单元 A Good Read",
+      "id": "english-g8-r04-八年级下册-p2-048"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「围巾」？",
+      "options": [
+        "scarf",
+        "soft",
+        "yard",
+        "honest"
+      ],
+      "answer": "A",
+      "analysis": "scarf 的意思是围巾。",
+      "difficulty": 2,
+      "tags": [
+        "旧物与回忆"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-049"
+    },
+    {
+      "type": "single",
+      "stem": "「soft」的中文意思是哪一个？",
+      "options": [
+        "围巾",
+        "柔软的",
+        "院子",
+        "诚实的"
+      ],
+      "answer": "B",
+      "analysis": "soft 的意思是柔软的。",
+      "difficulty": 2,
+      "tags": [
+        "旧物与回忆"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-050"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「院子」的单词。",
+      "options": [
+        "scarf",
+        "soft",
+        "yard",
+        "honest"
+      ],
+      "answer": "C",
+      "analysis": "表示院子的单词是 yard。",
+      "difficulty": 3,
+      "tags": [
+        "旧物与回忆"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-051"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「诚实的」？",
+      "options": [
+        "scarf",
+        "soft",
+        "yard",
+        "honest"
+      ],
+      "answer": "D",
+      "analysis": "honest 的意思是诚实的。",
+      "difficulty": 3,
+      "tags": [
+        "旧物与回忆"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-052"
+    },
+    {
+      "type": "single",
+      "stem": "这辆自行车我买了三年了。哪一句正确？",
+      "options": [
+        "I have had this bike since three years.",
+        "I have had this bike for three years.",
+        "I have bought this bike for three years.",
+        "I have had this bike for three years ago."
+      ],
+      "answer": "B",
+      "analysis": "for three years 是一段时间。have had 可以和 for 连用。",
+      "difficulty": 2,
+      "tags": [
+        "for 与 since"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-053"
+    },
+    {
+      "type": "single",
+      "stem": "从 2019 年起我就住在这里。哪一句正确？",
+      "options": [
+        "I have lived here for 2019.",
+        "I have lived here since three years.",
+        "I have lived here since 2019.",
+        "I lived here since 2019 and I do not live here now."
+      ],
+      "answer": "C",
+      "analysis": "since 2019 是起点。",
+      "difficulty": 2,
+      "tags": [
+        "for 与 since"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-054"
+    },
+    {
+      "type": "single",
+      "stem": "for 后面通常接什么？",
+      "options": [
+        "一个过去的年份",
+        "一个星期几的名称单独作起点",
+        "一个最高级",
+        "一段时间"
+      ],
+      "answer": "D",
+      "analysis": "for three years、for two hours 都是一段时间。",
+      "difficulty": 3,
+      "tags": [
+        "for 与 since"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-055"
+    },
+    {
+      "type": "single",
+      "stem": "他从星期一就病了，到现在还病着。哪一句正确？",
+      "options": [
+        "He has been ill since Monday.",
+        "He has been ill for Monday.",
+        "He was ill since Monday and he is well now in this sentence.",
+        "He has been ill since three days."
+      ],
+      "answer": "A",
+      "analysis": "since Monday 表示从星期一开始一直到现在。",
+      "difficulty": 3,
+      "tags": [
+        "for 与 since"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-056"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方拥有这条围巾多久了，哪一句合适？",
+      "options": [
+        "How long have you bought this scarf?",
+        "How long did you have this scarf next year?",
+        "How long have you had this scarf?",
+        "How long have you has this scarf?"
+      ],
+      "answer": "C",
+      "analysis": "延续到现在用 have you had，不用 have you bought。",
+      "difficulty": 2,
+      "tags": [
+        "谈论拥有多久"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-057"
+    },
+    {
+      "type": "single",
+      "stem": "你拥有两年了，应怎么说？",
+      "options": [
+        "I have had it since two years.",
+        "I have bought it for two years.",
+        "I had it for two years and I sold it.",
+        "I have had it for two years."
+      ],
+      "answer": "D",
+      "analysis": "for two years。",
+      "difficulty": 2,
+      "tags": [
+        "谈论拥有多久"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-058"
+    },
+    {
+      "type": "single",
+      "stem": "Since when have you lived in this yard? 这句在问什么？",
+      "options": [
+        "你从何时起住在这个院子里",
+        "院子有多大",
+        "你昨天住不住",
+        "院子软不软"
+      ],
+      "answer": "A",
+      "analysis": "Since when 问起始时间。",
+      "difficulty": 3,
+      "tags": [
+        "谈论拥有多久"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-059"
+    },
+    {
+      "type": "single",
+      "stem": "想说玩具熊又软又旧，哪一句合适？",
+      "options": [
+        "The bear is soft and old for since.",
+        "The bear is soft and old.",
+        "The bear are soft and old.",
+        "The bear is a old soft."
+      ],
+      "answer": "B",
+      "analysis": "is soft and old。",
+      "difficulty": 3,
+      "tags": [
+        "谈论拥有多久"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-060"
+    },
+    {
+      "type": "single",
+      "stem": "I have had this scarf for three years. My grandma made it. 围巾是谁做的？",
+      "options": [
+        "妈妈",
+        "同学",
+        "售货员",
+        "奶奶"
+      ],
+      "answer": "D",
+      "analysis": "My grandma made it。",
+      "difficulty": 2,
+      "tags": [
+        "读旧物故事"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-061"
+    },
+    {
+      "type": "single",
+      "stem": "I have had this scarf for three years. 拥有多久了？",
+      "options": [
+        "三年",
+        "三个月",
+        "从昨天开始",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "for three years。",
+      "difficulty": 2,
+      "tags": [
+        "读旧物故事"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-062"
+    },
+    {
+      "type": "single",
+      "stem": "Jeff has owned the bike since he was ten. He still rides it. 他现在还骑这辆车吗？",
+      "options": [
+        "已经卖掉了",
+        "还骑",
+        "从未拥有",
+        "只在十岁前骑"
+      ],
+      "answer": "B",
+      "analysis": "still rides it。",
+      "difficulty": 3,
+      "tags": [
+        "读旧物故事"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-063"
+    },
+    {
+      "type": "single",
+      "stem": "Jeff has owned the bike since he was ten. 哪一句和短文一致？",
+      "options": [
+        "Jeff has had the bike for ten days only.",
+        "Jeff sold the bike.",
+        "Jeff got the bike when he was ten and still has it.",
+        "The scarf is three days old."
+      ],
+      "answer": "C",
+      "analysis": "since he was ten，而且 still rides。",
+      "difficulty": 3,
+      "tags": [
+        "读旧物故事"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-p2-064"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「鞠躬」？",
+      "options": [
+        "kiss",
+        "bow",
+        "greet",
+        "manner"
+      ],
+      "answer": "B",
+      "analysis": "bow 的意思是鞠躬。",
+      "difficulty": 2,
+      "tags": [
+        "社交习俗"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-065"
+    },
+    {
+      "type": "single",
+      "stem": "「kiss」的中文意思是哪一个？",
+      "options": [
+        "鞠躬",
+        "问候",
+        "亲吻",
+        "礼仪"
+      ],
+      "answer": "C",
+      "analysis": "kiss 的意思是亲吻。",
+      "difficulty": 2,
+      "tags": [
+        "社交习俗"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-066"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「问候」的单词。",
+      "options": [
+        "bow",
+        "kiss",
+        "manner",
+        "greet"
+      ],
+      "answer": "D",
+      "analysis": "表示问候的单词是 greet。",
+      "difficulty": 3,
+      "tags": [
+        "社交习俗"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-067"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「礼仪」？",
+      "options": [
+        "manner",
+        "bow",
+        "kiss",
+        "greet"
+      ],
+      "answer": "A",
+      "analysis": "manner 的意思是礼仪。",
+      "difficulty": 3,
+      "tags": [
+        "社交习俗"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-068"
+    },
+    {
+      "type": "single",
+      "stem": "你应该握手。哪一句正确？",
+      "options": [
+        "You are supposed shake hands.",
+        "You are supposed to shaking hands.",
+        "You are supposed to shake hands.",
+        "You supposed to shake hands."
+      ],
+      "answer": "C",
+      "analysis": "are supposed to shake。",
+      "difficulty": 2,
+      "tags": [
+        "be supposed to"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-069"
+    },
+    {
+      "type": "single",
+      "stem": "在那里不应该大声说话。哪一句正确？",
+      "options": [
+        "You are not supposed talk loudly there.",
+        "You are not supposed to talking loudly there.",
+        "You not supposed to talk loudly there.",
+        "You are not supposed to talk loudly there."
+      ],
+      "answer": "D",
+      "analysis": "are not supposed to talk。",
+      "difficulty": 2,
+      "tags": [
+        "be supposed to"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-070"
+    },
+    {
+      "type": "single",
+      "stem": "be supposed to 的意思接近哪一个？",
+      "options": [
+        "应该",
+        "曾经",
+        "已经被允许离开",
+        "正在鞠躬"
+      ],
+      "answer": "A",
+      "analysis": "它表示按规矩应当。",
+      "difficulty": 3,
+      "tags": [
+        "be supposed to"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-071"
+    },
+    {
+      "type": "single",
+      "stem": "第一次见面他们应该鞠躬吗？哪一句正确？",
+      "options": [
+        "Do they supposed to bow when they meet for the first time?",
+        "Are they supposed to bow when they meet for the first time?",
+        "Are they supposed bow when they meet?",
+        "Are they suppose to bow when they meet?"
+      ],
+      "answer": "B",
+      "analysis": "Are they supposed to bow。",
+      "difficulty": 3,
+      "tags": [
+        "be supposed to"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-072"
+    },
+    {
+      "type": "single",
+      "stem": "在中国，朋友见面常常握手。哪一句合适？",
+      "options": [
+        "In China, people are supposed shake hands.",
+        "In China, people supposed to shake hands.",
+        "In China, people are supposed to shaking hands.",
+        "In China, people are supposed to shake hands."
+      ],
+      "answer": "D",
+      "analysis": "are supposed to shake hands。",
+      "difficulty": 2,
+      "tags": [
+        "说明该怎么做"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-073"
+    },
+    {
+      "type": "single",
+      "stem": "想问在日本该怎么问候，哪一句合适？",
+      "options": [
+        "How are people supposed to greet in Japan?",
+        "How do people supposed to greet in Japan?",
+        "How are people supposed greet in Japan?",
+        "How people are supposed to greet in Japan?"
+      ],
+      "answer": "A",
+      "analysis": "How are people supposed to greet。",
+      "difficulty": 2,
+      "tags": [
+        "说明该怎么做"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-074"
+    },
+    {
+      "type": "single",
+      "stem": "迟到是不礼貌的，哪一句合适？",
+      "options": [
+        "It is impolite be late.",
+        "It is impolite to be late.",
+        "It is impolite to being late.",
+        "It is impolite to late."
+      ],
+      "answer": "B",
+      "analysis": "impolite to be late。",
+      "difficulty": 3,
+      "tags": [
+        "说明该怎么做"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-075"
+    },
+    {
+      "type": "single",
+      "stem": "We kissed when we met. 这句是在说什么？",
+      "options": [
+        "我们拒绝问候",
+        "我们正在学习鞠躬的单词",
+        "见面时我们亲吻了",
+        "我们没有见面"
+      ],
+      "answer": "C",
+      "analysis": "kissed when we met。",
+      "difficulty": 3,
+      "tags": [
+        "说明该怎么做"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-076"
+    },
+    {
+      "type": "single",
+      "stem": "In this country, you are supposed to bow when you meet someone. You are not supposed to kiss. 见面应该做什么？",
+      "options": [
+        "鞠躬",
+        "亲吻",
+        "握手以外没有写鞠躬",
+        "什么都不做"
+      ],
+      "answer": "A",
+      "analysis": "supposed to bow。",
+      "difficulty": 2,
+      "tags": [
+        "读习俗说明"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-077"
+    },
+    {
+      "type": "single",
+      "stem": "In this country, you are supposed to bow when you meet someone. You are not supposed to kiss. 应该亲吻吗？",
+      "options": [
+        "应该",
+        "不应该",
+        "只对陌生人亲吻",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "not supposed to kiss。",
+      "difficulty": 2,
+      "tags": [
+        "读习俗说明"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-078"
+    },
+    {
+      "type": "single",
+      "stem": "Being on time is important. It is impolite to be late for a meeting. 开会迟到怎样？",
+      "options": [
+        "被鼓励",
+        "没有关系",
+        "不礼貌",
+        "是一种问候"
+      ],
+      "answer": "C",
+      "analysis": "impolite to be late。",
+      "difficulty": 3,
+      "tags": [
+        "读习俗说明"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-079"
+    },
+    {
+      "type": "single",
+      "stem": "You are supposed to bow. 哪一句和说明一致？",
+      "options": [
+        "Kissing is required.",
+        "Being late is polite.",
+        "People should not bow.",
+        "Bowing is the expected greeting."
+      ],
+      "answer": "D",
+      "analysis": "应该鞠躬。",
+      "difficulty": 3,
+      "tags": [
+        "读习俗说明"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-p2-080"
+    },
+    {
+      "type": "single",
+      "stem": "She cut ____ when she was cooking.",
+      "options": [
+        "her",
+        "she",
+        "hers",
+        "herself"
+      ],
+      "answer": "D",
+      "analysis": "主语 she 伤到自己，用 herself。",
+      "difficulty": 2,
+      "tags": [
+        "反身代词"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-p2-081"
+    },
+    {
+      "type": "single",
+      "stem": "Take care of ____, Tom!",
+      "options": [
+        "your",
+        "yourself",
+        "you",
+        "yourselves"
+      ],
+      "answer": "B",
+      "analysis": "对一个人说，用 yourself。",
+      "difficulty": 2,
+      "tags": [
+        "反身代词"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-p2-082"
+    },
+    {
+      "type": "single",
+      "stem": "We enjoyed ____ at the party.",
+      "options": [
+        "us",
+        "ourself",
+        "ours",
+        "ourselves"
+      ],
+      "answer": "D",
+      "analysis": "we 对应 ourselves。",
+      "difficulty": 3,
+      "tags": [
+        "反身代词"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-p2-083"
+    },
+    {
+      "type": "single",
+      "stem": "I hurt ____. 哪一个正确？",
+      "options": [
+        "meself",
+        "me self",
+        "myself",
+        "mine"
+      ],
+      "answer": "C",
+      "analysis": "I 对应 myself。",
+      "difficulty": 3,
+      "tags": [
+        "反身代词"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-p2-084"
+    }
+  ]
+}

@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "h1",
+  "id": "r01-必修第一册",
+  "title": "必修第一册",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "The boy likes music. 这句的主语是哪一个？",
+      "options": [
+        "likes",
+        "music",
+        "The boy",
+        "the full stop"
+      ],
+      "answer": "C",
+      "analysis": "The boy 是动作的发出者，作主语。",
+      "difficulty": 2,
+      "tags": [
+        "句子成分"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-001"
+    },
+    {
+      "type": "single",
+      "stem": "The boy likes music. 这句的谓语是哪一个？",
+      "options": [
+        "The boy",
+        "music",
+        "a comma",
+        "likes"
+      ],
+      "answer": "D",
+      "analysis": "likes 表示动作，作谓语。",
+      "difficulty": 2,
+      "tags": [
+        "句子成分"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-002"
+    },
+    {
+      "type": "single",
+      "stem": "She reads English every day. 这句的宾语是哪一个？",
+      "options": [
+        "English",
+        "She",
+        "reads",
+        "every day"
+      ],
+      "answer": "A",
+      "analysis": "reads 是及物动词，English 是宾语。every day 是状语。",
+      "difficulty": 3,
+      "tags": [
+        "句子成分"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句里的 music 作宾语？",
+      "options": [
+        "Music sounds good",
+        "We love music",
+        "The music is loud",
+        "They are students"
+      ],
+      "answer": "B",
+      "analysis": "love 后面的 music 是宾语。其余三句是主系表。",
+      "difficulty": 3,
+      "tags": [
+        "句子成分"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-004"
+    },
+    {
+      "type": "single",
+      "stem": "Birds fly. 这句属于哪一种基本句型？",
+      "options": [
+        "主谓宾",
+        "主系表",
+        "双宾语",
+        "主谓"
+      ],
+      "answer": "D",
+      "analysis": "fly 是不及物动词，后面没有宾语。",
+      "difficulty": 2,
+      "tags": [
+        "五种基本句型"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-005"
+    },
+    {
+      "type": "single",
+      "stem": "She gave me a book. 这句属于哪一种基本句型？",
+      "options": [
+        "双宾语",
+        "主谓",
+        "主系表",
+        "只有一个宾语"
+      ],
+      "answer": "A",
+      "analysis": "gave 后面有 me 和 a book 两个宾语。",
+      "difficulty": 2,
+      "tags": [
+        "五种基本句型"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-006"
+    },
+    {
+      "type": "single",
+      "stem": "The soup tastes good. 这句属于哪一种基本句型？",
+      "options": [
+        "主谓宾",
+        "主系表",
+        "双宾语",
+        "宾语补足语"
+      ],
+      "answer": "B",
+      "analysis": "tastes 是系动词，good 是表语。",
+      "difficulty": 3,
+      "tags": [
+        "五种基本句型"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是主谓宾？",
+      "options": [
+        "The baby cried",
+        "He is a doctor",
+        "They play basketball",
+        "She looks happy"
+      ],
+      "answer": "C",
+      "analysis": "play 是及物动词，basketball 是宾语。",
+      "difficulty": 3,
+      "tags": [
+        "五种基本句型"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-008"
+    },
+    {
+      "type": "single",
+      "stem": "We call him Tom. 句中 Tom 是什么成分？",
+      "options": [
+        "宾语补足语",
+        "主语",
+        "定语",
+        "状语"
+      ],
+      "answer": "A",
+      "analysis": "Tom 补充说明宾语 him，是宾补。",
+      "difficulty": 2,
+      "tags": [
+        "宾语补足语"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-009"
+    },
+    {
+      "type": "single",
+      "stem": "I found the film interesting. interesting 是什么成分？",
+      "options": [
+        "主语",
+        "宾语补足语",
+        "谓语",
+        "间接宾语"
+      ],
+      "answer": "B",
+      "analysis": "interesting 补充说明宾语 the film。",
+      "difficulty": 2,
+      "tags": [
+        "宾语补足语"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-010"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句含有宾语补足语？",
+      "options": [
+        "She gave me a pen",
+        "They are friends",
+        "The news made her happy",
+        "Birds can fly"
+      ],
+      "answer": "C",
+      "analysis": "happy 补充说明宾语 her。gave me a pen 是双宾语。",
+      "difficulty": 3,
+      "tags": [
+        "宾语补足语"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-011"
+    },
+    {
+      "type": "single",
+      "stem": "Please keep the room clean. clean 修饰说明的是哪一个？",
+      "options": [
+        "Please",
+        "keep",
+        "句末的句号",
+        "the room"
+      ],
+      "answer": "D",
+      "analysis": "clean 是宾补，说明宾语 the room 的状态。",
+      "difficulty": 3,
+      "tags": [
+        "宾语补足语"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-012"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「校园」？",
+      "options": [
+        "lecture",
+        "campus",
+        "locker",
+        "freshman"
+      ],
+      "answer": "B",
+      "analysis": "campus 的意思是校园。",
+      "difficulty": 2,
+      "tags": [
+        "校园设施"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-013"
+    },
+    {
+      "type": "single",
+      "stem": "「lecture」的中文意思是哪一个？",
+      "options": [
+        "校园",
+        "储物柜",
+        "讲座",
+        "新生"
+      ],
+      "answer": "C",
+      "analysis": "lecture 的意思是讲座。",
+      "difficulty": 2,
+      "tags": [
+        "校园设施"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-014"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「储物柜」的单词。",
+      "options": [
+        "campus",
+        "lecture",
+        "freshman",
+        "locker"
+      ],
+      "answer": "D",
+      "analysis": "表示储物柜的单词是 locker。",
+      "difficulty": 3,
+      "tags": [
+        "校园设施"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「新生」？",
+      "options": [
+        "freshman",
+        "campus",
+        "lecture",
+        "locker"
+      ],
+      "answer": "A",
+      "analysis": "freshman 的意思是新生。",
+      "difficulty": 3,
+      "tags": [
+        "校园设施"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-016"
+    },
+    {
+      "type": "single",
+      "stem": "开学第一天，想问好并说出自己的名字，哪一句合适？",
+      "options": [
+        "Hi, my name are Lin",
+        "Hi, your name is Lin",
+        "Hi, my name is Lin",
+        "Hi, my name Lin is"
+      ],
+      "answer": "C",
+      "analysis": "问候并自报姓名用 Hi, my name is。",
+      "difficulty": 2,
+      "tags": [
+        "问候并介绍自己"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-017"
+    },
+    {
+      "type": "single",
+      "stem": "对方说 Nice to meet you. 你应回答什么？",
+      "options": [
+        "See you yesterday",
+        "Nice to meeting you too",
+        "Nice to meets you too",
+        "Nice to meet you too"
+      ],
+      "answer": "D",
+      "analysis": "回应 Nice to meet you 时加上 too。",
+      "difficulty": 2,
+      "tags": [
+        "问候并介绍自己"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-018"
+    },
+    {
+      "type": "single",
+      "stem": "想告诉同学自己在三班，哪一句合适？",
+      "options": [
+        "I am in Class 3",
+        "I am at Class 3",
+        "I is in Class 3",
+        "He is in Class 3"
+      ],
+      "answer": "A",
+      "analysis": "说明自己的班级用 I am in Class 3。",
+      "difficulty": 3,
+      "tags": [
+        "问候并介绍自己"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-019"
+    },
+    {
+      "type": "single",
+      "stem": "早上在教学楼遇见老师，哪一句是问候？",
+      "options": [
+        "Good mornings",
+        "Good morning",
+        "Goodbye",
+        "Good afternoon"
+      ],
+      "answer": "B",
+      "analysis": "Good morning 用来问候早晨。",
+      "difficulty": 3,
+      "tags": [
+        "问候并介绍自己"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-020"
+    },
+    {
+      "type": "single",
+      "stem": "Lin is a new student. She is in Class 3. Her first lecture is on Monday. Lin 是什么身份？",
+      "options": [
+        "老师",
+        "医生",
+        "司机",
+        "新生"
+      ],
+      "answer": "D",
+      "analysis": "短文写 She is a new student。",
+      "difficulty": 2,
+      "tags": [
+        "读新生简介"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-021"
+    },
+    {
+      "type": "single",
+      "stem": "Lin is a new student. She is in Class 3. Her first lecture is on Monday. 她在哪个班？",
+      "options": [
+        "三班",
+        "一班",
+        "五班",
+        "九班"
+      ],
+      "answer": "A",
+      "analysis": "短文写 She is in Class 3。",
+      "difficulty": 2,
+      "tags": [
+        "读新生简介"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-022"
+    },
+    {
+      "type": "single",
+      "stem": "Lin is a new student. She is in Class 3. Her first lecture is on Monday. 她的第一堂讲座在哪一天？",
+      "options": [
+        "星期二",
+        "星期一",
+        "星期五",
+        "星期日"
+      ],
+      "answer": "B",
+      "analysis": "短文写 on Monday。",
+      "difficulty": 3,
+      "tags": [
+        "读新生简介"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-023"
+    },
+    {
+      "type": "single",
+      "stem": "Lin is a new student. She is in Class 3. Her first lecture is on Monday. 哪一句和短文一致？",
+      "options": [
+        "Lin is a teacher",
+        "Lin is in Class 9",
+        "Lin has a lecture on Monday",
+        "The lecture is on Friday"
+      ],
+      "answer": "C",
+      "analysis": "短文只说她是新生，周一有讲座。",
+      "difficulty": 3,
+      "tags": [
+        "读新生简介"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-024"
+    },
+    {
+      "type": "single",
+      "stem": "要点：姓名林晓、三班、喜欢音乐。哪一句三个要点都有？",
+      "options": [
+        "I am Lin Xiao in Class 3, and I like music",
+        "I am Lin Xiao in Class 3",
+        "I like music and football",
+        "I am Lin Xiao in Class 3, and I like football"
+      ],
+      "answer": "A",
+      "analysis": "姓名、班级和音乐三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写自我介绍"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-025"
+    },
+    {
+      "type": "single",
+      "stem": "想用邮件向笔友介绍自己是新生，哪一句合适？",
+      "options": [
+        "I is a new student at this school",
+        "I am a new student at this school",
+        "I am an new student at this school",
+        "I not am a new student at this school"
+      ],
+      "answer": "B",
+      "analysis": "介绍自己的身份用 I am a new student。",
+      "difficulty": 2,
+      "tags": [
+        "写自我介绍"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-026"
+    },
+    {
+      "type": "single",
+      "stem": "自我介绍要写爱好，哪一句在写爱好？",
+      "options": [
+        "The campus is large",
+        "Monday is a day",
+        "I enjoy playing basketball",
+        "Class 3 is a room"
+      ],
+      "answer": "C",
+      "analysis": "enjoy playing basketball 是在说爱好。",
+      "difficulty": 3,
+      "tags": [
+        "写自我介绍"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合放在自我介绍的开头？",
+      "options": [
+        "Hello, let me to introduce myself",
+        "Hello, let me introducing myself",
+        "Hello, let me introduce me",
+        "Hello, let me introduce myself"
+      ],
+      "answer": "D",
+      "analysis": "自我介绍开头常用 Hello, let me introduce myself。",
+      "difficulty": 3,
+      "tags": [
+        "写自我介绍"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-028"
+    },
+    {
+      "type": "single",
+      "stem": "一般疑问句 Are you in Class 3? 句末通常用什么语调？",
+      "options": [
+        "降调",
+        "升调",
+        "每个词都重读",
+        "没有语调"
+      ],
+      "answer": "B",
+      "analysis": "一般疑问句句末通常用升调。",
+      "difficulty": 2,
+      "tags": [
+        "句末升调和降调"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-029"
+    },
+    {
+      "type": "single",
+      "stem": "陈述句 I am a new student. 句末通常用什么语调？",
+      "options": [
+        "升调",
+        "先升后降再升",
+        "降调",
+        "只在 student 上不停"
+      ],
+      "answer": "C",
+      "analysis": "陈述句句末通常用降调。",
+      "difficulty": 2,
+      "tags": [
+        "句末升调和降调"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-030"
+    },
+    {
+      "type": "single",
+      "stem": "特殊疑问句 Where is the lecture? 句末通常用什么语调？",
+      "options": [
+        "升调",
+        "和一般疑问句相同的升调",
+        "只在 where 上上升",
+        "降调"
+      ],
+      "answer": "D",
+      "analysis": "特殊疑问句句末通常用降调。",
+      "difficulty": 3,
+      "tags": [
+        "句末升调和降调"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句朗读时句末通常用升调？",
+      "options": [
+        "Is the locker yours",
+        "The locker is mine",
+        "Where is the locker",
+        "She is a freshman"
+      ],
+      "answer": "A",
+      "analysis": "Is the locker yours 是一般疑问句，句末用升调。",
+      "difficulty": 3,
+      "tags": [
+        "句末升调和降调"
+      ],
+      "source": "教材同步 · 必修第一册 欢迎单元 Welcome Unit",
+      "id": "english-h1-r01-必修第一册-032"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「课程」？",
+      "options": [
+        "homework",
+        "quiz",
+        "course",
+        "grade"
+      ],
+      "answer": "C",
+      "analysis": "course 的意思是课程。",
+      "difficulty": 2,
+      "tags": [
+        "课程与作业"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-033"
+    },
+    {
+      "type": "single",
+      "stem": "「homework」的中文意思是哪一个？",
+      "options": [
+        "课程",
+        "小测验",
+        "成绩",
+        "家庭作业"
+      ],
+      "answer": "D",
+      "analysis": "homework 的意思是家庭作业。",
+      "difficulty": 2,
+      "tags": [
+        "课程与作业"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-034"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「小测验」的单词。",
+      "options": [
+        "quiz",
+        "course",
+        "homework",
+        "grade"
+      ],
+      "answer": "A",
+      "analysis": "表示小测验的单词是 quiz。",
+      "difficulty": 3,
+      "tags": [
+        "课程与作业"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-035"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「成绩」？",
+      "options": [
+        "course",
+        "grade",
+        "homework",
+        "quiz"
+      ],
+      "answer": "B",
+      "analysis": "grade 的意思是成绩。",
+      "difficulty": 3,
+      "tags": [
+        "课程与作业"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-036"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「挑战」？",
+      "options": [
+        "debate",
+        "volunteer",
+        "confident",
+        "challenge"
+      ],
+      "answer": "D",
+      "analysis": "challenge 的意思是挑战。",
+      "difficulty": 2,
+      "tags": [
+        "挑战与社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-037"
+    },
+    {
+      "type": "single",
+      "stem": "「debate」的中文意思是哪一个？",
+      "options": [
+        "辩论",
+        "挑战",
+        "志愿者",
+        "自信的"
+      ],
+      "answer": "A",
+      "analysis": "debate 的意思是辩论。",
+      "difficulty": 2,
+      "tags": [
+        "挑战与社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-038"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「志愿者」的单词。",
+      "options": [
+        "challenge",
+        "volunteer",
+        "debate",
+        "confident"
+      ],
+      "answer": "B",
+      "analysis": "表示志愿者的单词是 volunteer。",
+      "difficulty": 3,
+      "tags": [
+        "挑战与社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「自信的」？",
+      "options": [
+        "challenge",
+        "debate",
+        "confident",
+        "volunteer"
+      ],
+      "answer": "C",
+      "analysis": "confident 的意思是自信的。",
+      "difficulty": 3,
+      "tags": [
+        "挑战与社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-040"
+    },
+    {
+      "type": "single",
+      "stem": "The tall boy in blue 是什么短语？",
+      "options": [
+        "名词短语",
+        "动词短语",
+        "介词单独成句",
+        "副词短语"
+      ],
+      "answer": "A",
+      "analysis": "中心词 boy 是名词，前面有限定和形容词。",
+      "difficulty": 2,
+      "tags": [
+        "名词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-041"
+    },
+    {
+      "type": "single",
+      "stem": "My new schoolbag 在句中常作什么？",
+      "options": [
+        "谓语",
+        "主语或宾语",
+        "系动词",
+        "助动词"
+      ],
+      "answer": "B",
+      "analysis": "名词短语可以作主语或宾语，不能单独作谓语。",
+      "difficulty": 2,
+      "tags": [
+        "名词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-042"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个是名词短语？",
+      "options": [
+        "runs quickly",
+        "very carefully",
+        "a difficult maths course",
+        "looks happy"
+      ],
+      "answer": "C",
+      "analysis": "course 是名词中心词，前面有冠词和形容词。",
+      "difficulty": 3,
+      "tags": [
+        "名词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-043"
+    },
+    {
+      "type": "single",
+      "stem": "She joined the school debate team. 宾语是哪一个？",
+      "options": [
+        "She",
+        "joined",
+        "school 这个单词单独",
+        "the school debate team"
+      ],
+      "answer": "D",
+      "analysis": "the school debate team 是名词短语，作 joined 的宾语。",
+      "difficulty": 3,
+      "tags": [
+        "名词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-044"
+    },
+    {
+      "type": "single",
+      "stem": "The question is very difficult. very difficult 是什么？",
+      "options": [
+        "名词短语作主语",
+        "形容词短语作表语",
+        "动词短语作谓语",
+        "介词短语作宾语"
+      ],
+      "answer": "B",
+      "analysis": "difficult 是形容词，very 修饰它，放在系动词后面作表语。",
+      "difficulty": 2,
+      "tags": [
+        "形容词短语和副词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-045"
+    },
+    {
+      "type": "single",
+      "stem": "He spoke quite clearly. quite clearly 是什么？",
+      "options": [
+        "名词短语作宾语",
+        "形容词短语作表语",
+        "副词短语作状语",
+        "双宾语"
+      ],
+      "answer": "C",
+      "analysis": "clearly 是副词，修饰 spoke，作状语。",
+      "difficulty": 2,
+      "tags": [
+        "形容词短语和副词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-046"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个是形容词短语？",
+      "options": [
+        "the maths course",
+        "speak English",
+        "in the morning",
+        "good at maths"
+      ],
+      "answer": "D",
+      "analysis": "good 是形容词，at maths 补充说明它。",
+      "difficulty": 3,
+      "tags": [
+        "形容词短语和副词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-047"
+    },
+    {
+      "type": "single",
+      "stem": "She is afraid of the quiz. afraid of the quiz 说明的是哪一个？",
+      "options": [
+        "She",
+        "is",
+        "the 这个词",
+        "句号"
+      ],
+      "answer": "A",
+      "analysis": "表语说明主语 She 的状态。",
+      "difficulty": 3,
+      "tags": [
+        "形容词短语和副词短语"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-048"
+    },
+    {
+      "type": "single",
+      "stem": "想说自己最喜欢英语课，哪一句合适？",
+      "options": [
+        "Your favourite course is English",
+        "My favourite course are English",
+        "My favourite course is English",
+        "My favorites course is English"
+      ],
+      "answer": "C",
+      "analysis": "说最喜欢的课程用 My favourite course is。",
+      "difficulty": 2,
+      "tags": [
+        "谈论课程和社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-049"
+    },
+    {
+      "type": "single",
+      "stem": "同学建议你参加辩论社，你愿意，应回答什么？",
+      "options": [
+        "That sounds good. I will joined",
+        "That sounds good. I will to join",
+        "That sounds good. I will joins",
+        "That sounds good. I will join"
+      ],
+      "answer": "D",
+      "analysis": "接受建议可以说 That sounds good。",
+      "difficulty": 2,
+      "tags": [
+        "谈论课程和社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-050"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方有没有加入社团，哪一句合适？",
+      "options": [
+        "Have you joined a club",
+        "Have you joined an club",
+        "Have you join a club",
+        "Have you joinned a club"
+      ],
+      "answer": "A",
+      "analysis": "询问对方用 Have you joined a club。",
+      "difficulty": 3,
+      "tags": [
+        "谈论课程和社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-051"
+    },
+    {
+      "type": "single",
+      "stem": "想说明参加志愿者活动让自己更自信，哪一句合适？",
+      "options": [
+        "Volunteering make me more confident",
+        "Volunteering makes me more confident",
+        "Vollunteering makes me more confident",
+        "Volunteering makes I more confident"
+      ],
+      "answer": "B",
+      "analysis": "makes me more confident 说明活动带来的变化。",
+      "difficulty": 3,
+      "tags": [
+        "谈论课程和社团"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-052"
+    },
+    {
+      "type": "single",
+      "stem": "Chen likes his English course, but the maths quiz is a challenge. He also joins the debate club. Chen 喜欢哪一门课？",
+      "options": [
+        "数学",
+        "历史",
+        "音乐",
+        "英语"
+      ],
+      "answer": "D",
+      "analysis": "短文写 likes his English course。",
+      "difficulty": 2,
+      "tags": [
+        "读校园生活短文"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-053"
+    },
+    {
+      "type": "single",
+      "stem": "Chen likes his English course, but the maths quiz is a challenge. He also joins the debate club. 什么对他来说是挑战？",
+      "options": [
+        "数学小测验",
+        "英语课",
+        "辩论社",
+        "校园"
+      ],
+      "answer": "A",
+      "analysis": "短文写 the maths quiz is a challenge。",
+      "difficulty": 2,
+      "tags": [
+        "读校园生活短文"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-054"
+    },
+    {
+      "type": "single",
+      "stem": "Chen likes his English course, but the maths quiz is a challenge. He also joins the debate club. 他参加了什么社团？",
+      "options": [
+        "音乐社",
+        "辩论社",
+        "篮球队",
+        "科学社"
+      ],
+      "answer": "B",
+      "analysis": "短文写 the debate club。",
+      "difficulty": 3,
+      "tags": [
+        "读校园生活短文"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-055"
+    },
+    {
+      "type": "single",
+      "stem": "Chen likes his English course, but the maths quiz is a challenge. He also joins the debate club. 哪一句和短文一致？",
+      "options": [
+        "Chen hates English",
+        "The English quiz is a challenge",
+        "Chen joins the debate club",
+        "Chen joins the music club"
+      ],
+      "answer": "C",
+      "analysis": "挑战的是数学小测验，不是英语课。",
+      "difficulty": 3,
+      "tags": [
+        "读校园生活短文"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-056"
+    },
+    {
+      "type": "single",
+      "stem": "要点：想加入辩论社、喜欢讨论、每周五有空。哪一句三个要点都有？",
+      "options": [
+        "I want to join the debate club because I like discussion and I am free on Friday",
+        "I want to join the debate club",
+        "I am free on Friday",
+        "I like music on Monday"
+      ],
+      "answer": "A",
+      "analysis": "三个要点要同时出现。",
+      "difficulty": 2,
+      "tags": [
+        "写社团申请句"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-057"
+    },
+    {
+      "type": "single",
+      "stem": "申请句要说明理由，哪一句有理由？",
+      "options": [
+        "The club is a room",
+        "I want to join because I like debate",
+        "Friday is a day",
+        "Please open the door"
+      ],
+      "answer": "B",
+      "analysis": "because 后面是加入的理由。",
+      "difficulty": 2,
+      "tags": [
+        "写社团申请句"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-058"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为申请的开头？",
+      "options": [
+        "I would liked to join the debate club",
+        "I would like to joining the debate club",
+        "I would like to join the debate club",
+        "I would like to joins the debate club"
+      ],
+      "answer": "C",
+      "analysis": "申请开头可以直接说 I would like to join。",
+      "difficulty": 3,
+      "tags": [
+        "写社团申请句"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-059"
+    },
+    {
+      "type": "single",
+      "stem": "老师要求用现在时介绍自己的空闲时间，哪一句符合？",
+      "options": [
+        "I was free in 1990 only",
+        "I will was free",
+        "I am free in Friday afternoon",
+        "I am free on Friday afternoon"
+      ],
+      "answer": "D",
+      "analysis": "现在的空闲时间用 I am free。",
+      "difficulty": 3,
+      "tags": [
+        "写社团申请句"
+      ],
+      "source": "教材同步 · 必修第一册 第1单元 Teenage Life",
+      "id": "english-h1-r01-必修第一册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「目的地」？",
+      "options": [
+        "brochure",
+        "destination",
+        "accommodation",
+        "itinerary"
+      ],
+      "answer": "B",
+      "analysis": "destination 的意思是目的地。",
+      "difficulty": 2,
+      "tags": [
+        "旅行安排"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「brochure」的中文意思是哪一个？",
+      "options": [
+        "目的地",
+        "住宿",
+        "小册子",
+        "行程"
+      ],
+      "answer": "C",
+      "analysis": "brochure 的意思是小册子。",
+      "difficulty": 2,
+      "tags": [
+        "旅行安排"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「住宿」的单词。",
+      "options": [
+        "destination",
+        "brochure",
+        "itinerary",
+        "accommodation"
+      ],
+      "answer": "D",
+      "analysis": "表示住宿的单词是 accommodation。",
+      "difficulty": 3,
+      "tags": [
+        "旅行安排"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「行程」？",
+      "options": [
+        "itinerary",
+        "destination",
+        "brochure",
+        "accommodation"
+      ],
+      "answer": "A",
+      "analysis": "itinerary 的意思是行程。",
+      "difficulty": 3,
+      "tags": [
+        "旅行安排"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-064"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「城堡」？",
+      "options": [
+        "waterfall",
+        "temple",
+        "castle",
+        "scenery"
+      ],
+      "answer": "C",
+      "analysis": "castle 的意思是城堡。",
+      "difficulty": 2,
+      "tags": [
+        "景点"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-065"
+    },
+    {
+      "type": "single",
+      "stem": "「waterfall」的中文意思是哪一个？",
+      "options": [
+        "城堡",
+        "寺庙",
+        "风景",
+        "瀑布"
+      ],
+      "answer": "D",
+      "analysis": "waterfall 的意思是瀑布。",
+      "difficulty": 2,
+      "tags": [
+        "景点"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-066"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「寺庙」的单词。",
+      "options": [
+        "temple",
+        "castle",
+        "waterfall",
+        "scenery"
+      ],
+      "answer": "A",
+      "analysis": "表示寺庙的单词是 temple。",
+      "difficulty": 3,
+      "tags": [
+        "景点"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-067"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「风景」？",
+      "options": [
+        "castle",
+        "scenery",
+        "waterfall",
+        "temple"
+      ],
+      "answer": "B",
+      "analysis": "scenery 的意思是风景。",
+      "difficulty": 3,
+      "tags": [
+        "景点"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-068"
+    },
+    {
+      "type": "single",
+      "stem": "I ___ Tom at the station tomorrow. 表示已经安排好的见面，横线处填哪一个？",
+      "options": [
+        "meet",
+        "was meeting",
+        "met",
+        "am meeting"
+      ],
+      "answer": "D",
+      "analysis": "已经安排的将来用现在进行时 am meeting。",
+      "difficulty": 2,
+      "tags": [
+        "现在进行时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-069"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示已经安排好的将来？",
+      "options": [
+        "We are flying to Xi'an next Friday",
+        "We fly every Friday",
+        "We flew last Friday",
+        "Birds are animals"
+      ],
+      "answer": "A",
+      "analysis": "next Friday 加上现在进行时，表示已安排的行程。",
+      "difficulty": 2,
+      "tags": [
+        "现在进行时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-070"
+    },
+    {
+      "type": "single",
+      "stem": "She is leaving for Beijing tonight. 这句主要在说什么？",
+      "options": [
+        "今晚正在睡觉",
+        "今晚已经安排离开",
+        "昨晚已经离开",
+        "她讨厌北京"
+      ],
+      "answer": "B",
+      "analysis": "is leaving 加将来时间，表示安排。",
+      "difficulty": 3,
+      "tags": [
+        "现在进行时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-071"
+    },
+    {
+      "type": "single",
+      "stem": "计划明天参观城堡，哪一句合适？",
+      "options": [
+        "We visit the castle yesterday",
+        "We visited the castle tomorrow",
+        "We are visiting the castle tomorrow",
+        "We are visit tomorrow"
+      ],
+      "answer": "C",
+      "analysis": "tomorrow 不能和过去式 visited 搭配，安排用 are visiting。",
+      "difficulty": 3,
+      "tags": [
+        "现在进行时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-072"
+    },
+    {
+      "type": "single",
+      "stem": "I will call you when I ___ there. 横线处填哪一个？",
+      "options": [
+        "arrive",
+        "will arrive",
+        "arrived",
+        "am arrived"
+      ],
+      "answer": "A",
+      "analysis": "when 从句里用一般现在时表示将来。",
+      "difficulty": 2,
+      "tags": [
+        "时间从句用现在时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-073"
+    },
+    {
+      "type": "single",
+      "stem": "If it ___ tomorrow, we will stay in. 横线处填哪一个？",
+      "options": [
+        "will rain",
+        "rains",
+        "rained",
+        "is rain"
+      ],
+      "answer": "B",
+      "analysis": "if 条件从句不用 will，用 rains。",
+      "difficulty": 2,
+      "tags": [
+        "时间从句用现在时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-074"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "I will tell her as soon as she will come",
+        "I tell her as soon as she will come",
+        "I will tell her as soon as she comes",
+        "I told her as soon as she will come tomorrow"
+      ],
+      "answer": "C",
+      "analysis": "as soon as 从句用现在时，主句用 will。",
+      "difficulty": 3,
+      "tags": [
+        "时间从句用现在时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-075"
+    },
+    {
+      "type": "single",
+      "stem": "We will start after the guide ___. 横线处填哪一个？",
+      "options": [
+        "will arrive",
+        "arrive",
+        "is arrive",
+        "arrives"
+      ],
+      "answer": "D",
+      "analysis": "after 引导的时间从句用 arrives。",
+      "difficulty": 3,
+      "tags": [
+        "时间从句用现在时表将来"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-076"
+    },
+    {
+      "type": "single",
+      "stem": "想告诉同学周五已经订好去西安的机票，哪一句合适？",
+      "options": [
+        "We flew to Xi'an tomorrow",
+        "We are flying to Xi'an on Friday",
+        "We is flying to Xi'an on Friday",
+        "We are fly to Xi'an on Friday"
+      ],
+      "answer": "B",
+      "analysis": "已经安排的行程用现在进行时。",
+      "difficulty": 2,
+      "tags": [
+        "谈论旅行计划"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-077"
+    },
+    {
+      "type": "single",
+      "stem": "朋友邀请你一起去看瀑布，你愿意，应回答什么？",
+      "options": [
+        "Yes, I would loved to",
+        "Yes, I would to love to",
+        "Yes, I would love to",
+        "Yes, I would loves to"
+      ],
+      "answer": "C",
+      "analysis": "接受邀请可以说 Yes, I would love to。",
+      "difficulty": 2,
+      "tags": [
+        "谈论旅行计划"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-078"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方的住宿订在哪里，哪一句合适？",
+      "options": [
+        "Where are your accommodation",
+        "Where is your accommodasion",
+        "Where is accommodation your",
+        "Where is your accommodation"
+      ],
+      "answer": "D",
+      "analysis": "询问住宿地点用 Where is your accommodation。",
+      "difficulty": 3,
+      "tags": [
+        "谈论旅行计划"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-079"
+    },
+    {
+      "type": "single",
+      "stem": "想建议先看行程再出发，哪一句合适？",
+      "options": [
+        "Let's check the itinerary before we leave",
+        "Let's to check the itinerary before we leave",
+        "Let's check the itinerery before we leave",
+        "We left tomorrow"
+      ],
+      "answer": "A",
+      "analysis": "提建议可以用 Let's check the itinerary。",
+      "difficulty": 3,
+      "tags": [
+        "谈论旅行计划"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-080"
+    },
+    {
+      "type": "single",
+      "stem": "Anna is travelling to Xi'an next Friday. She is staying in a small hotel. Her itinerary includes a temple and a museum. Anna 什么时候去西安？",
+      "options": [
+        "上周五",
+        "明年",
+        "下周五",
+        "昨天"
+      ],
+      "answer": "C",
+      "analysis": "短文写 next Friday。",
+      "difficulty": 2,
+      "tags": [
+        "读行程短文"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-081"
+    },
+    {
+      "type": "single",
+      "stem": "Anna is travelling to Xi'an next Friday. She is staying in a small hotel. Her itinerary includes a temple and a museum. 她住在哪里？",
+      "options": [
+        "城堡里",
+        "学校宿舍",
+        "瀑布旁边",
+        "一家小旅馆"
+      ],
+      "answer": "D",
+      "analysis": "短文写 a small hotel。",
+      "difficulty": 2,
+      "tags": [
+        "读行程短文"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-082"
+    },
+    {
+      "type": "single",
+      "stem": "Anna is travelling to Xi'an next Friday. She is staying in a small hotel. Her itinerary includes a temple and a museum. 行程里包含什么？",
+      "options": [
+        "寺庙和博物馆",
+        "海滩和冰川",
+        "农场和工厂",
+        "车站和机场"
+      ],
+      "answer": "A",
+      "analysis": "短文写 a temple and a museum。",
+      "difficulty": 3,
+      "tags": [
+        "读行程短文"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-083"
+    },
+    {
+      "type": "single",
+      "stem": "Anna is travelling to Xi'an next Friday. She is staying in a small hotel. Her itinerary includes a temple and a museum. 作者的态度更接近哪一种？",
+      "options": [
+        "强烈反对这次旅行",
+        "只是在说明已经安排的计划",
+        "在批评旅馆",
+        "在请求救援"
+      ],
+      "answer": "B",
+      "analysis": "短文只列时间和安排，没有表示反对。",
+      "difficulty": 3,
+      "tags": [
+        "读行程短文"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-084"
+    },
+    {
+      "type": "single",
+      "stem": "要点：周五出发、住小旅馆、去看兵马俑。哪一句三个要点都有？",
+      "options": [
+        "We are leaving on Friday",
+        "The hotel is small",
+        "I like museums",
+        "We are leaving on Friday, staying in a small hotel and visiting the Terracotta Army"
+      ],
+      "answer": "D",
+      "analysis": "出发、住宿和景点都要写到。",
+      "difficulty": 2,
+      "tags": [
+        "写行程邮件"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-085"
+    },
+    {
+      "type": "single",
+      "stem": "邮件里表示已经订好车票，哪一句合适？",
+      "options": [
+        "I have already booked the train ticket",
+        "I have already book the train ticket",
+        "I not have already booked the train ticket",
+        "I have alreedy booked the train ticket"
+      ],
+      "answer": "A",
+      "analysis": "已经订好用 have booked。",
+      "difficulty": 2,
+      "tags": [
+        "写行程邮件"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-086"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为行程邮件的开头？",
+      "options": [
+        "I am write to tell you about my trip",
+        "I am writing to tell you about my trip",
+        "I am writing to telling you about my trip",
+        "I am writing to tells you about my trip"
+      ],
+      "answer": "B",
+      "analysis": "说明写信目的可以用 I am writing to tell you。",
+      "difficulty": 3,
+      "tags": [
+        "写行程邮件"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-087"
+    },
+    {
+      "type": "single",
+      "stem": "想写如果下雨就改去博物馆，哪一句正确？",
+      "options": [
+        "If it will rain, we go to the museum",
+        "If it rains, we went tomorrow",
+        "If it rains, we will go to the museum",
+        "If rains it, we will go"
+      ],
+      "answer": "C",
+      "analysis": "if 从句用 rains，主句用 will go。",
+      "difficulty": 3,
+      "tags": [
+        "写行程邮件"
+      ],
+      "source": "教材同步 · 必修第一册 第2单元 Travelling Around",
+      "id": "english-h1-r01-必修第一册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「马拉松」？",
+      "options": [
+        "marathon",
+        "stadium",
+        "coach",
+        "medal"
+      ],
+      "answer": "A",
+      "analysis": "marathon 的意思是马拉松。",
+      "difficulty": 2,
+      "tags": [
+        "运动项目"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「stadium」的中文意思是哪一个？",
+      "options": [
+        "马拉松",
+        "体育场",
+        "教练",
+        "奖牌"
+      ],
+      "answer": "B",
+      "analysis": "stadium 的意思是体育场。",
+      "difficulty": 2,
+      "tags": [
+        "运动项目"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「教练」的单词。",
+      "options": [
+        "marathon",
+        "stadium",
+        "coach",
+        "medal"
+      ],
+      "answer": "C",
+      "analysis": "表示教练的单词是 coach。",
+      "difficulty": 3,
+      "tags": [
+        "运动项目"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「奖牌」？",
+      "options": [
+        "marathon",
+        "stadium",
+        "coach",
+        "medal"
+      ],
+      "answer": "D",
+      "analysis": "medal 的意思是奖牌。",
+      "difficulty": 3,
+      "tags": [
+        "运动项目"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-092"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「体能」？",
+      "options": [
+        "muscle",
+        "fitness",
+        "diet",
+        "injury"
+      ],
+      "answer": "B",
+      "analysis": "fitness 的意思是体能。",
+      "difficulty": 2,
+      "tags": [
+        "健身与健康"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-093"
+    },
+    {
+      "type": "single",
+      "stem": "「muscle」的中文意思是哪一个？",
+      "options": [
+        "体能",
+        "日常饮食",
+        "肌肉",
+        "损伤"
+      ],
+      "answer": "C",
+      "analysis": "muscle 的意思是肌肉。",
+      "difficulty": 2,
+      "tags": [
+        "健身与健康"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-094"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「日常饮食」的单词。",
+      "options": [
+        "fitness",
+        "muscle",
+        "injury",
+        "diet"
+      ],
+      "answer": "D",
+      "analysis": "表示日常饮食的单词是 diet。",
+      "difficulty": 3,
+      "tags": [
+        "健身与健康"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-095"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「损伤」？",
+      "options": [
+        "injury",
+        "fitness",
+        "muscle",
+        "diet"
+      ],
+      "answer": "A",
+      "analysis": "injury 的意思是损伤。",
+      "difficulty": 3,
+      "tags": [
+        "健身与健康"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-096"
+    },
+    {
+      "type": "single",
+      "stem": "She can swim, ___? 横线处填哪一个？",
+      "options": [
+        "can she",
+        "can't he",
+        "can't she",
+        "doesn't she"
+      ],
+      "answer": "C",
+      "analysis": "前面是肯定的 can，附加问句用否定 can't she。",
+      "difficulty": 2,
+      "tags": [
+        "附加疑问句"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-097"
+    },
+    {
+      "type": "single",
+      "stem": "They didn't win, ___? 横线处填哪一个？",
+      "options": [
+        "didn't they",
+        "do they",
+        "won they",
+        "did they"
+      ],
+      "answer": "D",
+      "analysis": "前面是否定的 didn't，附加问句用肯定 did they。",
+      "difficulty": 2,
+      "tags": [
+        "附加疑问句"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-098"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的附加问句是正确的？",
+      "options": [
+        "He is a coach, isn't he",
+        "He is a coach, is he",
+        "He is a coach, isn't she",
+        "He is a coach, doesn't he"
+      ],
+      "answer": "A",
+      "analysis": "is 的否定附加问句是 isn't he。",
+      "difficulty": 3,
+      "tags": [
+        "附加疑问句"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-099"
+    },
+    {
+      "type": "single",
+      "stem": "You have finished the race, ___? 横线处填哪一个？",
+      "options": [
+        "have you",
+        "haven't you",
+        "didn't you",
+        "don't you"
+      ],
+      "answer": "B",
+      "analysis": "have 是助动词，肯定句后面用 haven't you。",
+      "difficulty": 3,
+      "tags": [
+        "附加疑问句"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-100"
+    }
+  ]
+}

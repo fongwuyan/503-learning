@@ -1,0 +1,1378 @@
+{
+  "subject": "english",
+  "grade": "h1",
+  "id": "r01-必修第一册-p2",
+  "title": "必修第一册（2）",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "She runs very quickly. very quickly 修饰哪一个？",
+      "options": [
+        "She",
+        "very 单独",
+        "句号",
+        "runs"
+      ],
+      "answer": "D",
+      "analysis": "副词短语修饰动词 runs。",
+      "difficulty": 2,
+      "tags": [
+        "副词短语作状语"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个是副词短语？",
+      "options": [
+        "much more carefully",
+        "a careful coach",
+        "the big stadium",
+        "looks strong"
+      ],
+      "answer": "A",
+      "analysis": "carefully 是副词，much more 修饰它。",
+      "difficulty": 2,
+      "tags": [
+        "副词短语作状语"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "He trains quite hard before the marathon. quite hard 是什么成分？",
+      "options": [
+        "主语",
+        "状语",
+        "宾语",
+        "定语"
+      ],
+      "answer": "B",
+      "analysis": "quite hard 修饰 trains，作状语。",
+      "difficulty": 3,
+      "tags": [
+        "副词短语作状语"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句里的短语作状语？",
+      "options": [
+        "They are fairly good players",
+        "A fairly good player arrived",
+        "They played fairly well",
+        "The fairly big stadium is new"
+      ],
+      "answer": "C",
+      "analysis": "well 修饰 played。其余 fairly 修饰的是形容词。",
+      "difficulty": 3,
+      "tags": [
+        "副词短语作状语"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "朋友很少运动，你建议他每天步行，哪一句合适？",
+      "options": [
+        "You could walk for thirty minutes a day",
+        "You could walked for thirty minutes a day",
+        "You could walk for thirty minutes an day",
+        "You could to walk for thirty minutes a day"
+      ],
+      "answer": "A",
+      "analysis": "提建议可以用 You could。",
+      "difficulty": 2,
+      "tags": [
+        "提出运动建议"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "教练说 Don't train when you are injured. 你明白了，应回答什么？",
+      "options": [
+        "I will train harder tonight",
+        "All right, I will rest",
+        "The muscle is a coach",
+        "Yesterday rest tomorrow"
+      ],
+      "answer": "B",
+      "analysis": "受伤时接受建议应该休息。",
+      "difficulty": 2,
+      "tags": [
+        "提出运动建议"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "想邀请同学周六一起去体育场跑步，哪一句合适？",
+      "options": [
+        "Shall we run at the stadium in Saturday",
+        "Shall we run at the stadium on Satturday",
+        "Shall we run at the stadium on Saturday",
+        "We ran tomorrow"
+      ],
+      "answer": "C",
+      "analysis": "发出邀请可以用 Shall we。",
+      "difficulty": 3,
+      "tags": [
+        "提出运动建议"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "想说明均衡饮食对体能有帮助，哪一句合适？",
+      "options": [
+        "A balanced diet help your fitness",
+        "An balanced diet helps your fitness",
+        "A balenced diet helps your fitness",
+        "A balanced diet helps your fitness"
+      ],
+      "answer": "D",
+      "analysis": "helps your fitness 说明饮食的作用。",
+      "difficulty": 3,
+      "tags": [
+        "提出运动建议"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "Li ran a marathon last Sunday and won a medal. His coach says he should rest because of a small injury. Li 参加了什么？",
+      "options": [
+        "游泳",
+        "马拉松",
+        "辩论",
+        "讲座"
+      ],
+      "answer": "B",
+      "analysis": "短文写 ran a marathon。",
+      "difficulty": 2,
+      "tags": [
+        "读比赛短文"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "Li ran a marathon last Sunday and won a medal. His coach says he should rest because of a small injury. 他得到了什么？",
+      "options": [
+        "一座城堡",
+        "一本小册子",
+        "一块奖牌",
+        "一个储物柜"
+      ],
+      "answer": "C",
+      "analysis": "短文写 won a medal。",
+      "difficulty": 2,
+      "tags": [
+        "读比赛短文"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "Li ran a marathon last Sunday and won a medal. His coach says he should rest because of a small injury. 教练为什么建议他休息？",
+      "options": [
+        "因为他输了",
+        "因为下周还有课",
+        "因为没有教练",
+        "因为有一点损伤"
+      ],
+      "answer": "D",
+      "analysis": "短文写 because of a small injury。",
+      "difficulty": 3,
+      "tags": [
+        "读比赛短文"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "Li ran a marathon last Sunday and won a medal. His coach says he should rest because of a small injury. 哪一句和短文一致？",
+      "options": [
+        "Li won a medal",
+        "Li lost the marathon",
+        "The coach wants him to train all night",
+        "Li has no injury"
+      ],
+      "answer": "A",
+      "analysis": "他赢了奖牌，但有一点损伤。",
+      "difficulty": 3,
+      "tags": [
+        "读比赛短文"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "要点：上周日马拉松、获得奖牌、教练建议休息。哪一句三个要点都有？",
+      "options": [
+        "Li ran a marathon",
+        "He won a medal",
+        "Li ran a marathon last Sunday, won a medal, and his coach told him to rest",
+        "The coach likes music"
+      ],
+      "answer": "C",
+      "analysis": "时间、结果和建议都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写运动简讯"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "简讯要用过去时写已经结束的比赛，哪一句符合？",
+      "options": [
+        "Our team wins the game yesterday",
+        "Our team will won yesterday",
+        "Won our team yesterday the game",
+        "Our team won the game yesterday"
+      ],
+      "answer": "D",
+      "analysis": "yesterday 搭配过去式 won。",
+      "difficulty": 2,
+      "tags": [
+        "写运动简讯"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合提醒读者注意伤病？",
+      "options": [
+        "Stop training if you feel an injury",
+        "Stop training if you feel a injury",
+        "Stop train if you feel an injury",
+        "Stop to train if you feel an injury"
+      ],
+      "answer": "A",
+      "analysis": "if you feel an injury 是在提醒。",
+      "difficulty": 3,
+      "tags": [
+        "写运动简讯"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "附加问句想确认读者已经看过通知，哪一句正确？",
+      "options": [
+        "You have read the notice, have you",
+        "You have read the notice, haven't you",
+        "You have read the notice, didn't he",
+        "You read the notice, aren't you"
+      ],
+      "answer": "B",
+      "analysis": "have 的否定附加问句是 haven't you。",
+      "difficulty": 3,
+      "tags": [
+        "写运动简讯"
+      ],
+      "source": "教材同步 · 必修第一册 第3单元 Sports and Fitness",
+      "id": "english-h1-r01-必修第一册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「地震」？",
+      "options": [
+        "flood",
+        "hurricane",
+        "drought",
+        "earthquake"
+      ],
+      "answer": "D",
+      "analysis": "earthquake 的意思是地震。",
+      "difficulty": 2,
+      "tags": [
+        "自然灾害"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "「flood」的中文意思是哪一个？",
+      "options": [
+        "洪水",
+        "地震",
+        "飓风",
+        "干旱"
+      ],
+      "answer": "A",
+      "analysis": "flood 的意思是洪水。",
+      "difficulty": 2,
+      "tags": [
+        "自然灾害"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「飓风」的单词。",
+      "options": [
+        "earthquake",
+        "hurricane",
+        "flood",
+        "drought"
+      ],
+      "answer": "B",
+      "analysis": "表示飓风的单词是 hurricane。",
+      "difficulty": 3,
+      "tags": [
+        "自然灾害"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「干旱」？",
+      "options": [
+        "earthquake",
+        "flood",
+        "drought",
+        "hurricane"
+      ],
+      "answer": "C",
+      "analysis": "drought 的意思是干旱。",
+      "difficulty": 3,
+      "tags": [
+        "自然灾害"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「救援」？",
+      "options": [
+        "rescue",
+        "shelter",
+        "survivor",
+        "warning"
+      ],
+      "answer": "A",
+      "analysis": "rescue 的意思是救援。",
+      "difficulty": 2,
+      "tags": [
+        "救援"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "「shelter」的中文意思是哪一个？",
+      "options": [
+        "救援",
+        "庇护所",
+        "幸存者",
+        "警报"
+      ],
+      "answer": "B",
+      "analysis": "shelter 的意思是庇护所。",
+      "difficulty": 2,
+      "tags": [
+        "救援"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「幸存者」的单词。",
+      "options": [
+        "rescue",
+        "shelter",
+        "survivor",
+        "warning"
+      ],
+      "answer": "C",
+      "analysis": "表示幸存者的单词是 survivor。",
+      "difficulty": 3,
+      "tags": [
+        "救援"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「警报」？",
+      "options": [
+        "rescue",
+        "shelter",
+        "survivor",
+        "warning"
+      ],
+      "answer": "D",
+      "analysis": "warning 的意思是警报。",
+      "difficulty": 3,
+      "tags": [
+        "救援"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "The girl ___ is singing is my classmate. 横线处填哪一个？",
+      "options": [
+        "which",
+        "who",
+        "where",
+        "whom"
+      ],
+      "answer": "B",
+      "analysis": "先行词是人，在从句中作主语，用 who。",
+      "difficulty": 2,
+      "tags": [
+        "关系代词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "The book ___ I bought is about disasters. 横线处填哪一个？",
+      "options": [
+        "who",
+        "where",
+        "that",
+        "whom"
+      ],
+      "answer": "C",
+      "analysis": "先行词是物，作宾语可以用 that。",
+      "difficulty": 2,
+      "tags": [
+        "关系代词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "I know the doctor which saved the child",
+        "I know the doctor where saved the child",
+        "I know the doctor he saved the child",
+        "I know the doctor who saved the child"
+      ],
+      "answer": "D",
+      "analysis": "doctor 是人，作主语用 who，不能用 which。",
+      "difficulty": 3,
+      "tags": [
+        "关系代词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "This is the warning ___ saved many lives. 横线处填哪一个？",
+      "options": [
+        "which",
+        "who",
+        "whom",
+        "where"
+      ],
+      "answer": "A",
+      "analysis": "warning 是物，作主语用 which。",
+      "difficulty": 3,
+      "tags": [
+        "关系代词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "The student ___ mother is a doctor sits here. 横线处填哪一个？",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "whom"
+      ],
+      "answer": "C",
+      "analysis": "mother 属于 the student，用 whose。",
+      "difficulty": 2,
+      "tags": [
+        "whose 和 whom"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "The man ___ we met is a survivor. 空格作 met 的宾语，且先行词是人，填哪一个？",
+      "options": [
+        "whose",
+        "which",
+        "where",
+        "whom"
+      ],
+      "answer": "D",
+      "analysis": "先行词是人，在从句中作宾语，用 whom。",
+      "difficulty": 2,
+      "tags": [
+        "whose 和 whom"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句用 whose 是正确的？",
+      "options": [
+        "I helped a boy whose house was flooded",
+        "I helped a boy who house was flooded",
+        "I helped a boy which house was flooded",
+        "I helped a boy whom house was flooded"
+      ],
+      "answer": "A",
+      "analysis": "house 属于 a boy，用 whose house。",
+      "difficulty": 3,
+      "tags": [
+        "whose 和 whom"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "The woman to ___ I spoke is a volunteer. 横线处填哪一个？",
+      "options": [
+        "whose",
+        "whom",
+        "which",
+        "where"
+      ],
+      "answer": "B",
+      "analysis": "介词 to 后面指人用 whom。",
+      "difficulty": 3,
+      "tags": [
+        "whose 和 whom"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "想告诉同学洪水很严重，哪一句合适？",
+      "options": [
+        "The flood are serious and many people need help",
+        "The flood is serious and many peoples need help",
+        "The flood is seriously and many people need help",
+        "The flood is serious and many people need help"
+      ],
+      "answer": "D",
+      "analysis": "说明灾情可以说 The flood is serious。",
+      "difficulty": 2,
+      "tags": [
+        "说明灾情并请求帮助"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "想请求对方捐出毯子，哪一句合适？",
+      "options": [
+        "Could you please donate some blankets",
+        "Could you please donate some blanket",
+        "Could you please donating some blankets",
+        "Could you please to donate some blankets"
+      ],
+      "answer": "A",
+      "analysis": "礼貌请求用 Could you please。",
+      "difficulty": 2,
+      "tags": [
+        "说明灾情并请求帮助"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "想表达对幸存者的担心，哪一句合适？",
+      "options": [
+        "I is worried about the survivors",
+        "I am worried about the survivors",
+        "He is worried about the survivors",
+        "I am worry about the survivors"
+      ],
+      "answer": "B",
+      "analysis": "I am worried about 用来表达担心。",
+      "difficulty": 3,
+      "tags": [
+        "说明灾情并请求帮助"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "同学说救援队已经出发，你表示庆幸，应回答什么？",
+      "options": [
+        "I am glad the team never left",
+        "I is glad the rescue team has left",
+        "I am glad the rescue team has left",
+        "He is glad the rescue team has left"
+      ],
+      "answer": "C",
+      "analysis": "表示庆幸可以说 I am glad。",
+      "difficulty": 3,
+      "tags": [
+        "说明灾情并请求帮助"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "A strong earthquake hit the town on Friday. Rescue teams found twenty survivors. The warning had been sent ten minutes earlier. 地震发生在哪一天？",
+      "options": [
+        "星期五",
+        "星期一",
+        "星期日",
+        "没有写日期"
+      ],
+      "answer": "A",
+      "analysis": "短文写 on Friday。",
+      "difficulty": 2,
+      "tags": [
+        "读灾害新闻"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "A strong earthquake hit the town on Friday. Rescue teams found twenty survivors. The warning had been sent ten minutes earlier. 救援队找到了多少幸存者？",
+      "options": [
+        "十人",
+        "二十人",
+        "两人",
+        "一百人"
+      ],
+      "answer": "B",
+      "analysis": "短文写 twenty survivors。",
+      "difficulty": 2,
+      "tags": [
+        "读灾害新闻"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "A strong earthquake hit the town on Friday. Rescue teams found twenty survivors. The warning had been sent ten minutes earlier. 警报是什么时候发出的？",
+      "options": [
+        "地震后一天",
+        "没有发出",
+        "地震前十分钟",
+        "地震前一小时"
+      ],
+      "answer": "C",
+      "analysis": "短文写 ten minutes earlier。",
+      "difficulty": 3,
+      "tags": [
+        "读灾害新闻"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "A strong earthquake hit the town on Friday. Rescue teams found twenty survivors. The warning had been sent ten minutes earlier. 哪一句和短文一致？",
+      "options": [
+        "The earthquake hit on Monday",
+        "No warning was sent",
+        "The town had no earthquake",
+        "Rescue teams found twenty survivors"
+      ],
+      "answer": "D",
+      "analysis": "人数和时间都要和短文一致。",
+      "difficulty": 3,
+      "tags": [
+        "读灾害新闻"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "要点：周五地震、找到二十名幸存者、警报提前十分钟。哪一句三个要点都有？",
+      "options": [
+        "An earthquake hit on Friday",
+        "An earthquake hit on Friday, rescue teams found twenty survivors, and the warning had been sent ten minutes earlier",
+        "Twenty people arrived",
+        "The warning was loud"
+      ],
+      "answer": "B",
+      "analysis": "三个要点都要写进同一句。",
+      "difficulty": 2,
+      "tags": [
+        "写灾害报道句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "报道已经结束的救援，哪一句时态合适？",
+      "options": [
+        "The team rescues five people yesterday",
+        "The team will rescued yesterday",
+        "The team rescued five people yesterday",
+        "Rescued the team yesterday five"
+      ],
+      "answer": "C",
+      "analysis": "yesterday 用过去式 rescued。",
+      "difficulty": 2,
+      "tags": [
+        "写灾害报道句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合提醒读者去庇护所？",
+      "options": [
+        "Please go to the neerest shelter",
+        "Please go to the nearrest shelter",
+        "Please go to the most near shelter",
+        "Please go to the nearest shelter"
+      ],
+      "answer": "D",
+      "analysis": "祈使句 Please go to 用来提醒。",
+      "difficulty": 3,
+      "tags": [
+        "写灾害报道句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "想用定语从句说明发出警报的电台，哪一句正确？",
+      "options": [
+        "The station that sent the warning is local",
+        "The station that sent the warning are local",
+        "The station where sent the warning",
+        "The station he sent the warning is local"
+      ],
+      "answer": "A",
+      "analysis": "station 是物，用 that，从句里不再重复主语。",
+      "difficulty": 3,
+      "tags": [
+        "写灾害报道句"
+      ],
+      "source": "教材同步 · 必修第一册 第4单元 Natural Disasters",
+      "id": "english-h1-r01-必修第一册-p2-044"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「方言」？",
+      "options": [
+        "character",
+        "accent",
+        "dialect",
+        "vocabulary"
+      ],
+      "answer": "C",
+      "analysis": "dialect 的意思是方言。",
+      "difficulty": 2,
+      "tags": [
+        "语言与文字"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-045"
+    },
+    {
+      "type": "single",
+      "stem": "「character」的中文意思是哪一个？",
+      "options": [
+        "方言",
+        "口音",
+        "词汇量",
+        "文字"
+      ],
+      "answer": "D",
+      "analysis": "character 的意思是文字。",
+      "difficulty": 2,
+      "tags": [
+        "语言与文字"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-046"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「口音」的单词。",
+      "options": [
+        "accent",
+        "dialect",
+        "character",
+        "vocabulary"
+      ],
+      "answer": "A",
+      "analysis": "表示口音的单词是 accent。",
+      "difficulty": 3,
+      "tags": [
+        "语言与文字"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-047"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「词汇量」？",
+      "options": [
+        "dialect",
+        "vocabulary",
+        "character",
+        "accent"
+      ],
+      "answer": "B",
+      "analysis": "vocabulary 的意思是词汇量。",
+      "difficulty": 3,
+      "tags": [
+        "语言与文字"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-048"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「不快乐的」？",
+      "options": [
+        "careful",
+        "writer",
+        "rewrite",
+        "unhappy"
+      ],
+      "answer": "D",
+      "analysis": "unhappy 的意思是不快乐的。",
+      "difficulty": 2,
+      "tags": [
+        "前缀和后缀"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-049"
+    },
+    {
+      "type": "single",
+      "stem": "「careful」的中文意思是哪一个？",
+      "options": [
+        "仔细的",
+        "不快乐的",
+        "作者",
+        "重写"
+      ],
+      "answer": "A",
+      "analysis": "careful 的意思是仔细的。",
+      "difficulty": 2,
+      "tags": [
+        "前缀和后缀"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-050"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「作者」的单词。",
+      "options": [
+        "unhappy",
+        "writer",
+        "careful",
+        "rewrite"
+      ],
+      "answer": "B",
+      "analysis": "表示作者的单词是 writer。",
+      "difficulty": 3,
+      "tags": [
+        "前缀和后缀"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-051"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「重写」？",
+      "options": [
+        "unhappy",
+        "careful",
+        "rewrite",
+        "writer"
+      ],
+      "answer": "C",
+      "analysis": "rewrite 的意思是重写。",
+      "difficulty": 3,
+      "tags": [
+        "前缀和后缀"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-052"
+    },
+    {
+      "type": "single",
+      "stem": "I remember the day ___ we met. 横线处填哪一个？",
+      "options": [
+        "when",
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer": "A",
+      "analysis": "先行词 the day 表示时间，用 when。",
+      "difficulty": 2,
+      "tags": [
+        "关系副词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-053"
+    },
+    {
+      "type": "single",
+      "stem": "The village ___ I grew up is quiet. 横线处填哪一个？",
+      "options": [
+        "when",
+        "where",
+        "who",
+        "whose"
+      ],
+      "answer": "B",
+      "analysis": "先行词 the village 表示地点，用 where。",
+      "difficulty": 2,
+      "tags": [
+        "关系副词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-054"
+    },
+    {
+      "type": "single",
+      "stem": "I know the reason ___ she left. 横线处填哪一个？",
+      "options": [
+        "where",
+        "who",
+        "why",
+        "whom"
+      ],
+      "answer": "C",
+      "analysis": "先行词 the reason 表示原因，用 why。",
+      "difficulty": 3,
+      "tags": [
+        "关系副词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-055"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "This is the museum when we learned about characters",
+        "This is the museum who we learned about characters",
+        "This is the museum why we learned about characters",
+        "This is the museum where we learned about characters"
+      ],
+      "answer": "D",
+      "analysis": "museum 是地点，用 where。",
+      "difficulty": 3,
+      "tags": [
+        "关系副词定语从句"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-056"
+    },
+    {
+      "type": "single",
+      "stem": "This is the man to ___ I spoke. 横线处填哪一个？",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "where"
+      ],
+      "answer": "B",
+      "analysis": "介词 to 提前时，指人用 whom。",
+      "difficulty": 2,
+      "tags": [
+        "介词加关系代词"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-057"
+    },
+    {
+      "type": "single",
+      "stem": "The article in ___ I found the word is short. 横线处填哪一个？",
+      "options": [
+        "whom",
+        "who",
+        "which",
+        "where"
+      ],
+      "answer": "C",
+      "analysis": "介词 in 后面指物用 which。",
+      "difficulty": 2,
+      "tags": [
+        "介词加关系代词"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-058"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "The student with who I practised is kind",
+        "The student with whose I practised is kind",
+        "The student with where I practised is kind",
+        "The student with whom I practised is kind"
+      ],
+      "answer": "D",
+      "analysis": "with 提前，指人用 whom。",
+      "difficulty": 3,
+      "tags": [
+        "介词加关系代词"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-059"
+    },
+    {
+      "type": "single",
+      "stem": "The topic about ___ we argued is dialects. 横线处填哪一个？",
+      "options": [
+        "which",
+        "whom",
+        "who",
+        "when"
+      ],
+      "answer": "A",
+      "analysis": "about 后面指事物 topic，用 which。",
+      "difficulty": 3,
+      "tags": [
+        "介词加关系代词"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-060"
+    },
+    {
+      "type": "single",
+      "stem": "想说汉字很有趣但难写，哪一句合适？",
+      "options": [
+        "Chinese characters are interest but hard to write",
+        "Chinese characters are interesting but hard to writing",
+        "Chinese characters are interesting but hard to write",
+        "Chinese characters are interesting but hard to writes"
+      ],
+      "answer": "C",
+      "analysis": "interesting but hard 用来说明看法和理由。",
+      "difficulty": 2,
+      "tags": [
+        "谈论语言"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-061"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方会不会说家乡话，哪一句合适？",
+      "options": [
+        "Can you speaking your local dialect",
+        "Can you speak you local dialect",
+        "Can you speak your local diallect",
+        "Can you speak your local dialect"
+      ],
+      "answer": "D",
+      "analysis": "询问能力用 Can you speak。",
+      "difficulty": 2,
+      "tags": [
+        "谈论语言"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-062"
+    },
+    {
+      "type": "single",
+      "stem": "对方口音很重，你没听清，哪一句礼貌？",
+      "options": [
+        "Could you say that again more slowly",
+        "Your accent is terrible, stop",
+        "Could you say that again more slow",
+        "Could you say that again more slower"
+      ],
+      "answer": "A",
+      "analysis": "请求对方再说一遍用 Could you say that again。",
+      "difficulty": 3,
+      "tags": [
+        "谈论语言"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-063"
+    },
+    {
+      "type": "single",
+      "stem": "想说明扩大词汇量需要阅读，哪一句合适？",
+      "options": [
+        "Reading help you build your vocabulary",
+        "Reading helps you build your vocabulary",
+        "Reading helps you build your vocabulery",
+        "Reading helps you build your vocabullary"
+      ],
+      "answer": "B",
+      "analysis": "helps you build your vocabulary 说明阅读的作用。",
+      "difficulty": 3,
+      "tags": [
+        "谈论语言"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-064"
+    },
+    {
+      "type": "single",
+      "stem": "Mei is learning Chinese characters. She thinks the writing is difficult, but she likes reading short stories. Her vocabulary grows every week. Mei 在学什么？",
+      "options": [
+        "法语语法",
+        "马拉松",
+        "救援",
+        "汉字"
+      ],
+      "answer": "D",
+      "analysis": "短文写 Chinese characters。",
+      "difficulty": 2,
+      "tags": [
+        "读语言学习短文"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-065"
+    },
+    {
+      "type": "single",
+      "stem": "Mei is learning Chinese characters. She thinks the writing is difficult, but she likes reading short stories. Her vocabulary grows every week. 她觉得什么难？",
+      "options": [
+        "书写",
+        "听力教室",
+        "跑步",
+        "住宿"
+      ],
+      "answer": "A",
+      "analysis": "短文写 the writing is difficult。",
+      "difficulty": 2,
+      "tags": [
+        "读语言学习短文"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-066"
+    },
+    {
+      "type": "single",
+      "stem": "Mei is learning Chinese characters. She thinks the writing is difficult, but she likes reading short stories. Her vocabulary grows every week. 她的词汇量怎么样？",
+      "options": [
+        "已经停止",
+        "每周都在增加",
+        "完全没有",
+        "只在周五增加"
+      ],
+      "answer": "B",
+      "analysis": "短文写 grows every week。",
+      "difficulty": 3,
+      "tags": [
+        "读语言学习短文"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-067"
+    },
+    {
+      "type": "single",
+      "stem": "Mei is learning Chinese characters. She thinks the writing is difficult, but she likes reading short stories. Her vocabulary grows every week. 她对阅读的态度是哪一种？",
+      "options": [
+        "讨厌所有阅读",
+        "只担心洪水",
+        "喜欢读短篇故事",
+        "没有态度"
+      ],
+      "answer": "C",
+      "analysis": "短文写 she likes reading short stories。",
+      "difficulty": 3,
+      "tags": [
+        "读语言学习短文"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-068"
+    },
+    {
+      "type": "single",
+      "stem": "vocabulary 的重音在第几个音节？",
+      "options": [
+        "第二个音节",
+        "第一个音节",
+        "第四个音节",
+        "四个音节同样重"
+      ],
+      "answer": "A",
+      "analysis": "vo-CAB-u-la-ry 的重音在 cab。",
+      "difficulty": 2,
+      "tags": [
+        "多音节词重音"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-069"
+    },
+    {
+      "type": "single",
+      "stem": "character 的重音在第几个音节？",
+      "options": [
+        "第二个音节",
+        "第一个音节",
+        "第三个音节",
+        "没有重音"
+      ],
+      "answer": "B",
+      "analysis": "CHAR-ac-ter 的重音在第一个音节。",
+      "difficulty": 2,
+      "tags": [
+        "多音节词重音"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-070"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的重音在第二个音节？",
+      "options": [
+        "dialect",
+        "character",
+        "disaster",
+        "shelter"
+      ],
+      "answer": "C",
+      "analysis": "dis-AS-ter 的重音在第二个音节。dialect、character、shelter 的重音在第一个音节。",
+      "difficulty": 3,
+      "tags": [
+        "多音节词重音"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-071"
+    },
+    {
+      "type": "single",
+      "stem": "accommodation 的重音在第几个音节？",
+      "options": [
+        "第一个音节",
+        "第二个音节",
+        "第五个音节",
+        "第三个音节"
+      ],
+      "answer": "D",
+      "analysis": "a-ccom-mo-DA-tion 的重音在 da，也就是第三个音节。",
+      "difficulty": 3,
+      "tags": [
+        "多音节词重音"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-072"
+    },
+    {
+      "type": "single",
+      "stem": "要点：每天认十个汉字、读短文、周末复习词汇。哪一句三个要点都有？",
+      "options": [
+        "I will learn ten characters",
+        "I will learn ten characters a day, read a short text and review vocabulary at the weekend",
+        "I like stories",
+        "The weekend is long"
+      ],
+      "answer": "B",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写语言学习计划"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-073"
+    },
+    {
+      "type": "single",
+      "stem": "计划用时间从句说明做完作业再读课文，哪一句正确？",
+      "options": [
+        "I will read after I will finish my homework",
+        "I read after I will finish tomorrow",
+        "I will read after I finish my homework",
+        "After I will finish, I read yesterday"
+      ],
+      "answer": "C",
+      "analysis": "after 从句用 finish，主句用 will read。",
+      "difficulty": 2,
+      "tags": [
+        "写语言学习计划"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-074"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为计划的第一句？",
+      "options": [
+        "My plan for learning Chinese are simple",
+        "My plan for learn Chinese is simple",
+        "My plan for learning Chinese is simply",
+        "My plan for learning Chinese is simple"
+      ],
+      "answer": "D",
+      "analysis": "计划开头可以先概括 My plan is simple。",
+      "difficulty": 3,
+      "tags": [
+        "写语言学习计划"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-075"
+    },
+    {
+      "type": "single",
+      "stem": "想用定语从句介绍帮助自己的老师，哪一句正确？",
+      "options": [
+        "I thank the teacher who helps me every week",
+        "I thank the teacher which helps me every week",
+        "I thank the teacher where helps me",
+        "I thank the teacher he helps me every week"
+      ],
+      "answer": "A",
+      "analysis": "teacher 是人，用 who。",
+      "difficulty": 3,
+      "tags": [
+        "写语言学习计划"
+      ],
+      "source": "教材同步 · 必修第一册 第5单元 Languages Around the World",
+      "id": "english-h1-r01-必修第一册-p2-076"
+    }
+  ]
+}

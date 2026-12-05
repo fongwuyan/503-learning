@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "g7",
+  "id": "r02-七年级下册",
+  "title": "七年级下册",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「香蕉」？",
+      "options": [
+        "banana",
+        "hamburger",
+        "salad",
+        "ice-cream"
+      ],
+      "answer": "A",
+      "analysis": "banana 的意思是香蕉。",
+      "difficulty": 2,
+      "tags": [
+        "食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「hamburger」的中文意思是哪一个？",
+      "options": [
+        "香蕉",
+        "汉堡包",
+        "沙拉",
+        "冰激凌"
+      ],
+      "answer": "B",
+      "analysis": "hamburger 的意思是汉堡包。",
+      "difficulty": 2,
+      "tags": [
+        "食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「沙拉」的单词。",
+      "options": [
+        "banana",
+        "hamburger",
+        "salad",
+        "ice-cream"
+      ],
+      "answer": "C",
+      "analysis": "表示沙拉的单词是 salad。",
+      "difficulty": 3,
+      "tags": [
+        "食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「冰激凌」？",
+      "options": [
+        "banana",
+        "hamburger",
+        "salad",
+        "ice-cream"
+      ],
+      "answer": "D",
+      "analysis": "ice-cream 的意思是冰激凌。",
+      "difficulty": 3,
+      "tags": [
+        "食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-004"
+    },
+    {
+      "type": "single",
+      "stem": "banana 是可数名词。哪一句正确？",
+      "options": [
+        "I like a bananas.",
+        "I like bananas.",
+        "I likes bananas.",
+        "I like an bananas."
+      ],
+      "answer": "B",
+      "analysis": "可数名词复数是 bananas。",
+      "difficulty": 2,
+      "tags": [
+        "可数与不可数名词"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-005"
+    },
+    {
+      "type": "single",
+      "stem": "milk 是不可数名词。哪一句正确？",
+      "options": [
+        "I like a milk.",
+        "I like milks.",
+        "I like milk.",
+        "I like an milk."
+      ],
+      "answer": "C",
+      "analysis": "不可数名词不加 a，也不加 s。",
+      "difficulty": 2,
+      "tags": [
+        "可数与不可数名词"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-006"
+    },
+    {
+      "type": "single",
+      "stem": "想要一些沙拉，哪一句正确？",
+      "options": [
+        "I want a salads.",
+        "I want some salads the count.",
+        "I want an salad.",
+        "I want some salad."
+      ],
+      "answer": "D",
+      "analysis": "salad 在这里作不可数食物，用 some salad。",
+      "difficulty": 3,
+      "tags": [
+        "可数与不可数名词"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个是不可数名词？",
+      "options": [
+        "milk",
+        "banana",
+        "hamburger",
+        "apple"
+      ],
+      "answer": "A",
+      "analysis": "milk 不可数；香蕉、汉堡和苹果可数。",
+      "difficulty": 3,
+      "tags": [
+        "可数与不可数名词"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-008"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方喜不喜欢沙拉，哪一句合适？",
+      "options": [
+        "Are you like salad?",
+        "Does you like salad?",
+        "Do you likes salad?",
+        "Do you like salad?"
+      ],
+      "answer": "D",
+      "analysis": "you 用 Do you like。",
+      "difficulty": 2,
+      "tags": [
+        "谈论食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-009"
+    },
+    {
+      "type": "single",
+      "stem": "你喜欢香蕉，应怎么说？",
+      "options": [
+        "I like bananas.",
+        "I likes bananas.",
+        "I like banana's.",
+        "I am like bananas."
+      ],
+      "answer": "A",
+      "analysis": "I like 加可数名词复数。",
+      "difficulty": 2,
+      "tags": [
+        "谈论食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-010"
+    },
+    {
+      "type": "single",
+      "stem": "对方说 I don't like hamburgers. 这句话的意思是什么？",
+      "options": [
+        "我有汉堡",
+        "我不喜欢汉堡",
+        "我正在吃汉堡",
+        "汉堡在桌子上"
+      ],
+      "answer": "B",
+      "analysis": "don't like 表示不喜欢。",
+      "difficulty": 3,
+      "tags": [
+        "谈论食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-011"
+    },
+    {
+      "type": "single",
+      "stem": "想建议一起吃冰激凌，哪一句合适？",
+      "options": [
+        "Let's has some ice-cream.",
+        "Let have an ice-cream the.",
+        "Let's have some ice-cream.",
+        "Let's having ice-cream."
+      ],
+      "answer": "C",
+      "analysis": "Let's 后面用动词原形 have。",
+      "difficulty": 3,
+      "tags": [
+        "谈论食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-012"
+    },
+    {
+      "type": "single",
+      "stem": "Gina likes bananas and milk. She doesn't like hamburgers. Gina 喜欢汉堡吗？",
+      "options": [
+        "不喜欢",
+        "喜欢",
+        "只在学校喜欢",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "She doesn't like hamburgers。",
+      "difficulty": 2,
+      "tags": [
+        "读饮食短文"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-013"
+    },
+    {
+      "type": "single",
+      "stem": "Gina likes bananas and milk. She doesn't like hamburgers. 她喜欢喝什么？",
+      "options": [
+        "沙拉",
+        "牛奶",
+        "汉堡",
+        "茶"
+      ],
+      "answer": "B",
+      "analysis": "likes milk 是喜欢牛奶。",
+      "difficulty": 2,
+      "tags": [
+        "读饮食短文"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-014"
+    },
+    {
+      "type": "single",
+      "stem": "Tom likes salad. He doesn't like ice-cream. His sister likes ice-cream. 谁喜欢冰激凌？",
+      "options": [
+        "Tom",
+        "Gina",
+        "Tom 的姐姐或妹妹",
+        "Tom 的爸爸"
+      ],
+      "answer": "C",
+      "analysis": "His sister likes ice-cream。",
+      "difficulty": 3,
+      "tags": [
+        "读饮食短文"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-015"
+    },
+    {
+      "type": "single",
+      "stem": "Tom likes salad. He doesn't like ice-cream. 哪一句和短文一致？",
+      "options": [
+        "Tom likes ice-cream.",
+        "Tom doesn't like salad.",
+        "Tom has no sister in this text and he likes hamburgers.",
+        "Tom likes salad."
+      ],
+      "answer": "D",
+      "analysis": "第一句就是 Tom likes salad。干扰项里后半句短文没有说到汉堡。",
+      "difficulty": 3,
+      "tags": [
+        "读饮食短文"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-016"
+    },
+    {
+      "type": "single",
+      "stem": "他每天都锻炼。哪一个词最合适？",
+      "options": [
+        "never",
+        "sometimes",
+        "seldom only once",
+        "always"
+      ],
+      "answer": "D",
+      "analysis": "每天都做用 always。",
+      "difficulty": 2,
+      "tags": [
+        "频度副词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-017"
+    },
+    {
+      "type": "single",
+      "stem": "她从不迟到。哪一句正确？",
+      "options": [
+        "She is never late.",
+        "She never is late.",
+        "She is late never.",
+        "She never late."
+      ],
+      "answer": "A",
+      "analysis": "be 动词放在 never 前面：is never。",
+      "difficulty": 2,
+      "tags": [
+        "频度副词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-018"
+    },
+    {
+      "type": "single",
+      "stem": "I usually do my homework at 7. usually 的意思是什么？",
+      "options": [
+        "从不",
+        "通常",
+        "总是，一次不落",
+        "只在周末"
+      ],
+      "answer": "B",
+      "analysis": "usually 是通常。",
+      "difficulty": 3,
+      "tags": [
+        "频度副词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-019"
+    },
+    {
+      "type": "single",
+      "stem": "频度从高到低，哪一组顺序正确？",
+      "options": [
+        "never, sometimes, usually, always",
+        "usually, never, always, sometimes",
+        "always, usually, sometimes, never",
+        "sometimes, always, never, usually"
+      ],
+      "answer": "C",
+      "analysis": "always 最高，never 最低。",
+      "difficulty": 3,
+      "tags": [
+        "频度副词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-020"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「规则」？",
+      "options": [
+        "hallway",
+        "fight",
+        "rule",
+        "uniform"
+      ],
+      "answer": "C",
+      "analysis": "rule 的意思是规则。",
+      "difficulty": 2,
+      "tags": [
+        "校规词汇"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-021"
+    },
+    {
+      "type": "single",
+      "stem": "「hallway」的中文意思是哪一个？",
+      "options": [
+        "规则",
+        "打架",
+        "校服",
+        "走廊"
+      ],
+      "answer": "D",
+      "analysis": "hallway 的意思是走廊。",
+      "difficulty": 2,
+      "tags": [
+        "校规词汇"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-022"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「打架」的单词。",
+      "options": [
+        "fight",
+        "rule",
+        "hallway",
+        "uniform"
+      ],
+      "answer": "A",
+      "analysis": "表示打架的单词是 fight。",
+      "difficulty": 3,
+      "tags": [
+        "校规词汇"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「校服」？",
+      "options": [
+        "rule",
+        "uniform",
+        "hallway",
+        "fight"
+      ],
+      "answer": "B",
+      "analysis": "uniform 的意思是校服。",
+      "difficulty": 3,
+      "tags": [
+        "校规词汇"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-024"
+    },
+    {
+      "type": "single",
+      "stem": "不要在课堂上吃东西。哪一句正确？",
+      "options": [
+        "Not eat in class.",
+        "Don't eating in class.",
+        "Doesn't eat in class.",
+        "Don't eat in class."
+      ],
+      "answer": "D",
+      "analysis": "否定祈使句用 Don't 加动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "祈使句"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-025"
+    },
+    {
+      "type": "single",
+      "stem": "请准时。哪一句正确？",
+      "options": [
+        "Please be on time.",
+        "Please is on time.",
+        "Please to be on time.",
+        "Please being on time."
+      ],
+      "answer": "A",
+      "analysis": "Please 后面用动词原形 be。",
+      "difficulty": 2,
+      "tags": [
+        "祈使句"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是祈使句？",
+      "options": [
+        "She listens to the teacher.",
+        "Listen to the teacher.",
+        "Does she listen to the teacher?",
+        "She is listening to the teacher."
+      ],
+      "answer": "B",
+      "analysis": "以动词原形开头、省略主语的是祈使句。",
+      "difficulty": 3,
+      "tags": [
+        "祈使句"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-027"
+    },
+    {
+      "type": "single",
+      "stem": "Don't run in the hallways. 这句的意思是什么？",
+      "options": [
+        "请在走廊里跑",
+        "她不在走廊里跑",
+        "不要在走廊里跑",
+        "走廊里没有规则"
+      ],
+      "answer": "C",
+      "analysis": "Don't run 是否定命令。",
+      "difficulty": 3,
+      "tags": [
+        "祈使句"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-028"
+    },
+    {
+      "type": "single",
+      "stem": "我们在图书馆必须保持安静。哪一句正确？",
+      "options": [
+        "We must be quiet in the library.",
+        "We must are quiet in the library.",
+        "We must to be quiet in the library.",
+        "We must quiet in the library."
+      ],
+      "answer": "A",
+      "analysis": "must 后面用动词原形 be。",
+      "difficulty": 2,
+      "tags": [
+        "must 与 have to"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-029"
+    },
+    {
+      "type": "single",
+      "stem": "他不得不早起。哪一句正确？",
+      "options": [
+        "He have to get up early.",
+        "He has to get up early.",
+        "He has to gets up early.",
+        "He must to get up early."
+      ],
+      "answer": "B",
+      "analysis": "He has to 加动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "must 与 have to"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-030"
+    },
+    {
+      "type": "single",
+      "stem": "上课不准听音乐。哪一句正确？",
+      "options": [
+        "We can't to listen to music in class.",
+        "We don't can listen to music in class.",
+        "We can't listen to music in class.",
+        "We can't listening to music in class."
+      ],
+      "answer": "C",
+      "analysis": "can't 后面用动词原形 listen。",
+      "difficulty": 3,
+      "tags": [
+        "must 与 have to"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-031"
+    },
+    {
+      "type": "single",
+      "stem": "must 和 have to 都表示什么？",
+      "options": [
+        "可能",
+        "过去常常",
+        "正在",
+        "必须"
+      ],
+      "answer": "D",
+      "analysis": "两者都表示必须做。",
+      "difficulty": 3,
+      "tags": [
+        "must 与 have to"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-032"
+    },
+    {
+      "type": "single",
+      "stem": "想告诉新生不能在走廊打架，哪一句合适？",
+      "options": [
+        "Not fight in the hallways.",
+        "Don't fight in the hallways.",
+        "Doesn't fight in the hallways.",
+        "Fight don't in the hallways."
+      ],
+      "answer": "B",
+      "analysis": "规则用 Don't fight。",
+      "difficulty": 2,
+      "tags": [
+        "说明规则"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-033"
+    },
+    {
+      "type": "single",
+      "stem": "想说学生必须穿校服，哪一句合适？",
+      "options": [
+        "Students must wears the school uniform.",
+        "Students must to wear the school uniform.",
+        "Students must wear the school uniform.",
+        "Students wear must the school uniform."
+      ],
+      "answer": "C",
+      "analysis": "must wear 是必须穿。",
+      "difficulty": 2,
+      "tags": [
+        "说明规则"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-034"
+    },
+    {
+      "type": "single",
+      "stem": "Can we eat in the classroom? 老师要说不行，哪一句合适？",
+      "options": [
+        "No, you don't.",
+        "No, you aren't eat.",
+        "Yes, you can't.",
+        "No, you can't."
+      ],
+      "answer": "D",
+      "analysis": "拒绝用 No, you can't。",
+      "difficulty": 3,
+      "tags": [
+        "说明规则"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-035"
+    },
+    {
+      "type": "single",
+      "stem": "We have to be on time. 这句话的意思是什么？",
+      "options": [
+        "我们必须准时",
+        "我们可以迟到",
+        "我们正在准时",
+        "准时是一条建议，可做可不做"
+      ],
+      "answer": "A",
+      "analysis": "have to 表示必须。",
+      "difficulty": 3,
+      "tags": [
+        "说明规则"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-036"
+    },
+    {
+      "type": "single",
+      "stem": "Rules: Don't arrive late. Don't run in the hallways. We must wear uniforms. 可以迟到吗？",
+      "options": [
+        "可以",
+        "只在星期一可以",
+        "不可以",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "Don't arrive late 是不要迟到。",
+      "difficulty": 2,
+      "tags": [
+        "读校规"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-037"
+    },
+    {
+      "type": "single",
+      "stem": "Rules: Don't arrive late. Don't run in the hallways. We must wear uniforms. 必须穿什么？",
+      "options": [
+        "运动鞋",
+        "帽子",
+        "短裙",
+        "校服"
+      ],
+      "answer": "D",
+      "analysis": "wear uniforms 是穿校服。",
+      "difficulty": 2,
+      "tags": [
+        "读校规"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-038"
+    },
+    {
+      "type": "single",
+      "stem": "Students can't eat in class. They can eat in the dining hall. 他们可以在哪里吃东西？",
+      "options": [
+        "餐厅",
+        "课堂上",
+        "走廊里",
+        "图书馆里"
+      ],
+      "answer": "A",
+      "analysis": "in the dining hall 是餐厅。",
+      "difficulty": 3,
+      "tags": [
+        "读校规"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-039"
+    },
+    {
+      "type": "single",
+      "stem": "Students can't eat in class. They can eat in the dining hall. 哪一句和短文一致？",
+      "options": [
+        "Students can eat in class.",
+        "Students cannot eat in class.",
+        "Students must run in the hallways.",
+        "Students arrive late every day."
+      ],
+      "answer": "B",
+      "analysis": "can't eat in class 就是课堂上不能吃。",
+      "difficulty": 3,
+      "tags": [
+        "读校规"
+      ],
+      "source": "教材同步 · 七年级下册 第2单元 No Rules, No Order",
+      "id": "english-g7-r02-七年级下册-040"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「老虎」？",
+      "options": [
+        "elephant",
+        "panda",
+        "koala",
+        "tiger"
+      ],
+      "answer": "D",
+      "analysis": "tiger 的意思是老虎。",
+      "difficulty": 2,
+      "tags": [
+        "动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-041"
+    },
+    {
+      "type": "single",
+      "stem": "「elephant」的中文意思是哪一个？",
+      "options": [
+        "大象",
+        "老虎",
+        "熊猫",
+        "树袋熊"
+      ],
+      "answer": "A",
+      "analysis": "elephant 的意思是大象。",
+      "difficulty": 2,
+      "tags": [
+        "动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-042"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「熊猫」的单词。",
+      "options": [
+        "tiger",
+        "panda",
+        "elephant",
+        "koala"
+      ],
+      "answer": "B",
+      "analysis": "表示熊猫的单词是 panda。",
+      "difficulty": 3,
+      "tags": [
+        "动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-043"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「树袋熊」？",
+      "options": [
+        "tiger",
+        "elephant",
+        "koala",
+        "panda"
+      ],
+      "answer": "C",
+      "analysis": "koala 的意思是树袋熊。",
+      "difficulty": 3,
+      "tags": [
+        "动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-044"
+    },
+    {
+      "type": "single",
+      "stem": "为什么你喜欢熊猫？哪一句正确？",
+      "options": [
+        "Why do you like pandas?",
+        "Why you like pandas?",
+        "Why does you like pandas?",
+        "Why do you likes pandas?"
+      ],
+      "answer": "A",
+      "analysis": "you 用 Why do you like。",
+      "difficulty": 2,
+      "tags": [
+        "Why 与 because"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-045"
+    },
+    {
+      "type": "single",
+      "stem": "因为它们很可爱。哪一句正确？",
+      "options": [
+        "Because they is cute.",
+        "Because they are cute.",
+        "So they are cute.",
+        "Why they are cute."
+      ],
+      "answer": "B",
+      "analysis": "they are cute，回答原因用 because。",
+      "difficulty": 2,
+      "tags": [
+        "Why 与 because"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-046"
+    },
+    {
+      "type": "single",
+      "stem": "Why does she like koalas? 这句在问什么？",
+      "options": [
+        "她在哪里看树袋熊",
+        "树袋熊吃什么",
+        "她为什么喜欢树袋熊",
+        "她会不会画树袋熊"
+      ],
+      "answer": "C",
+      "analysis": "Why 问原因。",
+      "difficulty": 3,
+      "tags": [
+        "Why 与 because"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-047"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "I like elephants because they is smart.",
+        "I like elephants so they are smart.",
+        "Because I like elephants they are smart.",
+        "I like elephants because they are smart."
+      ],
+      "answer": "D",
+      "analysis": "because they are smart。",
+      "difficulty": 3,
+      "tags": [
+        "Why 与 because"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-048"
+    },
+    {
+      "type": "single",
+      "stem": "熊猫是黑白相间的。哪一句正确？",
+      "options": [
+        "Pandas is black and white.",
+        "Pandas are black and white.",
+        "Pandas are black white.",
+        "Panda are black and white."
+      ],
+      "answer": "B",
+      "analysis": "复数 pandas 用 are。",
+      "difficulty": 2,
+      "tags": [
+        "描述性形容词"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-049"
+    },
+    {
+      "type": "single",
+      "stem": "这只大象很友好。哪一句正确？",
+      "options": [
+        "The elephant are friendly.",
+        "The elephant is friend.",
+        "The elephant is friendly.",
+        "The elephant is a friendly."
+      ],
+      "answer": "C",
+      "analysis": "单数用 is，形容词是 friendly。",
+      "difficulty": 2,
+      "tags": [
+        "描述性形容词"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-050"
+    },
+    {
+      "type": "single",
+      "stem": "kind 的意思是哪一个？",
+      "options": [
+        "可怕的",
+        "懒惰的",
+        "来自南方的",
+        "和蔼的"
+      ],
+      "answer": "D",
+      "analysis": "kind 可以表示和蔼。",
+      "difficulty": 3,
+      "tags": [
+        "描述性形容词"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-051"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示「老虎有点吓人」？",
+      "options": [
+        "Tigers are kind of scary.",
+        "Tigers are a kind of scary.",
+        "Tigers is kind of scary.",
+        "Tigers are kind scary of."
+      ],
+      "answer": "A",
+      "analysis": "kind of 表示有点，放在形容词前。",
+      "difficulty": 3,
+      "tags": [
+        "描述性形容词"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-052"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方为什么喜欢大象，哪一句合适？",
+      "options": [
+        "Why are you like elephants?",
+        "Why do you likes elephants?",
+        "Why do you like elephants?",
+        "What do you like elephants?"
+      ],
+      "answer": "C",
+      "analysis": "Why do you like 问原因。",
+      "difficulty": 2,
+      "tags": [
+        "谈论动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-053"
+    },
+    {
+      "type": "single",
+      "stem": "想说熊猫来自中国，哪一句合适？",
+      "options": [
+        "Pandas is from China.",
+        "Pandas are from the China.",
+        "Panda are from China.",
+        "Pandas are from China."
+      ],
+      "answer": "D",
+      "analysis": "复数用 are from。",
+      "difficulty": 2,
+      "tags": [
+        "谈论动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-054"
+    },
+    {
+      "type": "single",
+      "stem": "Where are lions from? 这句在问什么？",
+      "options": [
+        "狮子来自哪里",
+        "狮子为什么可爱",
+        "狮子在吃什么",
+        "狮子多少钱"
+      ],
+      "answer": "A",
+      "analysis": "Where ... from 问来源。",
+      "difficulty": 3,
+      "tags": [
+        "谈论动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-055"
+    },
+    {
+      "type": "single",
+      "stem": "想说树袋熊很懒，哪一句合适？",
+      "options": [
+        "Koalas is very lazy.",
+        "Koalas are very lazy.",
+        "Koalas are very lazily.",
+        "Koalas very are lazy."
+      ],
+      "answer": "B",
+      "analysis": "are 加形容词 lazy。",
+      "difficulty": 3,
+      "tags": [
+        "谈论动物"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-056"
+    },
+    {
+      "type": "single",
+      "stem": "Pandas are from China. They are black and white. They are kind of shy. 熊猫来自哪里？",
+      "options": [
+        "澳大利亚",
+        "南非",
+        "印度",
+        "中国"
+      ],
+      "answer": "D",
+      "analysis": "from China。",
+      "difficulty": 2,
+      "tags": [
+        "读动物介绍"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-057"
+    },
+    {
+      "type": "single",
+      "stem": "Pandas are from China. They are black and white. They are kind of shy. 它们的性格怎样？",
+      "options": [
+        "有点害羞",
+        "非常吓人",
+        "很懒",
+        "很友好而且短文说它们爱打架"
+      ],
+      "answer": "A",
+      "analysis": "kind of shy 是有点害羞。",
+      "difficulty": 2,
+      "tags": [
+        "读动物介绍"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-058"
+    },
+    {
+      "type": "single",
+      "stem": "Koalas are from Australia. They sleep all day. People think they are lazy. 树袋熊来自哪里？",
+      "options": [
+        "中国",
+        "澳大利亚",
+        "美国",
+        "英国"
+      ],
+      "answer": "B",
+      "analysis": "from Australia。",
+      "difficulty": 3,
+      "tags": [
+        "读动物介绍"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-059"
+    },
+    {
+      "type": "single",
+      "stem": "Koalas are from Australia. They sleep all day. 哪一句和短文一致？",
+      "options": [
+        "Koalas are from China.",
+        "Koalas never sleep.",
+        "Koalas sleep during the day.",
+        "Koalas are black and white."
+      ],
+      "answer": "C",
+      "analysis": "sleep all day 是白天都在睡。",
+      "difficulty": 3,
+      "tags": [
+        "读动物介绍"
+      ],
+      "source": "教材同步 · 七年级下册 第1单元 Animal Friends",
+      "id": "english-g7-r02-七年级下册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「报纸」？",
+      "options": [
+        "newspaper",
+        "soup",
+        "movie",
+        "just"
+      ],
+      "answer": "A",
+      "analysis": "newspaper 的意思是报纸。",
+      "difficulty": 2,
+      "tags": [
+        "正在进行的活动"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「soup」的中文意思是哪一个？",
+      "options": [
+        "报纸",
+        "汤",
+        "电影",
+        "正好；只是"
+      ],
+      "answer": "B",
+      "analysis": "soup 的意思是汤。",
+      "difficulty": 2,
+      "tags": [
+        "正在进行的活动"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「电影」的单词。",
+      "options": [
+        "newspaper",
+        "soup",
+        "movie",
+        "just"
+      ],
+      "answer": "C",
+      "analysis": "表示电影的单词是 movie。",
+      "difficulty": 3,
+      "tags": [
+        "正在进行的活动"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「正好；只是」？",
+      "options": [
+        "newspaper",
+        "soup",
+        "movie",
+        "just"
+      ],
+      "answer": "D",
+      "analysis": "just 的意思是正好；只是。",
+      "difficulty": 3,
+      "tags": [
+        "正在进行的活动"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-064"
+    },
+    {
+      "type": "single",
+      "stem": "他正在看电视。哪一句正确？",
+      "options": [
+        "He watching TV.",
+        "He is watching TV.",
+        "He is watch TV.",
+        "He are watching TV."
+      ],
+      "answer": "B",
+      "analysis": "现在进行时是 is 加 watching。",
+      "difficulty": 2,
+      "tags": [
+        "现在进行时的构成"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-065"
+    },
+    {
+      "type": "single",
+      "stem": "他们正在吃晚饭。哪一句正确？",
+      "options": [
+        "They are eat dinner.",
+        "They is eating dinner.",
+        "They are eating dinner.",
+        "They eating dinner."
+      ],
+      "answer": "C",
+      "analysis": "They are eating。",
+      "difficulty": 2,
+      "tags": [
+        "现在进行时的构成"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-066"
+    },
+    {
+      "type": "single",
+      "stem": "她正在读书吗？哪一句正确？",
+      "options": [
+        "Does she reading a book?",
+        "Is she read a book?",
+        "Does she reads a book now?",
+        "Is she reading a book?"
+      ],
+      "answer": "D",
+      "analysis": "把 is 提前，reading 保留。",
+      "difficulty": 3,
+      "tags": [
+        "现在进行时的构成"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-067"
+    },
+    {
+      "type": "single",
+      "stem": "swim 的 -ing 形式是哪一个？",
+      "options": [
+        "swimming",
+        "swiming",
+        "swims",
+        "swim"
+      ],
+      "answer": "A",
+      "analysis": "重读闭音节、末尾单辅音要双写再加 ing。",
+      "difficulty": 3,
+      "tags": [
+        "现在进行时的构成"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-068"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方正在做什么，哪一句合适？",
+      "options": [
+        "What do you doing?",
+        "What are you do?",
+        "What are you doing?",
+        "What is you doing?"
+      ],
+      "answer": "C",
+      "analysis": "What are you doing。",
+      "difficulty": 2,
+      "tags": [
+        "询问正在做什么"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-069"
+    },
+    {
+      "type": "single",
+      "stem": "你正在喝汤，应回答什么？",
+      "options": [
+        "I drinking soup.",
+        "I am drink soup.",
+        "I is drinking soup.",
+        "I am drinking soup."
+      ],
+      "answer": "D",
+      "analysis": "I am drinking。",
+      "difficulty": 2,
+      "tags": [
+        "询问正在做什么"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-070"
+    },
+    {
+      "type": "single",
+      "stem": "Is Mary talking on the phone? 她正在读报，应回答什么？",
+      "options": [
+        "No, she is reading a newspaper.",
+        "Yes, she is reading a newspaper.",
+        "No, she reading a newspaper.",
+        "No, she does read a newspaper."
+      ],
+      "answer": "A",
+      "analysis": "否定正在打电话，并说明她在读报。",
+      "difficulty": 3,
+      "tags": [
+        "询问正在做什么"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-071"
+    },
+    {
+      "type": "single",
+      "stem": "Let's go to the movies. 对方正在做作业，哪一句能说明去不了？",
+      "options": [
+        "I do my homework every day.",
+        "I am doing my homework.",
+        "I am do my homework.",
+        "I does my homework."
+      ],
+      "answer": "B",
+      "analysis": "现在正在做用 am doing。",
+      "difficulty": 3,
+      "tags": [
+        "询问正在做什么"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-072"
+    },
+    {
+      "type": "single",
+      "stem": "It is Sunday morning. Tom is reading a newspaper. His mother is making soup. Tom 正在做什么？",
+      "options": [
+        "做汤",
+        "看电影",
+        "打电话",
+        "读报纸"
+      ],
+      "answer": "D",
+      "analysis": "is reading a newspaper。",
+      "difficulty": 2,
+      "tags": [
+        "读正在发生的事"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-073"
+    },
+    {
+      "type": "single",
+      "stem": "It is Sunday morning. Tom is reading a newspaper. His mother is making soup. 妈妈正在做什么？",
+      "options": [
+        "做汤",
+        "读报纸",
+        "看电视",
+        "写作业"
+      ],
+      "answer": "A",
+      "analysis": "is making soup。",
+      "difficulty": 2,
+      "tags": [
+        "读正在发生的事"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-074"
+    },
+    {
+      "type": "single",
+      "stem": "Gina is talking on the phone. She is not watching the movie. Gina 在看电影吗？",
+      "options": [
+        "在看",
+        "没有",
+        "和 Tom 一起看",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "is not watching the movie。",
+      "difficulty": 3,
+      "tags": [
+        "读正在发生的事"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-075"
+    },
+    {
+      "type": "single",
+      "stem": "Gina is talking on the phone. She is not watching the movie. 哪一句和短文一致？",
+      "options": [
+        "Gina is watching a movie.",
+        "Gina is making soup.",
+        "Gina is using the phone.",
+        "Gina is reading a newspaper."
+      ],
+      "answer": "C",
+      "analysis": "talking on the phone 就是在打电话。",
+      "difficulty": 3,
+      "tags": [
+        "读正在发生的事"
+      ],
+      "source": "教材同步 · 七年级下册 第5单元 Here and Now",
+      "id": "english-g7-r02-七年级下册-076"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「雨；下雨」？",
+      "options": [
+        "rain",
+        "windy",
+        "cloudy",
+        "sunny"
+      ],
+      "answer": "A",
+      "analysis": "rain 的意思是雨；下雨。",
+      "difficulty": 2,
+      "tags": [
+        "天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-077"
+    },
+    {
+      "type": "single",
+      "stem": "「windy」的中文意思是哪一个？",
+      "options": [
+        "雨；下雨",
+        "有风的",
+        "多云的",
+        "晴朗的"
+      ],
+      "answer": "B",
+      "analysis": "windy 的意思是有风的。",
+      "difficulty": 2,
+      "tags": [
+        "天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-078"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「多云的」的单词。",
+      "options": [
+        "rain",
+        "windy",
+        "cloudy",
+        "sunny"
+      ],
+      "answer": "C",
+      "analysis": "表示多云的的单词是 cloudy。",
+      "difficulty": 3,
+      "tags": [
+        "天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-079"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「晴朗的」？",
+      "options": [
+        "rain",
+        "windy",
+        "cloudy",
+        "sunny"
+      ],
+      "answer": "D",
+      "analysis": "sunny 的意思是晴朗的。",
+      "difficulty": 3,
+      "tags": [
+        "天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-080"
+    },
+    {
+      "type": "single",
+      "stem": "想问北京的天气，哪一句合适？",
+      "options": [
+        "What is the weather in Beijing?",
+        "How is the weather in Beijing is?",
+        "How is the weather in Beijing?",
+        "What weather is it in Beijing does?"
+      ],
+      "answer": "C",
+      "analysis": "How is the weather in Beijing 是常见问法。",
+      "difficulty": 2,
+      "tags": [
+        "谈论天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-081"
+    },
+    {
+      "type": "single",
+      "stem": "北京正在下雨，应怎么说？",
+      "options": [
+        "It is rain in Beijing.",
+        "It raining in Beijing.",
+        "Beijing is raining.",
+        "It is raining in Beijing."
+      ],
+      "answer": "D",
+      "analysis": "正在下雨用 It is raining。",
+      "difficulty": 2,
+      "tags": [
+        "谈论天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-082"
+    },
+    {
+      "type": "single",
+      "stem": "对方说 It is sunny. 你觉得天气很好，哪一句合适？",
+      "options": [
+        "What a fine day!",
+        "What fine day!",
+        "How a fine day!",
+        "What a fine day it are!"
+      ],
+      "answer": "A",
+      "analysis": "What a fine day。",
+      "difficulty": 3,
+      "tags": [
+        "谈论天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-083"
+    },
+    {
+      "type": "single",
+      "stem": "How is the weather? 也可以说成哪一句？",
+      "options": [
+        "What's the weather is like?",
+        "What's the weather like?",
+        "How the weather is?",
+        "What does the weather like?"
+      ],
+      "answer": "B",
+      "analysis": "What's the weather like 和 How is the weather 同义。",
+      "difficulty": 3,
+      "tags": [
+        "谈论天气"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-084"
+    },
+    {
+      "type": "single",
+      "stem": "It is sunny in Shanghai. It is raining in Beijing. It is windy in Guangzhou. 北京的天气怎样？",
+      "options": [
+        "晴朗",
+        "有风",
+        "多云",
+        "正在下雨"
+      ],
+      "answer": "D",
+      "analysis": "raining in Beijing。",
+      "difficulty": 2,
+      "tags": [
+        "读天气消息"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-085"
+    },
+    {
+      "type": "single",
+      "stem": "It is sunny in Shanghai. It is raining in Beijing. It is windy in Guangzhou. 哪里有风？",
+      "options": [
+        "广州",
+        "上海",
+        "北京",
+        "三地都有风"
+      ],
+      "answer": "A",
+      "analysis": "windy in Guangzhou。",
+      "difficulty": 2,
+      "tags": [
+        "读天气消息"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-086"
+    },
+    {
+      "type": "single",
+      "stem": "What a cold day in Harbin! People are wearing sweaters. 哈尔滨的人穿着什么？",
+      "options": [
+        "短裙",
+        "毛衣",
+        "校服",
+        "短袜"
+      ],
+      "answer": "B",
+      "analysis": "wearing sweaters。",
+      "difficulty": 3,
+      "tags": [
+        "读天气消息"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-087"
+    },
+    {
+      "type": "single",
+      "stem": "What a cold day in Harbin! People are wearing sweaters. 哪一句和短文一致？",
+      "options": [
+        "It is hot in Harbin.",
+        "People are wearing skirts.",
+        "It is cold in Harbin.",
+        "It is raining in Harbin."
+      ],
+      "answer": "C",
+      "analysis": "a cold day 说明很冷。短文没有说下雨。",
+      "difficulty": 3,
+      "tags": [
+        "读天气消息"
+      ],
+      "source": "教材同步 · 七年级下册 第6单元 Rain or Shine",
+      "id": "english-g7-r02-七年级下册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「面条」？",
+      "options": [
+        "noodle",
+        "mutton",
+        "cabbage",
+        "dumpling"
+      ],
+      "answer": "A",
+      "analysis": "noodle 的意思是面条。",
+      "difficulty": 2,
+      "tags": [
+        "点餐食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「mutton」的中文意思是哪一个？",
+      "options": [
+        "面条",
+        "羊肉",
+        "卷心菜",
+        "饺子"
+      ],
+      "answer": "B",
+      "analysis": "mutton 的意思是羊肉。",
+      "difficulty": 2,
+      "tags": [
+        "点餐食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「卷心菜」的单词。",
+      "options": [
+        "noodle",
+        "mutton",
+        "cabbage",
+        "dumpling"
+      ],
+      "answer": "C",
+      "analysis": "表示卷心菜的单词是 cabbage。",
+      "difficulty": 3,
+      "tags": [
+        "点餐食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「饺子」？",
+      "options": [
+        "noodle",
+        "mutton",
+        "cabbage",
+        "dumpling"
+      ],
+      "answer": "D",
+      "analysis": "dumpling 的意思是饺子。",
+      "difficulty": 3,
+      "tags": [
+        "点餐食物"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-092"
+    },
+    {
+      "type": "single",
+      "stem": "我想要一碗牛肉面。哪一句正确？",
+      "options": [
+        "I would like a bowl of beef noodle.",
+        "I would like a bowl of beef noodles.",
+        "I would like to a bowl of beef noodles.",
+        "I like would a bowl of beef noodles."
+      ],
+      "answer": "B",
+      "analysis": "would like 后面直接加名词；noodles 常用复数。",
+      "difficulty": 2,
+      "tags": [
+        "would like"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-093"
+    },
+    {
+      "type": "single",
+      "stem": "你想要什么？哪一句正确？",
+      "options": [
+        "What would you like to?",
+        "What do you would like?",
+        "What would you like?",
+        "What would you like it?"
+      ],
+      "answer": "C",
+      "analysis": "What would you like。",
+      "difficulty": 2,
+      "tags": [
+        "would like"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-094"
+    },
+    {
+      "type": "single",
+      "stem": "疑问句里用 any 还是 some？哪一句正确？",
+      "options": [
+        "Would you like any dumplings?",
+        "Would you like some dumpling?",
+        "Do you would like some dumplings?",
+        "Would you like some dumplings?"
+      ],
+      "answer": "D",
+      "analysis": "would like 的问句表示邀请，仍常用 some。",
+      "difficulty": 3,
+      "tags": [
+        "would like"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-095"
+    },
+    {
+      "type": "single",
+      "stem": "She would like mutton cabbage dumplings. 她想要什么馅的饺子？",
+      "options": [
+        "羊肉白菜",
+        "牛肉",
+        "只有卷心菜、没有肉",
+        "鱼肉"
+      ],
+      "answer": "A",
+      "analysis": "mutton cabbage 是羊肉白菜。",
+      "difficulty": 3,
+      "tags": [
+        "would like"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-096"
+    },
+    {
+      "type": "single",
+      "stem": "服务员问 May I take your order? 你想要面条，哪一句合适？",
+      "options": [
+        "I like beef noodles every day.",
+        "I would like to beef noodles.",
+        "I'd like beef noodles, please.",
+        "I'd like beef noodle, please."
+      ],
+      "answer": "C",
+      "analysis": "点餐用 I'd like，noodles 用复数。",
+      "difficulty": 2,
+      "tags": [
+        "点餐用语"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-097"
+    },
+    {
+      "type": "single",
+      "stem": "想问有哪些种类的饺子，哪一句合适？",
+      "options": [
+        "What kind of dumplings would you like to?",
+        "What kind dumplings you like?",
+        "How kind of dumplings would you like?",
+        "What kind of dumplings would you like?"
+      ],
+      "answer": "D",
+      "analysis": "What kind of 问哪一种。",
+      "difficulty": 2,
+      "tags": [
+        "点餐用语"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-098"
+    },
+    {
+      "type": "single",
+      "stem": "Are there any vegetables in the soup? 这句在问什么？",
+      "options": [
+        "汤里有蔬菜吗",
+        "汤多少钱",
+        "你想要汤吗",
+        "汤是谁做的"
+      ],
+      "answer": "A",
+      "analysis": "Are there any 问是否有。",
+      "difficulty": 3,
+      "tags": [
+        "点餐用语"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-099"
+    },
+    {
+      "type": "single",
+      "stem": "A large bowl, please. 这句话的意思是什么？",
+      "options": [
+        "请来一小碗",
+        "请来一大碗",
+        "不要碗",
+        "碗在桌子底下"
+      ],
+      "answer": "B",
+      "analysis": "large bowl 是大碗。",
+      "difficulty": 3,
+      "tags": [
+        "点餐用语"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-100"
+    }
+  ]
+}

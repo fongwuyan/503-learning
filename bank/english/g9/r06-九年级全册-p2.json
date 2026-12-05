@@ -1,0 +1,298 @@
+{
+  "subject": "english",
+  "grade": "g9",
+  "id": "r06-九年级全册-p2",
+  "title": "九年级全册（2）",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "我记得见过你们。哪一句正确？",
+      "options": [
+        "I remember to meeting all of you.",
+        "I remember meet all of you.",
+        "I remember meeting to all of you.",
+        "I remember meeting all of you."
+      ],
+      "answer": "D",
+      "analysis": "remember meeting 表示记得做过。",
+      "difficulty": 2,
+      "tags": [
+        "动名词与不定式"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "记得锁门。这是还没做的事。哪一句正确？",
+      "options": [
+        "Remember to lock the door.",
+        "Remember locking the door for a future action.",
+        "Remember to locking the door.",
+        "Remember lock the door."
+      ],
+      "answer": "A",
+      "analysis": "remember to lock 表示记得要去做。",
+      "difficulty": 2,
+      "tags": [
+        "动名词与不定式"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "她喜欢唱歌。哪一句正确？",
+      "options": [
+        "She enjoys to sing.",
+        "She enjoys singing.",
+        "She enjoys sing.",
+        "She enjoys to singing."
+      ],
+      "answer": "B",
+      "analysis": "enjoy 后面用 singing。",
+      "difficulty": 3,
+      "tags": [
+        "动名词与不定式"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "他决定离开。哪一句正确？",
+      "options": [
+        "He decided leaving.",
+        "He decided leave.",
+        "He decided to leave.",
+        "He decided to leaving."
+      ],
+      "answer": "C",
+      "analysis": "decide 后面用 to leave。",
+      "difficulty": 3,
+      "tags": [
+        "动名词与不定式"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "她是学生，不是吗？哪一句正确？",
+      "options": [
+        "She is a student, isn't she?",
+        "She is a student, isn't he?",
+        "She is a student, is she?",
+        "She is a student, doesn't she?"
+      ],
+      "answer": "A",
+      "analysis": "前面是肯定的 is，后面用 isn't she。",
+      "difficulty": 2,
+      "tags": [
+        "反意疑问句"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "你喜欢苹果，不是吗？哪一句正确？",
+      "options": [
+        "You like apples, aren't you?",
+        "You like apples, don't you?",
+        "You like apples, do you?",
+        "You like apples, doesn't you?"
+      ],
+      "answer": "B",
+      "analysis": "like 是实义动词，用 don't you。",
+      "difficulty": 2,
+      "tags": [
+        "反意疑问句"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "他昨天没来，对吗？哪一句正确？",
+      "options": [
+        "He didn't come yesterday, didn't he?",
+        "He didn't come yesterday, was he?",
+        "He didn't come yesterday, did he?",
+        "He didn't come yesterday, does he?"
+      ],
+      "answer": "C",
+      "analysis": "前面是否定，后面用肯定的 did he。",
+      "difficulty": 3,
+      "tags": [
+        "反意疑问句"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "反意疑问句的后半部分通常怎样？",
+      "options": [
+        "必须再重复整个句子",
+        "只能用名词作主语",
+        "不能使用 be 动词",
+        "和前半部分肯定否定相反"
+      ],
+      "answer": "D",
+      "analysis": "前肯后否，前否后肯。",
+      "difficulty": 3,
+      "tags": [
+        "反意疑问句"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "想说你记得第一次见面，哪一句合适？",
+      "options": [
+        "I remember to meet you on the first day already done.",
+        "I remember meeting you on the first day.",
+        "I remember meet you on the first day.",
+        "I remember meeting you tomorrow."
+      ],
+      "answer": "B",
+      "analysis": "记得已经发生的事用 remember meeting。",
+      "difficulty": 2,
+      "tags": [
+        "回忆学校生活"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "典礼在星期五。想向同学确认，哪一句合适？",
+      "options": [
+        "The ceremony is on Friday, isn't he?",
+        "The ceremony is on Friday, is it?",
+        "The ceremony is on Friday, isn't it?",
+        "The ceremony is on Friday, doesn't it?"
+      ],
+      "answer": "C",
+      "analysis": "isn't it。",
+      "difficulty": 2,
+      "tags": [
+        "回忆学校生活"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "我们明年毕业。哪一句合适？",
+      "options": [
+        "We will graduate last year.",
+        "We graduated next year.",
+        "We are graduate next year.",
+        "We will graduate next year."
+      ],
+      "answer": "D",
+      "analysis": "will graduate next year。",
+      "difficulty": 3,
+      "tags": [
+        "回忆学校生活"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "想说调查已经做完，哪一句合适？",
+      "options": [
+        "We have already done the survey.",
+        "We have yet done the survey.",
+        "We did already the survey tomorrow.",
+        "We have already do the survey."
+      ],
+      "answer": "A",
+      "analysis": "have already done。",
+      "difficulty": 3,
+      "tags": [
+        "回忆学校生活"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "要点：你上周末去了公园，和同学放了风筝，天气晴朗。哪一句符合全部要点？",
+      "options": [
+        "Next weekend I will go to the park alone.",
+        "Last weekend I went to the park. It was rainy, and I did not fly a kite.",
+        "Last weekend I went to the park with my classmates and flew a kite. It was sunny.",
+        "I go to the park every weekend and fly a kite."
+      ],
+      "answer": "C",
+      "analysis": "过去的时间、同学、放风筝、晴天都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "书面表达要点"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "要点：用现在完成时说明你已经在这所学校学习了三年，并且仍然喜欢英语。哪一句符合？",
+      "options": [
+        "I studied at this school for three years, but I have left it.",
+        "I have studied at this school since three years, and I liked English only before.",
+        "I study at this school tomorrow for three years.",
+        "I have studied at this school for three years, and I still like English."
+      ],
+      "answer": "D",
+      "analysis": "have studied for three years，并且 still like。",
+      "difficulty": 2,
+      "tags": [
+        "书面表达要点"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "要点：写信建议朋友少扔塑料，并说明河底已经有垃圾。哪一句符合？",
+      "options": [
+        "You should throw less plastic because there is already litter at the bottom of the river.",
+        "You should throw more plastic into the river.",
+        "There was no litter, so do nothing.",
+        "I threw plastic yesterday and I will not give advice."
+      ],
+      "answer": "A",
+      "analysis": "建议少扔，并提到河底已有垃圾。",
+      "difficulty": 3,
+      "tags": [
+        "书面表达要点"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "要点：毕业典礼在周五，你记得第一次见到老师。用正确的反意疑问句向同学确认日期。哪一句符合？",
+      "options": [
+        "I remember to meet the teacher next Friday, is it?",
+        "I remember meeting the teacher, and the ceremony is on Friday, isn't it?",
+        "The ceremony was on Friday, wasn't he?",
+        "I remember meeting the teacher, but I do not know any date."
+      ],
+      "answer": "B",
+      "analysis": "记得做过用 meeting，确认星期五用 isn't it。",
+      "difficulty": 3,
+      "tags": [
+        "书面表达要点"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-p2-016"
+    }
+  ]
+}

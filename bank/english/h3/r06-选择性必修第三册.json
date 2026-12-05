@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r06-选择性必修第三册",
+  "title": "选择性必修第三册",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「雕塑」？",
+      "options": [
+        "gallery",
+        "exhibition",
+        "sculpture",
+        "visual"
+      ],
+      "answer": "C",
+      "analysis": "sculpture 的意思是雕塑。",
+      "difficulty": 2,
+      "tags": [
+        "艺术"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「gallery」的中文意思是哪一个？",
+      "options": [
+        "雕塑",
+        "展览",
+        "视觉的",
+        "美术馆"
+      ],
+      "answer": "D",
+      "analysis": "gallery 的意思是美术馆。",
+      "difficulty": 2,
+      "tags": [
+        "艺术"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「展览」的单词。",
+      "options": [
+        "exhibition",
+        "sculpture",
+        "gallery",
+        "visual"
+      ],
+      "answer": "A",
+      "analysis": "表示展览的单词是 exhibition。",
+      "difficulty": 3,
+      "tags": [
+        "艺术"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「视觉的」？",
+      "options": [
+        "sculpture",
+        "visual",
+        "gallery",
+        "exhibition"
+      ],
+      "answer": "B",
+      "analysis": "visual 的意思是视觉的。",
+      "difficulty": 3,
+      "tags": [
+        "艺术"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-004"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「画笔」？",
+      "options": [
+        "canvas",
+        "realistic",
+        "abstract",
+        "brush"
+      ],
+      "answer": "D",
+      "analysis": "brush 的意思是画笔。",
+      "difficulty": 2,
+      "tags": [
+        "艺术评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-005"
+    },
+    {
+      "type": "single",
+      "stem": "「canvas」的中文意思是哪一个？",
+      "options": [
+        "画布",
+        "画笔",
+        "写实的",
+        "抽象的"
+      ],
+      "answer": "A",
+      "analysis": "canvas 的意思是画布。",
+      "difficulty": 2,
+      "tags": [
+        "艺术评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-006"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「写实的」的单词。",
+      "options": [
+        "brush",
+        "realistic",
+        "canvas",
+        "abstract"
+      ],
+      "answer": "B",
+      "analysis": "表示写实的的单词是 realistic。",
+      "difficulty": 3,
+      "tags": [
+        "艺术评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「抽象的」？",
+      "options": [
+        "brush",
+        "canvas",
+        "abstract",
+        "realistic"
+      ],
+      "answer": "C",
+      "analysis": "abstract 的意思是抽象的。",
+      "difficulty": 3,
+      "tags": [
+        "艺术评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-008"
+    },
+    {
+      "type": "single",
+      "stem": "Never ___ such a sculpture. 表示我从未见过，横线处填哪一个？",
+      "options": [
+        "have I seen",
+        "I have seen",
+        "did I saw",
+        "I saw"
+      ],
+      "answer": "A",
+      "analysis": "Never 放在句首，用 have I seen。",
+      "difficulty": 2,
+      "tags": [
+        "否定副词倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-009"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的倒装？",
+      "options": [
+        "Seldom she does miss an exhibition",
+        "Seldom does she miss an exhibition",
+        "Seldom does she misses an exhibition",
+        "Seldom misses she an exhibition"
+      ],
+      "answer": "B",
+      "analysis": "Seldom 开头，助动词 does 放在主语前，动词用原形 miss。",
+      "difficulty": 2,
+      "tags": [
+        "否定副词倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-010"
+    },
+    {
+      "type": "single",
+      "stem": "Little ___ the painter was so young. 横线处填哪一个？",
+      "options": [
+        "we knew",
+        "we did know",
+        "did we know",
+        "knew we"
+      ],
+      "answer": "C",
+      "analysis": "Little 放在句首，用 did we know。",
+      "difficulty": 3,
+      "tags": [
+        "否定副词倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句没有倒装所以不适合放在否定词开头之后？",
+      "options": [
+        "Never have I seen the canvas",
+        "Rarely do we see such colours",
+        "Not until then did he speak",
+        "I have never seen the canvas"
+      ],
+      "answer": "D",
+      "analysis": "I have never seen 是否定词在句中，不是句首倒装。",
+      "difficulty": 3,
+      "tags": [
+        "否定副词倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-012"
+    },
+    {
+      "type": "single",
+      "stem": "Hardly ___ the gallery when the talk began. 横线处填哪一个？",
+      "options": [
+        "we had entered",
+        "had we entered",
+        "did we enter",
+        "have we entered"
+      ],
+      "answer": "B",
+      "analysis": "Hardly 开头用 had we entered，后面接 when。",
+      "difficulty": 2,
+      "tags": [
+        "hardly 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-013"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "Hardly she had finished the painting when the visitors arrived",
+        "Hardly had she finished the painting than the visitors arrived",
+        "Hardly had she finished the painting when the visitors arrived",
+        "Hardly finished she the painting when visitors"
+      ],
+      "answer": "C",
+      "analysis": "Hardly had ... when，不用 than。",
+      "difficulty": 2,
+      "tags": [
+        "hardly 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-014"
+    },
+    {
+      "type": "single",
+      "stem": "No sooner ___ down than the lights went out. 横线处填哪一个？",
+      "options": [
+        "the artist had sat",
+        "did the artist sat",
+        "sat the artist",
+        "had the artist sat"
+      ],
+      "answer": "D",
+      "analysis": "No sooner 用 had the artist sat，后面接 than。",
+      "difficulty": 3,
+      "tags": [
+        "hardly 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-015"
+    },
+    {
+      "type": "single",
+      "stem": "Hardly 倒装句里，when 从句通常用什么时态？",
+      "options": [
+        "一般过去时",
+        "将来时",
+        "现在完成时",
+        "动词原形"
+      ],
+      "answer": "A",
+      "analysis": "when the visitors arrived 用一般过去时。",
+      "difficulty": 3,
+      "tags": [
+        "hardly 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-016"
+    },
+    {
+      "type": "single",
+      "stem": "想说从未见过这样的雕塑，并用倒装，哪一句合适？",
+      "options": [
+        "Never I have seen such a sculpture",
+        "Seen have I never such",
+        "Never have I seen such a sculpture",
+        "Never saw I have such"
+      ],
+      "answer": "C",
+      "analysis": "Never have I seen 是部分倒装。",
+      "difficulty": 2,
+      "tags": [
+        "描述艺术作品"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-017"
+    },
+    {
+      "type": "single",
+      "stem": "想说一进美术馆讲解就开始了，哪一句合适？",
+      "options": [
+        "Hardly we had entered the gallery when the talk began",
+        "Hardly had we entered the gallery than the talk began",
+        "Entered hardly we when began",
+        "Hardly had we entered the gallery when the talk began"
+      ],
+      "answer": "D",
+      "analysis": "Hardly had we entered when。",
+      "difficulty": 2,
+      "tags": [
+        "描述艺术作品"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-018"
+    },
+    {
+      "type": "single",
+      "stem": "想说明这幅画是抽象的，哪一句合适？",
+      "options": [
+        "The painting is abstract rather than realistic",
+        "The painting are abstract rather than realistic",
+        "The painting is abstract rather than reelistic",
+        "The painting is abstract rather than reallistic"
+      ],
+      "answer": "A",
+      "analysis": "rather than 用来对比两种风格。",
+      "difficulty": 3,
+      "tags": [
+        "描述艺术作品"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-019"
+    },
+    {
+      "type": "single",
+      "stem": "想按步骤看展览，哪一句适合作为第一步？",
+      "options": [
+        "First, looking at the whole canvas",
+        "First, look at the whole canvas",
+        "Look whole the canvas first does",
+        "First, look at the whole canvases"
+      ],
+      "answer": "B",
+      "analysis": "First 用来开始步骤。",
+      "difficulty": 3,
+      "tags": [
+        "描述艺术作品"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-020"
+    },
+    {
+      "type": "single",
+      "stem": "Never have I seen such bright colours. Hardly had we entered the gallery when a guide began to explain the sculpture. The painting is abstract, while the statue is realistic. 作者对颜色的感受是什么？",
+      "options": [
+        "觉得太暗",
+        "没有看见",
+        "只喜欢雕像",
+        "从未见过这么鲜艳的"
+      ],
+      "answer": "D",
+      "analysis": "Never have I seen such bright colours。",
+      "difficulty": 2,
+      "tags": [
+        "读艺术短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-021"
+    },
+    {
+      "type": "single",
+      "stem": "Never have I seen such bright colours. Hardly had we entered the gallery when a guide began to explain the sculpture. The painting is abstract, while the statue is realistic. 讲解什么时候开始？",
+      "options": [
+        "他们一进美术馆",
+        "离开之后",
+        "第二天才开始",
+        "没有讲解"
+      ],
+      "answer": "A",
+      "analysis": "Hardly had we entered when a guide began。",
+      "difficulty": 2,
+      "tags": [
+        "读艺术短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-022"
+    },
+    {
+      "type": "single",
+      "stem": "Never have I seen such bright colours. Hardly had we entered the gallery when a guide began to explain the sculpture. The painting is abstract, while the statue is realistic. 画和雕像有什么不同？",
+      "options": [
+        "都是抽象的",
+        "画是抽象的，雕像是写实的",
+        "都是写实的",
+        "短文没有比较"
+      ],
+      "answer": "B",
+      "analysis": "abstract, while the statue is realistic。",
+      "difficulty": 3,
+      "tags": [
+        "读艺术短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-023"
+    },
+    {
+      "type": "single",
+      "stem": "Never have I seen such bright colours. Hardly had we entered the gallery when a guide began to explain the sculpture. The painting is abstract, while the statue is realistic. 哪一句是倒装？",
+      "options": [
+        "The painting is abstract",
+        "The statue is realistic",
+        "Never have I seen such bright colours",
+        "A guide began to explain"
+      ],
+      "answer": "C",
+      "analysis": "Never have I seen 把助动词放在主语前。",
+      "difficulty": 3,
+      "tags": [
+        "读艺术短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-024"
+    },
+    {
+      "type": "single",
+      "stem": "要点：从未见过这种颜色、一进馆就开始讲解、画抽象而雕像写实。哪一句三个要点都有？",
+      "options": [
+        "Never have I seen such colours, hardly had we entered when the talk began, and the painting is abstract while the statue is realistic",
+        "The colours are bright",
+        "The guide spoke",
+        "I like art"
+      ],
+      "answer": "A",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写观展笔记"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-025"
+    },
+    {
+      "type": "single",
+      "stem": "笔记用否定词倒装，哪一句正确？",
+      "options": [
+        "Rarely we do see this kind of brushwork",
+        "Rarely do we see this kind of brushwork",
+        "Rarely does we see this kind",
+        "See we rarely this kind"
+      ],
+      "answer": "B",
+      "analysis": "Rarely do we see，动词用原形。",
+      "difficulty": 2,
+      "tags": [
+        "写观展笔记"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为笔记的第一句？",
+      "options": [
+        "This note record one visit to a gallery",
+        "This note records one visit to an gallery",
+        "This note records one visit to a gallery",
+        "This note is record one visit to a gallery"
+      ],
+      "answer": "C",
+      "analysis": "笔记可以先写 This note records。",
+      "difficulty": 3,
+      "tags": [
+        "写观展笔记"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句 Hardly 用对了？",
+      "options": [
+        "Hardly the talk had ended when we left",
+        "Hardly had the talk ended than we left",
+        "Hardly ended the talk when we",
+        "Hardly had the talk ended when we left"
+      ],
+      "answer": "D",
+      "analysis": "Hardly had ... when。",
+      "difficulty": 3,
+      "tags": [
+        "写观展笔记"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第1单元 Art",
+      "id": "english-h3-r06-选择性必修第三册-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「生活方式」？",
+      "options": [
+        "stress",
+        "lifestyle",
+        "routine",
+        "balance"
+      ],
+      "answer": "B",
+      "analysis": "lifestyle 的意思是生活方式。",
+      "difficulty": 2,
+      "tags": [
+        "健康生活"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-029"
+    },
+    {
+      "type": "single",
+      "stem": "「stress」的中文意思是哪一个？",
+      "options": [
+        "生活方式",
+        "日常安排",
+        "压力",
+        "平衡"
+      ],
+      "answer": "C",
+      "analysis": "stress 的意思是压力。",
+      "difficulty": 2,
+      "tags": [
+        "健康生活"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「日常安排」的单词。",
+      "options": [
+        "lifestyle",
+        "stress",
+        "balance",
+        "routine"
+      ],
+      "answer": "D",
+      "analysis": "表示日常安排的单词是 routine。",
+      "difficulty": 3,
+      "tags": [
+        "健康生活"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「平衡」？",
+      "options": [
+        "balance",
+        "lifestyle",
+        "stress",
+        "routine"
+      ],
+      "answer": "A",
+      "analysis": "balance 的意思是平衡。",
+      "difficulty": 3,
+      "tags": [
+        "健康生活"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-032"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「焦虑」？",
+      "options": [
+        "nutrition",
+        "sufficient",
+        "anxiety",
+        "refresh"
+      ],
+      "answer": "C",
+      "analysis": "anxiety 的意思是焦虑。",
+      "difficulty": 2,
+      "tags": [
+        "身心习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-033"
+    },
+    {
+      "type": "single",
+      "stem": "「nutrition」的中文意思是哪一个？",
+      "options": [
+        "焦虑",
+        "充足的",
+        "使恢复精神",
+        "营养"
+      ],
+      "answer": "D",
+      "analysis": "nutrition 的意思是营养。",
+      "difficulty": 2,
+      "tags": [
+        "身心习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-034"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「充足的」的单词。",
+      "options": [
+        "sufficient",
+        "anxiety",
+        "nutrition",
+        "refresh"
+      ],
+      "answer": "A",
+      "analysis": "表示充足的的单词是 sufficient。",
+      "difficulty": 3,
+      "tags": [
+        "身心习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-035"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「使恢复精神」？",
+      "options": [
+        "anxiety",
+        "refresh",
+        "nutrition",
+        "sufficient"
+      ],
+      "answer": "B",
+      "analysis": "refresh 的意思是使恢复精神。",
+      "difficulty": 3,
+      "tags": [
+        "身心习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-036"
+    },
+    {
+      "type": "single",
+      "stem": "Only then ___ how tired he was. 横线处填哪一个？",
+      "options": [
+        "he realised",
+        "he did realise",
+        "realised he",
+        "did he realise"
+      ],
+      "answer": "D",
+      "analysis": "Only then 开头，用 did he realise。",
+      "difficulty": 2,
+      "tags": [
+        "only 与 so、neither 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-037"
+    },
+    {
+      "type": "single",
+      "stem": "I need sufficient sleep. 对方也是，哪一句正确？",
+      "options": [
+        "So do I",
+        "So I do",
+        "So did I am",
+        "Neither do I"
+      ],
+      "answer": "A",
+      "analysis": "同样需要，用 So do I。So I do 是强调我确实如此，主语没倒。",
+      "difficulty": 2,
+      "tags": [
+        "only 与 so、neither 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-038"
+    },
+    {
+      "type": "single",
+      "stem": "He cannot keep the routine. 她也不能，哪一句正确？",
+      "options": [
+        "Neither she can",
+        "Neither can she",
+        "So can she",
+        "Neither can't she"
+      ],
+      "answer": "B",
+      "analysis": "否定的“也不”用 Neither can she。",
+      "difficulty": 3,
+      "tags": [
+        "only 与 so、neither 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "Only after a walk she felt refreshed",
+        "Only after a walk did she felt refreshed",
+        "Only after a walk did she feel refreshed",
+        "Only she felt refreshed after a walk as inversion"
+      ],
+      "answer": "C",
+      "analysis": "Only after a walk 是状语提前，用 did she feel。",
+      "difficulty": 3,
+      "tags": [
+        "only 与 so、neither 倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-040"
+    },
+    {
+      "type": "single",
+      "stem": "There ___ a quiet garden behind the gym. 横线处填哪一个？",
+      "options": [
+        "stands",
+        "stand",
+        "standing",
+        "is stand"
+      ],
+      "answer": "A",
+      "analysis": "主语 a quiet garden 是单数，用 stands。",
+      "difficulty": 2,
+      "tags": [
+        "there 与方位倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-041"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是倒装？",
+      "options": [
+        "An old tree stands in front of the library",
+        "In front of the library stands an old tree",
+        "Stands in front an old tree the",
+        "In front of the library an old tree stands it"
+      ],
+      "answer": "B",
+      "analysis": "地点短语在句首，动词 stands 在主语前面。",
+      "difficulty": 2,
+      "tags": [
+        "there 与方位倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-042"
+    },
+    {
+      "type": "single",
+      "stem": "On the wall ___ two posters about nutrition. 横线处填哪一个？",
+      "options": [
+        "hangs",
+        "hanging",
+        "hang",
+        "is hang"
+      ],
+      "answer": "C",
+      "analysis": "主语 two posters 是复数，用 hang。",
+      "difficulty": 3,
+      "tags": [
+        "there 与方位倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-043"
+    },
+    {
+      "type": "single",
+      "stem": "这种倒装通常放在句首的是什么？",
+      "options": [
+        "否定的人名",
+        "only 加主语",
+        "so 加形容词",
+        "地点或 there"
+      ],
+      "answer": "D",
+      "analysis": "地点状语或 there 提前，主语后置。",
+      "difficulty": 3,
+      "tags": [
+        "there 与方位倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-044"
+    },
+    {
+      "type": "single",
+      "stem": "想说直到那时他才意识到自己的压力，哪一句合适？",
+      "options": [
+        "Only then he realised his stress",
+        "Only then did he realise his stress",
+        "Then only realised he stress",
+        "Did he realise only then not"
+      ],
+      "answer": "B",
+      "analysis": "Only then did he realise。",
+      "difficulty": 2,
+      "tags": [
+        "讨论健康习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-045"
+    },
+    {
+      "type": "single",
+      "stem": "对方说需要充足睡眠，你也一样，应回答什么？",
+      "options": [
+        "So I do if you mean I really do and the grammar is the short answer of agreement wait no",
+        "Neither do I",
+        "So do I",
+        "So did sleep I"
+      ],
+      "answer": "C",
+      "analysis": "同意对方的需要，用 So do I。",
+      "difficulty": 2,
+      "tags": [
+        "讨论健康习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-046"
+    },
+    {
+      "type": "single",
+      "stem": "想说图书馆前有一棵树，并用倒装，哪一句合适？",
+      "options": [
+        "In front of the library an old tree stands quietly as normal order",
+        "Stands an old tree front in",
+        "There stand an old tree",
+        "In front of the library stands an old tree"
+      ],
+      "answer": "D",
+      "analysis": "地点在句首时动词在单数主语前。There stand 与单数主语不一致。",
+      "difficulty": 3,
+      "tags": [
+        "讨论健康习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-047"
+    },
+    {
+      "type": "single",
+      "stem": "想建议用步行缓解焦虑，哪一句合适？",
+      "options": [
+        "A short walk can refresh you and reduce anxiety",
+        "A short walk can refreshed you and reduce anxiety",
+        "A short walk can to refresh you and reduce anxiety",
+        "An short walk can refresh you and reduce anxiety"
+      ],
+      "answer": "A",
+      "analysis": "can refresh 说明建议的依据。",
+      "difficulty": 3,
+      "tags": [
+        "讨论健康习惯"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-048"
+    },
+    {
+      "type": "single",
+      "stem": "Only after he changed his routine did Tom sleep well. He says he needs sufficient nutrition, and so does his sister. Behind the dormitory stands a garden where they walk. Tom 什么时候才睡得好？",
+      "options": [
+        "改变之前",
+        "只在花园里吃饭时",
+        "改变日常安排之后",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "Only after he changed his routine。",
+      "difficulty": 2,
+      "tags": [
+        "读健康短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-049"
+    },
+    {
+      "type": "single",
+      "stem": "Only after he changed his routine did Tom sleep well. He says he needs sufficient nutrition, and so does his sister. Behind the dormitory stands a garden where they walk. 他妹妹和谁有同样的需要？",
+      "options": [
+        "不需要营养",
+        "只需要步行",
+        "没有妹妹",
+        "和 Tom 一样需要充足营养"
+      ],
+      "answer": "D",
+      "analysis": "so does his sister 指前面的需要营养。",
+      "difficulty": 2,
+      "tags": [
+        "读健康短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-050"
+    },
+    {
+      "type": "single",
+      "stem": "Only after he changed his routine did Tom sleep well. He says he needs sufficient nutrition, and so does his sister. Behind the dormitory stands a garden where they walk. 宿舍后面有什么？",
+      "options": [
+        "一座花园",
+        "一家医院",
+        "一幅抽象画",
+        "没有地方"
+      ],
+      "answer": "A",
+      "analysis": "短文写 stands a garden。",
+      "difficulty": 3,
+      "tags": [
+        "读健康短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-051"
+    },
+    {
+      "type": "single",
+      "stem": "Only after he changed his routine did Tom sleep well. He says he needs sufficient nutrition, and so does his sister. Behind the dormitory stands a garden where they walk. 哪一句是 only 倒装？",
+      "options": [
+        "He says he needs sufficient nutrition",
+        "Only after he changed his routine did Tom sleep well",
+        "Behind the dormitory stands a garden",
+        "They walk in the garden"
+      ],
+      "answer": "B",
+      "analysis": "did Tom sleep 是 only 状语提前造成的倒装。",
+      "difficulty": 3,
+      "tags": [
+        "读健康短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-052"
+    },
+    {
+      "type": "single",
+      "stem": "要点：改变安排后才睡好、妹妹也需要营养、宿舍后有花园。哪一句三个要点都有？",
+      "options": [
+        "He sleeps well",
+        "His sister is busy",
+        "Gardens are quiet",
+        "Only after he changed his routine did he sleep well, so does his sister need good nutrition, and behind the dormitory stands a garden"
+      ],
+      "answer": "D",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写健康建议"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-053"
+    },
+    {
+      "type": "single",
+      "stem": "建议里用 only 倒装，哪一句正确？",
+      "options": [
+        "Only by walking did she reduce her anxiety",
+        "Only by walking she reduced her anxiety",
+        "Only by walking did she reduced her anxiety",
+        "Reduced she only by walking"
+      ],
+      "answer": "A",
+      "analysis": "Only by walking did she reduce。",
+      "difficulty": 2,
+      "tags": [
+        "写健康建议"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-054"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为建议的第一句？",
+      "options": [
+        "A balanced routine can reduced stress",
+        "A balanced routine can reduce stress",
+        "A balanced routine can to reduce stress",
+        "An balanced routine can reduce stress"
+      ],
+      "answer": "B",
+      "analysis": "建议可以先给出总的看法。",
+      "difficulty": 3,
+      "tags": [
+        "写健康建议"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-055"
+    },
+    {
+      "type": "single",
+      "stem": "对方说自己不能早睡，你也不能，哪一句正确？",
+      "options": [
+        "So can I",
+        "Neither I can",
+        "Neither can I",
+        "Neither can't I"
+      ],
+      "answer": "C",
+      "analysis": "否定的“也不”用 Neither can I。",
+      "difficulty": 3,
+      "tags": [
+        "写健康建议"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第2单元 Healthy Lifestyle",
+      "id": "english-h3-r06-选择性必修第三册-056"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「气候」？",
+      "options": [
+        "climate",
+        "carbon",
+        "emission",
+        "renewable"
+      ],
+      "answer": "A",
+      "analysis": "climate 的意思是气候。",
+      "difficulty": 2,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-057"
+    },
+    {
+      "type": "single",
+      "stem": "「carbon」的中文意思是哪一个？",
+      "options": [
+        "气候",
+        "碳",
+        "排放",
+        "可再生的"
+      ],
+      "answer": "B",
+      "analysis": "carbon 的意思是碳。",
+      "difficulty": 2,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-058"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「排放」的单词。",
+      "options": [
+        "climate",
+        "carbon",
+        "emission",
+        "renewable"
+      ],
+      "answer": "C",
+      "analysis": "表示排放的单词是 emission。",
+      "difficulty": 3,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-059"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「可再生的」？",
+      "options": [
+        "climate",
+        "carbon",
+        "emission",
+        "renewable"
+      ],
+      "answer": "D",
+      "analysis": "renewable 的意思是可再生的。",
+      "difficulty": 3,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「污染」？",
+      "options": [
+        "policy",
+        "pollution",
+        "sustainable",
+        "melt"
+      ],
+      "answer": "B",
+      "analysis": "pollution 的意思是污染。",
+      "difficulty": 2,
+      "tags": [
+        "污染"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「policy」的中文意思是哪一个？",
+      "options": [
+        "污染",
+        "可持续的",
+        "政策",
+        "融化"
+      ],
+      "answer": "C",
+      "analysis": "policy 的意思是政策。",
+      "difficulty": 2,
+      "tags": [
+        "污染"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「可持续的」的单词。",
+      "options": [
+        "pollution",
+        "policy",
+        "melt",
+        "sustainable"
+      ],
+      "answer": "D",
+      "analysis": "表示可持续的的单词是 sustainable。",
+      "difficulty": 3,
+      "tags": [
+        "污染"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「融化」？",
+      "options": [
+        "melt",
+        "pollution",
+        "policy",
+        "sustainable"
+      ],
+      "answer": "A",
+      "analysis": "melt 的意思是融化。",
+      "difficulty": 3,
+      "tags": [
+        "污染"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-064"
+    },
+    {
+      "type": "single",
+      "stem": "是政策改变了排放，而不是口号。强调政策，哪一句正确？",
+      "options": [
+        "It is the policy which changes the emissions as a cleft",
+        "It was the policy what changed",
+        "It is the policy that changes the emissions",
+        "That it is the policy changes"
+      ],
+      "answer": "C",
+      "analysis": "强调句用 It is ... that。",
+      "difficulty": 2,
+      "tags": [
+        "强调句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-065"
+    },
+    {
+      "type": "single",
+      "stem": "昨天是林提交了报告。强调 Lin，哪一句正确？",
+      "options": [
+        "It was Lin which submitted the report",
+        "It was Lin whom submitted the report",
+        "It was Lin submitted the report",
+        "It was Lin who submitted the report"
+      ],
+      "answer": "D",
+      "analysis": "强调人可以用 who，不能漏掉 who 或 that。",
+      "difficulty": 2,
+      "tags": [
+        "强调句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-066"
+    },
+    {
+      "type": "single",
+      "stem": "她在实验室发现了问题。强调地点，哪一句正确？",
+      "options": [
+        "It was in the lab that she found the problem",
+        "It was in the lab where she found the problem",
+        "It was in the lab which she found the problem",
+        "It was the lab where she found as if it were only a relative clause without It was matching"
+      ],
+      "answer": "A",
+      "analysis": "强调地点状语用 It was in the lab that，不用 where。",
+      "difficulty": 3,
+      "tags": [
+        "强调句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-067"
+    },
+    {
+      "type": "single",
+      "stem": "去掉 It is 或 It was 和 that 之后，剩下的部分应当怎样？",
+      "options": [
+        "必须剩下一个名词",
+        "仍然是一个完整的句子",
+        "必须变成疑问句",
+        "不能有动词"
+      ],
+      "answer": "B",
+      "analysis": "It was Lin that submitted it 去掉框架后是 Lin submitted it。",
+      "difficulty": 3,
+      "tags": [
+        "强调句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-068"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是强调句？",
+      "options": [
+        "It is a policy that few people like",
+        "It is a problem which we can solve",
+        "The policy that he wrote is new",
+        "It was the drought that forced them to move"
+      ],
+      "answer": "D",
+      "analysis": "去掉 It was 和 that 后，the drought forced them to move 仍然完整，所以是强调句。",
+      "difficulty": 2,
+      "tags": [
+        "强调句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-069"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是定语从句？",
+      "options": [
+        "It is a report that explains carbon emissions",
+        "It was carbon that the report explained",
+        "It is today that the policy starts",
+        "It was she who wrote the report"
+      ],
+      "answer": "A",
+      "analysis": "a report that explains 里 that 在从句中作主语，不能整段去掉后仍成句。",
+      "difficulty": 2,
+      "tags": [
+        "强调句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-070"
+    },
+    {
+      "type": "single",
+      "stem": "It was in 2020 ___ the emissions fell. 强调时间，横线处填哪一个？",
+      "options": [
+        "when",
+        "that",
+        "which",
+        "where"
+      ],
+      "answer": "B",
+      "analysis": "强调句即使强调时间也用 that，不用 when。",
+      "difficulty": 3,
+      "tags": [
+        "强调句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-071"
+    },
+    {
+      "type": "single",
+      "stem": "判断强调句的一个办法是什么？",
+      "options": [
+        "看见 that 就一定是定语从句",
+        "句首有 It 就一定是强调",
+        "去掉 It is 或 It was 和 that 后句子仍然完整",
+        "必须用 which"
+      ],
+      "answer": "C",
+      "analysis": "能还原成普通句子的是强调句。",
+      "difficulty": 3,
+      "tags": [
+        "强调句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-072"
+    },
+    {
+      "type": "single",
+      "stem": "想强调是可再生能源降低了排放，哪一句合适？",
+      "options": [
+        "It is renewable energy that reduces the emissions",
+        "It is renewable energy which reduces the emissions in a cleft",
+        "Renewable energy that it is reduces",
+        "It is renewable energy what reduces"
+      ],
+      "answer": "A",
+      "analysis": "强调句用 that。",
+      "difficulty": 2,
+      "tags": [
+        "讨论环境政策"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-073"
+    },
+    {
+      "type": "single",
+      "stem": "想说是干旱迫使人们搬家，哪一句合适？",
+      "options": [
+        "It was the drought which forced people as a relative only",
+        "It was the drought that forced people to move",
+        "The drought it was forced people",
+        "Forced the drought people that"
+      ],
+      "answer": "B",
+      "analysis": "It was the drought that forced。",
+      "difficulty": 2,
+      "tags": [
+        "讨论环境政策"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-074"
+    },
+    {
+      "type": "single",
+      "stem": "想建议政策应当可持续，哪一句合适？",
+      "options": [
+        "The policy should be sustainible",
+        "The policy should be sustainnable",
+        "The policy should be sustainable",
+        "The policy should be sutainable"
+      ],
+      "answer": "C",
+      "analysis": "should be sustainable 用来提出看法。",
+      "difficulty": 3,
+      "tags": [
+        "讨论环境政策"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-075"
+    },
+    {
+      "type": "single",
+      "stem": "想区分强调句和定语从句，哪一句是强调时间？",
+      "options": [
+        "It was a winter that nobody liked",
+        "Last winter melted the ice",
+        "It was last winter when the ice as a cleft wrongly",
+        "It was last winter that the ice melted faster"
+      ],
+      "answer": "D",
+      "analysis": "强调时间用 that，不用 when。",
+      "difficulty": 3,
+      "tags": [
+        "讨论环境政策"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-076"
+    },
+    {
+      "type": "single",
+      "stem": "It is the new policy that cuts carbon emissions. It was the long drought that made the lake smaller. Renewable energy is useful, but the policy decides how fast it is used. 什么在削减碳排放？",
+      "options": [
+        "干旱",
+        "新政策",
+        "湖",
+        "短文没有说"
+      ],
+      "answer": "B",
+      "analysis": "It is the new policy that cuts。",
+      "difficulty": 2,
+      "tags": [
+        "读环境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-077"
+    },
+    {
+      "type": "single",
+      "stem": "It is the new policy that cuts carbon emissions. It was the long drought that made the lake smaller. Renewable energy is useful, but the policy decides how fast it is used. 湖变小的原因是什么？",
+      "options": [
+        "新政策",
+        "可再生能源",
+        "长期干旱",
+        "没有原因"
+      ],
+      "answer": "C",
+      "analysis": "It was the long drought that made the lake smaller。",
+      "difficulty": 2,
+      "tags": [
+        "读环境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-078"
+    },
+    {
+      "type": "single",
+      "stem": "It is the new policy that cuts carbon emissions. It was the long drought that made the lake smaller. Renewable energy is useful, but the policy decides how fast it is used. 作者认为决定使用速度的是什么？",
+      "options": [
+        "只有天气",
+        "湖本身",
+        "没有决定因素",
+        "政策"
+      ],
+      "answer": "D",
+      "analysis": "the policy decides how fast。",
+      "difficulty": 3,
+      "tags": [
+        "读环境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-079"
+    },
+    {
+      "type": "single",
+      "stem": "It is the new policy that cuts carbon emissions. It was the long drought that made the lake smaller. Renewable energy is useful, but the policy decides how fast it is used. 这段的论点更接近哪一种？",
+      "options": [
+        "可再生能源有用，但政策决定推进速度",
+        "干旱比政策更有用",
+        "排放已经与政策无关",
+        "湖变小是政策造成的"
+      ],
+      "answer": "A",
+      "analysis": "useful, but the policy decides 是论点。",
+      "difficulty": 3,
+      "tags": [
+        "读环境短文"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-080"
+    },
+    {
+      "type": "single",
+      "stem": "要点：政策削减排放、干旱让湖变小、政策决定推进速度。哪一句三个要点都有？",
+      "options": [
+        "The policy is new",
+        "The lake is smaller",
+        "It is the policy that cuts emissions, it was the drought that made the lake smaller, and the policy decides the speed",
+        "Energy is renewable"
+      ],
+      "answer": "C",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写环境评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-081"
+    },
+    {
+      "type": "single",
+      "stem": "评论强调人，哪一句正确？",
+      "options": [
+        "It was Dr Lin which explained the data",
+        "It was Dr Lin whom explained the data",
+        "It was Dr Lin explained the data",
+        "It was Dr Lin who explained the data"
+      ],
+      "answer": "D",
+      "analysis": "强调人用 who 或 that。",
+      "difficulty": 2,
+      "tags": [
+        "写环境评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-082"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为评论的第一句？",
+      "options": [
+        "The evidence points to policy, not only to weather",
+        "The evidence point to policy, not only to weather",
+        "The evidences points to policy, not only to weather",
+        "The evidance points to policy, not only to weather"
+      ],
+      "answer": "A",
+      "analysis": "评论可以先写出论点。",
+      "difficulty": 3,
+      "tags": [
+        "写环境评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-083"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是强调句而不是定语从句？",
+      "options": [
+        "It is a town that suffers from pollution",
+        "It was in this town that the emissions fell",
+        "The town that we visited is small",
+        "Pollution which we measured is high"
+      ],
+      "answer": "B",
+      "analysis": "去掉 It was 和 that 后 this town 加 the emissions fell 需要 in，但 in this town the emissions fell 完整，所以是强调地点。",
+      "difficulty": 3,
+      "tags": [
+        "写环境评论"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第3单元 Environmental Protection",
+      "id": "english-h3-r06-选择性必修第三册-084"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「逆境」？",
+      "options": [
+        "courage",
+        "survive",
+        "despair",
+        "adversity"
+      ],
+      "answer": "D",
+      "analysis": "adversity 的意思是逆境。",
+      "difficulty": 2,
+      "tags": [
+        "逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-085"
+    },
+    {
+      "type": "single",
+      "stem": "「courage」的中文意思是哪一个？",
+      "options": [
+        "勇气",
+        "逆境",
+        "幸存",
+        "绝望"
+      ],
+      "answer": "A",
+      "analysis": "courage 的意思是勇气。",
+      "difficulty": 2,
+      "tags": [
+        "逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-086"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「幸存」的单词。",
+      "options": [
+        "adversity",
+        "survive",
+        "courage",
+        "despair"
+      ],
+      "answer": "B",
+      "analysis": "表示幸存的单词是 survive。",
+      "difficulty": 3,
+      "tags": [
+        "逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-087"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「绝望」？",
+      "options": [
+        "adversity",
+        "courage",
+        "despair",
+        "survive"
+      ],
+      "answer": "C",
+      "analysis": "despair 的意思是绝望。",
+      "difficulty": 3,
+      "tags": [
+        "逆境"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「毅力」？",
+      "options": [
+        "perseverance",
+        "crew",
+        "hope",
+        "ordeal"
+      ],
+      "answer": "A",
+      "analysis": "perseverance 的意思是毅力。",
+      "difficulty": 2,
+      "tags": [
+        "坚持"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「crew」的中文意思是哪一个？",
+      "options": [
+        "毅力",
+        "全体船员",
+        "希望",
+        "磨难"
+      ],
+      "answer": "B",
+      "analysis": "crew 的意思是全体船员。",
+      "difficulty": 2,
+      "tags": [
+        "坚持"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「希望」的单词。",
+      "options": [
+        "perseverance",
+        "crew",
+        "hope",
+        "ordeal"
+      ],
+      "answer": "C",
+      "analysis": "表示希望的单词是 hope。",
+      "difficulty": 3,
+      "tags": [
+        "坚持"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「磨难」？",
+      "options": [
+        "perseverance",
+        "crew",
+        "hope",
+        "ordeal"
+      ],
+      "answer": "D",
+      "analysis": "ordeal 的意思是磨难。",
+      "difficulty": 3,
+      "tags": [
+        "坚持"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-092"
+    },
+    {
+      "type": "single",
+      "stem": "她当时确实活了下来。强调谓语，哪一句正确？",
+      "options": [
+        "She did survived the ordeal",
+        "She did survive the ordeal",
+        "She does survived the ordeal",
+        "Did she survive the ordeal as a statement of emphasis without inversion question mark only"
+      ],
+      "answer": "B",
+      "analysis": "did 后面用原形 survive。",
+      "difficulty": 2,
+      "tags": [
+        "用 do 强调谓语"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-093"
+    },
+    {
+      "type": "single",
+      "stem": "我现在确实希望他们平安。哪一句正确？",
+      "options": [
+        "I do hoped they are safe",
+        "I does hope they are safe",
+        "I do hope they are safe",
+        "Hope do I they are"
+      ],
+      "answer": "C",
+      "analysis": "主语是 I，用 do hope。",
+      "difficulty": 2,
+      "tags": [
+        "用 do 强调谓语"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-094"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句在强调谓语？",
+      "options": [
+        "It was the crew that reached the island",
+        "The crew reached the island",
+        "Did the crew reach the island",
+        "The crew did reach the island"
+      ],
+      "answer": "D",
+      "analysis": "did reach 是用助动词强调谓语。It was the crew that 是强调主语。",
+      "difficulty": 3,
+      "tags": [
+        "用 do 强调谓语"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-095"
+    },
+    {
+      "type": "single",
+      "stem": "does 强调时，后面的动词用什么形式？",
+      "options": [
+        "原形",
+        "第三人称单数",
+        "过去式",
+        "过去分词"
+      ],
+      "answer": "A",
+      "analysis": "does 已经表示第三人称，后面用 hope 这样的原形。",
+      "difficulty": 3,
+      "tags": [
+        "用 do 强调谓语"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-096"
+    },
+    {
+      "type": "single",
+      "stem": "如果当时知道危险，他们就会改变航线。省略 if，哪一句正确？",
+      "options": [
+        "Had they known the danger, they would change course yesterday",
+        "If had they known the danger, they would have changed",
+        "Had they known the danger, they would have changed course",
+        "Did they know the danger, they would have changed"
+      ],
+      "answer": "C",
+      "analysis": "Had they known 等于 If they had known。",
+      "difficulty": 2,
+      "tags": [
+        "省略 if 的倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-097"
+    },
+    {
+      "type": "single",
+      "stem": "Were I in their place, I ___ the same. 表示现在，横线处填哪一个？",
+      "options": [
+        "would have done",
+        "did",
+        "had done",
+        "would do"
+      ],
+      "answer": "D",
+      "analysis": "Were I 表示与现在相反，主句用 would do。",
+      "difficulty": 2,
+      "tags": [
+        "省略 if 的倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-098"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句省略了 if？",
+      "options": [
+        "Should the storm return, we would stay on the island",
+        "If the storm should return, we would stay",
+        "The storm should return and we stay",
+        "Return the storm if we would"
+      ],
+      "answer": "A",
+      "analysis": "Should the storm return 是省略 if 的倒装。",
+      "difficulty": 3,
+      "tags": [
+        "省略 if 的倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-099"
+    },
+    {
+      "type": "single",
+      "stem": "Had I listened 还原成带 if 的从句是哪一个？",
+      "options": [
+        "If I listened",
+        "If I had listened",
+        "If I have listened",
+        "If had I listened"
+      ],
+      "answer": "B",
+      "analysis": "Had I listened 对应 If I had listened。",
+      "difficulty": 3,
+      "tags": [
+        "省略 if 的倒装"
+      ],
+      "source": "教材同步 · 选择性必修第三册 第4单元 Adversity and Courage",
+      "id": "english-h3-r06-选择性必修第三册-100"
+    }
+  ]
+}

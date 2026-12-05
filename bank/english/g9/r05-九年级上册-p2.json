@@ -1,0 +1,514 @@
+{
+  "subject": "english",
+  "grade": "g9",
+  "id": "r05-九年级上册-p2",
+  "title": "九年级上册（2）",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "Cindy likes music that she can dance to. She prefers songs with clear lyrics. 她喜欢什么样的音乐？",
+      "options": [
+        "可以跟着跳舞、歌词清楚的",
+        "没有歌词的",
+        "只能安静听不能跳舞的古典",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "dance to，clear lyrics。",
+      "difficulty": 2,
+      "tags": [
+        "读音乐偏好"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "Tony likes singers who write their own songs. He does not like electronic music. 他喜欢什么样的歌手？",
+      "options": [
+        "只播放电子音乐的人",
+        "自己写歌的歌手",
+        "不写作的人",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "who write their own songs。",
+      "difficulty": 2,
+      "tags": [
+        "读音乐偏好"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "Tony does not like electronic music. 他喜欢电子音乐吗？",
+      "options": [
+        "喜欢",
+        "只在晚会上喜欢",
+        "不喜欢",
+        "比 Cindy 更喜欢"
+      ],
+      "answer": "C",
+      "analysis": "does not like。",
+      "difficulty": 3,
+      "tags": [
+        "读音乐偏好"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "Cindy likes music that she can dance to. 哪一句和短文一致？",
+      "options": [
+        "Tony likes electronic music.",
+        "Cindy hates clear lyrics.",
+        "Tony likes singers who never write songs.",
+        "Cindy likes dance music."
+      ],
+      "answer": "D",
+      "analysis": "能跟着跳舞的音乐。",
+      "difficulty": 3,
+      "tags": [
+        "读音乐偏好"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "I ____ to Beijing in 2019.",
+      "options": [
+        "have gone",
+        "went",
+        "have been",
+        "go"
+      ],
+      "answer": "B",
+      "analysis": "in 2019 是过去时间，用一般过去时。",
+      "difficulty": 2,
+      "tags": [
+        "一般过去时与现在完成时"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "Many new buildings ____ in my town in the last ten years.",
+      "options": [
+        "are appearing",
+        "appeared yesterday",
+        "have appeared",
+        "appear"
+      ],
+      "answer": "C",
+      "analysis": "in the last ten years 表示到现在，用现在完成时。",
+      "difficulty": 2,
+      "tags": [
+        "一般过去时与现在完成时"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句正确？",
+      "options": [
+        "She lives here since 2015.",
+        "She has lived here in 2015.",
+        "She has lived here since 2015.",
+        "She lived here since 2015 now."
+      ],
+      "answer": "C",
+      "analysis": "since 2015 和现在完成时搭配。",
+      "difficulty": 3,
+      "tags": [
+        "一般过去时与现在完成时"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "— When ____ you get your first phone? — Two years ago.",
+      "options": [
+        "did",
+        "have",
+        "has",
+        "do"
+      ],
+      "answer": "A",
+      "analysis": "When 问过去具体时间用一般过去时。",
+      "difficulty": 3,
+      "tags": [
+        "一般过去时与现在完成时"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "It is kind ____ you to help me.",
+      "options": [
+        "with",
+        "for",
+        "of",
+        "to"
+      ],
+      "answer": "C",
+      "analysis": "kind 评价人的品质，用 of。",
+      "difficulty": 2,
+      "tags": [
+        "It is ... (for sb) to do"
+      ],
+      "source": "教材同步 · 九年级上册 第2单元 Inspiring People",
+      "id": "english-g9-r05-九年级上册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "It is not easy for me ____ English well.",
+      "options": [
+        "to speak",
+        "spoke",
+        "speak",
+        "speaking"
+      ],
+      "answer": "A",
+      "analysis": "It is ... for sb to do。",
+      "difficulty": 2,
+      "tags": [
+        "It is ... (for sb) to do"
+      ],
+      "source": "教材同步 · 九年级上册 第2单元 Inspiring People",
+      "id": "english-g9-r05-九年级上册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "「他坚持每天跑步，真了不起」哪一句正确？",
+      "options": [
+        "It amazing for him to keep running every day.",
+        "He is amazing to keep running every day for.",
+        "It is amazing of him to keep running every day.",
+        "It is amazing of him keep running every day."
+      ],
+      "answer": "C",
+      "analysis": "It is + 形容词 + of sb + to do。",
+      "difficulty": 3,
+      "tags": [
+        "It is ... (for sb) to do"
+      ],
+      "source": "教材同步 · 九年级上册 第2单元 Inspiring People",
+      "id": "english-g9-r05-九年级上册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "It was difficult for her ____ the mountain.",
+      "options": [
+        "to climb",
+        "climb",
+        "climbed",
+        "climbs"
+      ],
+      "answer": "A",
+      "analysis": "for sb 后面接 to do。",
+      "difficulty": 3,
+      "tags": [
+        "It is ... (for sb) to do"
+      ],
+      "source": "教材同步 · 九年级上册 第2单元 Inspiring People",
+      "id": "english-g9-r05-九年级上册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "The rocket ____ next year.",
+      "options": [
+        "will be launch",
+        "will launched",
+        "is launched yesterday",
+        "will be launched"
+      ],
+      "answer": "D",
+      "analysis": "will be + 过去分词。",
+      "difficulty": 2,
+      "tags": [
+        "一般将来时的被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "More astronauts ____ to space in the future.",
+      "options": [
+        "will send",
+        "are sending",
+        "sent",
+        "will be sent"
+      ],
+      "answer": "D",
+      "analysis": "宇航员被派往太空，用被动。",
+      "difficulty": 2,
+      "tags": [
+        "一般将来时的被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是一般将来时的被动语态？",
+      "options": [
+        "The results will show on TV.",
+        "The results will be shown on TV.",
+        "The results were shown on TV.",
+        "The results showed on TV."
+      ],
+      "answer": "B",
+      "analysis": "will be shown 是将来被动。",
+      "difficulty": 3,
+      "tags": [
+        "一般将来时的被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "The moon base ____ by robots.",
+      "options": [
+        "will build",
+        "will be built",
+        "will be build",
+        "will building"
+      ],
+      "answer": "B",
+      "analysis": "build 的过去分词是 built。",
+      "difficulty": 3,
+      "tags": [
+        "一般将来时的被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「宇宙」？",
+      "options": [
+        "uniform",
+        "unique",
+        "university",
+        "universe"
+      ],
+      "answer": "D",
+      "analysis": "universe 是宇宙。",
+      "difficulty": 2,
+      "tags": [
+        "太空探索词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "The ____ was launched from Wenchang.",
+      "options": [
+        "rocket",
+        "racket",
+        "pocket",
+        "robot"
+      ],
+      "answer": "A",
+      "analysis": "从文昌发射的是火箭。",
+      "difficulty": 2,
+      "tags": [
+        "太空探索词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "explore 的意思是？",
+      "options": [
+        "解释",
+        "出口",
+        "探索",
+        "爆炸"
+      ],
+      "answer": "C",
+      "analysis": "explore 是探索。",
+      "difficulty": 3,
+      "tags": [
+        "太空探索词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "launch 在 launch a spaceship 中的意思是？",
+      "options": [
+        "发射",
+        "吃午饭",
+        "修理",
+        "着陆"
+      ],
+      "answer": "A",
+      "analysis": "launch a spaceship 是发射飞船。",
+      "difficulty": 3,
+      "tags": [
+        "太空探索词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第6单元 Beyond Earth",
+      "id": "english-g9-r05-九年级上册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "Tom and Jim ____ on the school team.",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": "B",
+      "analysis": "两个人作主语，用复数 are。",
+      "difficulty": 2,
+      "tags": [
+        "主谓一致"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "Each of the players ____ a number.",
+      "options": [
+        "have",
+        "having",
+        "are having",
+        "has"
+      ],
+      "answer": "D",
+      "analysis": "each of 作主语，谓语用单数。",
+      "difficulty": 2,
+      "tags": [
+        "主谓一致"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "Not only the students but also the teacher ____ excited.",
+      "options": [
+        "were",
+        "is",
+        "be",
+        "are"
+      ],
+      "answer": "B",
+      "analysis": "not only ... but also 就近一致，靠近的是 the teacher。",
+      "difficulty": 3,
+      "tags": [
+        "主谓一致"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "The number of fans ____ growing.",
+      "options": [
+        "have",
+        "were",
+        "are",
+        "is"
+      ],
+      "answer": "D",
+      "analysis": "the number of 作主语，谓语用单数。",
+      "difficulty": 3,
+      "tags": [
+        "主谓一致"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "champion 的意思是？",
+      "options": [
+        "裁判",
+        "观众",
+        "冠军",
+        "教练"
+      ],
+      "answer": "C",
+      "analysis": "champion 是冠军。",
+      "difficulty": 2,
+      "tags": [
+        "体育赛事词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「运动员」？",
+      "options": [
+        "author",
+        "athlete",
+        "actor",
+        "artist"
+      ],
+      "answer": "B",
+      "analysis": "athlete 是运动员。",
+      "difficulty": 2,
+      "tags": [
+        "体育赛事词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "She won a gold ____ at the Olympics.",
+      "options": [
+        "meal",
+        "medal",
+        "model",
+        "metal"
+      ],
+      "answer": "B",
+      "analysis": "gold medal 是金牌。",
+      "difficulty": 3,
+      "tags": [
+        "体育赛事词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "competition 的意思是？",
+      "options": [
+        "计算",
+        "比赛",
+        "完成",
+        "合作"
+      ],
+      "answer": "B",
+      "analysis": "competition 是比赛、竞赛。",
+      "difficulty": 3,
+      "tags": [
+        "体育赛事词汇"
+      ],
+      "source": "教材同步 · 九年级上册 第8单元 More than a Game",
+      "id": "english-g9-r05-九年级上册-p2-028"
+    }
+  ]
+}

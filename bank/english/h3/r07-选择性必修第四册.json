@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r07-选择性必修第四册",
+  "title": "选择性必修第四册",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「小说」？",
+      "options": [
+        "android",
+        "fiction",
+        "clone",
+        "alien"
+      ],
+      "answer": "B",
+      "analysis": "fiction 的意思是小说。",
+      "difficulty": 2,
+      "tags": [
+        "科幻作品"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「android」的中文意思是哪一个？",
+      "options": [
+        "小说",
+        "克隆体",
+        "仿生人",
+        "外星人"
+      ],
+      "answer": "C",
+      "analysis": "android 的意思是仿生人。",
+      "difficulty": 2,
+      "tags": [
+        "科幻作品"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「克隆体」的单词。",
+      "options": [
+        "fiction",
+        "android",
+        "alien",
+        "clone"
+      ],
+      "answer": "D",
+      "analysis": "表示克隆体的单词是 clone。",
+      "difficulty": 3,
+      "tags": [
+        "科幻作品"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「外星人」？",
+      "options": [
+        "alien",
+        "fiction",
+        "android",
+        "clone"
+      ],
+      "answer": "A",
+      "analysis": "alien 的意思是外星人。",
+      "difficulty": 3,
+      "tags": [
+        "科幻作品"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-004"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「宇宙飞船」？",
+      "options": [
+        "gravity",
+        "dimension",
+        "spacecraft",
+        "experiment"
+      ],
+      "answer": "C",
+      "analysis": "spacecraft 的意思是宇宙飞船。",
+      "difficulty": 2,
+      "tags": [
+        "未来科技"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-005"
+    },
+    {
+      "type": "single",
+      "stem": "「gravity」的中文意思是哪一个？",
+      "options": [
+        "宇宙飞船",
+        "维度",
+        "实验",
+        "重力"
+      ],
+      "answer": "D",
+      "analysis": "gravity 的意思是重力。",
+      "difficulty": 2,
+      "tags": [
+        "未来科技"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-006"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「维度」的单词。",
+      "options": [
+        "dimension",
+        "spacecraft",
+        "gravity",
+        "experiment"
+      ],
+      "answer": "A",
+      "analysis": "表示维度的单词是 dimension。",
+      "difficulty": 3,
+      "tags": [
+        "未来科技"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「实验」？",
+      "options": [
+        "spacecraft",
+        "experiment",
+        "gravity",
+        "dimension"
+      ],
+      "answer": "B",
+      "analysis": "experiment 的意思是实验。",
+      "difficulty": 3,
+      "tags": [
+        "未来科技"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-008"
+    },
+    {
+      "type": "single",
+      "stem": "The android needs ___ before the next flight. 表示需要被检查，横线处填哪一个？",
+      "options": [
+        "to checking",
+        "check",
+        "checked it",
+        "to be checked"
+      ],
+      "answer": "D",
+      "analysis": "needs 后面用 to be checked，表示仿生人需要被检查。",
+      "difficulty": 2,
+      "tags": [
+        "非谓语的选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-009"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句里 written 作定语？",
+      "options": [
+        "The fiction written last year is still popular",
+        "The fiction writing last year is still popular",
+        "Written the fiction last year is popular",
+        "The fiction to writing last year is popular"
+      ],
+      "answer": "A",
+      "analysis": "written last year 修饰 fiction，表示这本小说是去年被写的。",
+      "difficulty": 2,
+      "tags": [
+        "非谓语的选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-010"
+    },
+    {
+      "type": "single",
+      "stem": "She remembers ___ the spacecraft door. 表示记得已经关上，横线处填哪一个？",
+      "options": [
+        "to close",
+        "closing",
+        "closed it yesterday as a finite verb",
+        "to closing"
+      ],
+      "answer": "B",
+      "analysis": "remember doing 表示记得做过。remember to do 表示记得要去做。",
+      "difficulty": 3,
+      "tags": [
+        "非谓语的选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-011"
+    },
+    {
+      "type": "single",
+      "stem": "表示很高兴被邀请上船，哪一句正确？",
+      "options": [
+        "I am glad to inviting aboard",
+        "I am glad inviting aboard as the whole predicate",
+        "I am glad to be invited aboard",
+        "I am glad be invited aboard"
+      ],
+      "answer": "C",
+      "analysis": "glad 后面用 to be invited，是不定式的被动式。",
+      "difficulty": 3,
+      "tags": [
+        "非谓语的选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-012"
+    },
+    {
+      "type": "single",
+      "stem": "___ the experiment, the crew left the lab. 实验已经做完，横线处填哪一个？",
+      "options": [
+        "Having finished",
+        "Having been finished",
+        "Being finished",
+        "Finished by them now"
+      ],
+      "answer": "A",
+      "analysis": "crew 自己做完实验，用 Having finished。",
+      "difficulty": 2,
+      "tags": [
+        "非谓语完成式和被动式"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-013"
+    },
+    {
+      "type": "single",
+      "stem": "The clone, ___ in secret for years, was finally found. 多年来一直被藏着，横线处填哪一个？",
+      "options": [
+        "having hidden",
+        "having been hidden",
+        "hiding the lab",
+        "to hide"
+      ],
+      "answer": "B",
+      "analysis": "clone 是被藏的，而且发生在 was found 之前，用 having been hidden。",
+      "difficulty": 2,
+      "tags": [
+        "非谓语完成式和被动式"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-014"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示门正在被修？",
+      "options": [
+        "The door having repaired cannot be used",
+        "The door to repairing cannot be used",
+        "The door being repaired cannot be used",
+        "Repairing the door cannot be used as if the door repairs itself"
+      ],
+      "answer": "C",
+      "analysis": "being repaired 表示正在被修理。",
+      "difficulty": 3,
+      "tags": [
+        "非谓语完成式和被动式"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-015"
+    },
+    {
+      "type": "single",
+      "stem": "Having been tested twice 和 being tested 的差别是什么？",
+      "options": [
+        "两者都表示将来主动去做",
+        "前者是疑问句，后者是虚拟语气",
+        "两者都只能作谓语",
+        "前者是已经被检测过，后者是正在被检测"
+      ],
+      "answer": "D",
+      "analysis": "having been tested 是完成被动，being tested 是进行被动。",
+      "difficulty": 3,
+      "tags": [
+        "非谓语完成式和被动式"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-016"
+    },
+    {
+      "type": "single",
+      "stem": "想说仿生人需要先被检查，哪一句合适？",
+      "options": [
+        "The android needs to checking first",
+        "The android needs to be checked first",
+        "Checked needs the android",
+        "The android checking needs"
+      ],
+      "answer": "B",
+      "analysis": "needs to be checked 表示需要被检查。",
+      "difficulty": 2,
+      "tags": [
+        "讨论科幻情节"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-017"
+    },
+    {
+      "type": "single",
+      "stem": "想说做完实验后船员离开了，哪一句合适？",
+      "options": [
+        "Having been finished the experiment, the crew left",
+        "The experiment having the crew left",
+        "Having finished the experiment, the crew left",
+        "Finished the crew the experiment"
+      ],
+      "answer": "C",
+      "analysis": "船员是动作发出者，用 Having finished。",
+      "difficulty": 2,
+      "tags": [
+        "讨论科幻情节"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-018"
+    },
+    {
+      "type": "single",
+      "stem": "想说这本去年写的小说仍受欢迎，哪一句合适？",
+      "options": [
+        "The fiction writing last year is still popular",
+        "Written is the fiction popular last",
+        "The fiction to writing is popular",
+        "The fiction written last year is still popular"
+      ],
+      "answer": "D",
+      "analysis": "written last year 作定语。",
+      "difficulty": 3,
+      "tags": [
+        "讨论科幻情节"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-019"
+    },
+    {
+      "type": "single",
+      "stem": "想提醒对方记得去关舱门，事情还没做，哪一句合适？",
+      "options": [
+        "Please remember to close the spacecraft door",
+        "Please remember closing the spacecraft door yesterday",
+        "Remember closed the door",
+        "To closing remember the door"
+      ],
+      "answer": "A",
+      "analysis": "还没做，用 remember to close。已经做过才用 remember closing。",
+      "difficulty": 3,
+      "tags": [
+        "讨论科幻情节"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-020"
+    },
+    {
+      "type": "single",
+      "stem": "The fiction written in 2019 follows an android. Having finished a gravity experiment, the crew found the clone hidden in the lab. The spacecraft door being repaired cannot open yet. 这本小说写于哪一年？",
+      "options": [
+        "今年正在写",
+        "船员出发那年没有写出",
+        "2019 年",
+        "短文没有年份"
+      ],
+      "answer": "C",
+      "analysis": "written in 2019 说明写于 2019 年。",
+      "difficulty": 2,
+      "tags": [
+        "读科幻短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-021"
+    },
+    {
+      "type": "single",
+      "stem": "The fiction written in 2019 follows an android. Having finished a gravity experiment, the crew found the clone hidden in the lab. The spacecraft door being repaired cannot open yet. 船员在发现克隆体之前做了什么？",
+      "options": [
+        "正在修舱门",
+        "藏起了仿生人",
+        "打开了已经修好的门",
+        "做完了一次重力实验"
+      ],
+      "answer": "D",
+      "analysis": "Having finished a gravity experiment 发生在 found 之前。",
+      "difficulty": 2,
+      "tags": [
+        "读科幻短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-022"
+    },
+    {
+      "type": "single",
+      "stem": "The fiction written in 2019 follows an android. Having finished a gravity experiment, the crew found the clone hidden in the lab. The spacecraft door being repaired cannot open yet. 克隆体当时是什么状态？",
+      "options": [
+        "被藏在实验室里",
+        "正在做实验",
+        "正在修门",
+        "已经离开飞船"
+      ],
+      "answer": "A",
+      "analysis": "the clone hidden in the lab。",
+      "difficulty": 3,
+      "tags": [
+        "读科幻短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-023"
+    },
+    {
+      "type": "single",
+      "stem": "The fiction written in 2019 follows an android. Having finished a gravity experiment, the crew found the clone hidden in the lab. The spacecraft door being repaired cannot open yet. 舱门为什么还不能开？",
+      "options": [
+        "已经修理完了",
+        "正在被修理",
+        "船员忘了做实验",
+        "小说还没写完"
+      ],
+      "answer": "B",
+      "analysis": "being repaired 表示正在被修理。",
+      "difficulty": 3,
+      "tags": [
+        "读科幻短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-024"
+    },
+    {
+      "type": "single",
+      "stem": "要点：2019 年写成的小说、船员做完重力实验、舱门正在被修理。哪一句三个要点都有？",
+      "options": [
+        "The fiction is new",
+        "The crew left",
+        "The door is a door",
+        "The fiction written in 2019 shows a crew having finished a gravity experiment, while the door is being repaired"
+      ],
+      "answer": "D",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写科幻概要"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-025"
+    },
+    {
+      "type": "single",
+      "stem": "概要里表示克隆体被藏了很多年，哪一句正确？",
+      "options": [
+        "The clone, having been hidden for years, was found",
+        "The clone, having hidden for years, was found as if it hid itself",
+        "The clone being hide was found",
+        "Hidden having the clone was"
+      ],
+      "answer": "A",
+      "analysis": "clone 是被藏的，用 having been hidden。",
+      "difficulty": 2,
+      "tags": [
+        "写科幻概要"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为概要的第一句？",
+      "options": [
+        "This science fiction follow an android on a spacecraft",
+        "This science fiction follows an android on a spacecraft",
+        "This science fiction follows an android on an spacecraft",
+        "This science fiction follows a android on a spacecraft"
+      ],
+      "answer": "B",
+      "analysis": "概要可以先点出人物和场景。",
+      "difficulty": 3,
+      "tags": [
+        "写科幻概要"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-027"
+    },
+    {
+      "type": "single",
+      "stem": "表示记得已经关上门，哪一句正确？",
+      "options": [
+        "She remembers to close the door yesterday as a finished act",
+        "She remembers closed the door",
+        "She remembers closing the door",
+        "Closing remembers she the door"
+      ],
+      "answer": "C",
+      "analysis": "remembers closing 表示记得做过。",
+      "difficulty": 3,
+      "tags": [
+        "写科幻概要"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第1单元 Science Fiction",
+      "id": "english-h3-r07-选择性必修第四册-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「地标」？",
+      "options": [
+        "landmark",
+        "statue",
+        "temple",
+        "tower"
+      ],
+      "answer": "A",
+      "analysis": "landmark 的意思是地标。",
+      "difficulty": 2,
+      "tags": [
+        "地标"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-029"
+    },
+    {
+      "type": "single",
+      "stem": "「statue」的中文意思是哪一个？",
+      "options": [
+        "地标",
+        "雕像",
+        "寺庙",
+        "塔"
+      ],
+      "answer": "B",
+      "analysis": "statue 的意思是雕像。",
+      "difficulty": 2,
+      "tags": [
+        "地标"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「寺庙」的单词。",
+      "options": [
+        "landmark",
+        "statue",
+        "temple",
+        "tower"
+      ],
+      "answer": "C",
+      "analysis": "表示寺庙的单词是 temple。",
+      "difficulty": 3,
+      "tags": [
+        "地标"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「塔」？",
+      "options": [
+        "landmark",
+        "statue",
+        "temple",
+        "tower"
+      ],
+      "answer": "D",
+      "analysis": "tower 的意思是塔。",
+      "difficulty": 3,
+      "tags": [
+        "地标"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-032"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「景点」？",
+      "options": [
+        "scenery",
+        "attraction",
+        "guide",
+        "queue"
+      ],
+      "answer": "B",
+      "analysis": "attraction 的意思是景点。",
+      "difficulty": 2,
+      "tags": [
+        "名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-033"
+    },
+    {
+      "type": "single",
+      "stem": "「scenery」的中文意思是哪一个？",
+      "options": [
+        "景点",
+        "导游",
+        "景色",
+        "排队"
+      ],
+      "answer": "C",
+      "analysis": "scenery 的意思是景色。",
+      "difficulty": 2,
+      "tags": [
+        "名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-034"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「导游」的单词。",
+      "options": [
+        "attraction",
+        "scenery",
+        "queue",
+        "guide"
+      ],
+      "answer": "D",
+      "analysis": "表示导游的单词是 guide。",
+      "difficulty": 3,
+      "tags": [
+        "名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-035"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「排队」？",
+      "options": [
+        "queue",
+        "attraction",
+        "scenery",
+        "guide"
+      ],
+      "answer": "A",
+      "analysis": "queue 的意思是排队。",
+      "difficulty": 3,
+      "tags": [
+        "名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-036"
+    },
+    {
+      "type": "single",
+      "stem": "无论谁来当导游，我们都九点出发。哪一句正确？",
+      "options": [
+        "No matter who is the guide, we leave at nine",
+        "Whoever the guide is the queue",
+        "No matter who the guide is, we leave at nine",
+        "No matter whom the guide is he, we leave"
+      ],
+      "answer": "C",
+      "analysis": "who 在从句里作表语，语序是 the guide is，不是疑问语序。",
+      "difficulty": 2,
+      "tags": [
+        "no matter 与 -ever"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-037"
+    },
+    {
+      "type": "single",
+      "stem": "___ you visit, take a photo of the statue. 表示无论参观哪里，横线处填哪一个？",
+      "options": [
+        "Wherever place",
+        "No matter wherever",
+        "Where",
+        "Wherever"
+      ],
+      "answer": "D",
+      "analysis": "Wherever 等于 no matter where。Where 只表示某个地方，没有“无论”。",
+      "difficulty": 2,
+      "tags": [
+        "no matter 与 -ever"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-038"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句和 No matter what the scenery is 意思相同？",
+      "options": [
+        "Whatever the scenery is, we will stop",
+        "What the scenery is, we will stop",
+        "No matter whatever the scenery is",
+        "Whatever is the scenery we stop as a question"
+      ],
+      "answer": "A",
+      "analysis": "Whatever 可以替换 no matter what。",
+      "difficulty": 3,
+      "tags": [
+        "no matter 与 -ever"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-039"
+    },
+    {
+      "type": "single",
+      "stem": "whoever 在让步句里相当于哪一个？",
+      "options": [
+        "only the person who",
+        "no matter who",
+        "the place where",
+        "because"
+      ],
+      "answer": "B",
+      "analysis": "让步用法的 whoever 等于 no matter who。",
+      "difficulty": 3,
+      "tags": [
+        "no matter 与 -ever"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-040"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的 where 引导地点状语从句？",
+      "options": [
+        "The tower where we waited is old",
+        "This is the temple where we prayed",
+        "The place where we met is quiet",
+        "Where there is a tower, there is a queue"
+      ],
+      "answer": "D",
+      "analysis": "句首 Where there is a tower 没有先行词，是地点状语从句。其余 where 前面都有名词。",
+      "difficulty": 2,
+      "tags": [
+        "where 引导状语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-041"
+    },
+    {
+      "type": "single",
+      "stem": "Put the statue ___ it can be seen. 横线处填哪一个？",
+      "options": [
+        "where",
+        "which",
+        "what",
+        "wherever place"
+      ],
+      "answer": "A",
+      "analysis": "where 引导地点状语从句，说明放在能被看见的地方。",
+      "difficulty": 2,
+      "tags": [
+        "where 引导状语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-042"
+    },
+    {
+      "type": "single",
+      "stem": "The landmark where we took photos 里，where 修饰哪一个词？",
+      "options": [
+        "整句，没有先行词",
+        "landmark",
+        "photos",
+        "took"
+      ],
+      "answer": "B",
+      "analysis": "where 紧跟 landmark，是定语从句，不是状语从句。",
+      "difficulty": 3,
+      "tags": [
+        "where 引导状语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-043"
+    },
+    {
+      "type": "single",
+      "stem": "哪里有寺庙，哪里就有游客。哪一句正确？",
+      "options": [
+        "The temple where there are visitors is where",
+        "Where a temple there is visitors",
+        "Where there is a temple, there are visitors",
+        "There is a temple where there, visitors"
+      ],
+      "answer": "C",
+      "analysis": "Where there is a temple 是地点状语从句。",
+      "difficulty": 3,
+      "tags": [
+        "where 引导状语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-044"
+    },
+    {
+      "type": "single",
+      "stem": "想说无论谁当导游都九点集合，哪一句合适？",
+      "options": [
+        "Whoever the guide is, we meet at nine",
+        "Whoever is the guide, we meet at nine as a question order",
+        "No matter whoever the guide",
+        "Who the guide is we meet"
+      ],
+      "answer": "A",
+      "analysis": "Whoever the guide is 是让步从句，用陈述语序。",
+      "difficulty": 2,
+      "tags": [
+        "介绍名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-045"
+    },
+    {
+      "type": "single",
+      "stem": "想告诉游客把包放在能看见雕像的地方，哪一句合适？",
+      "options": [
+        "Leave your bag which you can see the statue",
+        "Leave your bag where you can see the statue",
+        "Leave your bag what you can see",
+        "Where leave your bag the statue"
+      ],
+      "answer": "B",
+      "analysis": "where you can see the statue 是地点状语从句。",
+      "difficulty": 2,
+      "tags": [
+        "介绍名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-046"
+    },
+    {
+      "type": "single",
+      "stem": "想介绍这座塔是城市地标，哪一句合适？",
+      "options": [
+        "The tower are a landmark of the city",
+        "The tower is an landmark of the city",
+        "The tower is a landmark of the city",
+        "The tower is the landmarks of the city"
+      ],
+      "answer": "C",
+      "analysis": "is a landmark 用来介绍地标。",
+      "difficulty": 3,
+      "tags": [
+        "介绍名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-047"
+    },
+    {
+      "type": "single",
+      "stem": "想说无论景色如何都会停留，哪一句合适？",
+      "options": [
+        "What the scenery is we stop",
+        "No matter whatever we stop",
+        "Scenery is whatever stop",
+        "Whatever the scenery is, we will stop"
+      ],
+      "answer": "D",
+      "analysis": "Whatever the scenery is 表示无论景色怎样。",
+      "difficulty": 3,
+      "tags": [
+        "介绍名胜"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-048"
+    },
+    {
+      "type": "single",
+      "stem": "Where there is a tower, visitors queue for photos. Whoever the guide is, the group meets at the statue. The temple where they prayed is older than the tower. 游客在什么地方排队拍照？",
+      "options": [
+        "寺庙里面才排队",
+        "有塔的地方",
+        "导游家里",
+        "短文没有写排队"
+      ],
+      "answer": "B",
+      "analysis": "Where there is a tower, visitors queue。",
+      "difficulty": 2,
+      "tags": [
+        "读名胜短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-049"
+    },
+    {
+      "type": "single",
+      "stem": "Where there is a tower, visitors queue for photos. Whoever the guide is, the group meets at the statue. The temple where they prayed is older than the tower. 集合地点是哪里？",
+      "options": [
+        "塔顶",
+        "任何寺庙",
+        "雕像那里",
+        "没有集合"
+      ],
+      "answer": "C",
+      "analysis": "the group meets at the statue。",
+      "difficulty": 2,
+      "tags": [
+        "读名胜短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-050"
+    },
+    {
+      "type": "single",
+      "stem": "Where there is a tower, visitors queue for photos. Whoever the guide is, the group meets at the statue. The temple where they prayed is older than the tower. the temple where they prayed 里的 where 修饰什么？",
+      "options": [
+        "整句的地点状语",
+        "tower",
+        "visitors",
+        "temple"
+      ],
+      "answer": "D",
+      "analysis": "where 前面有 temple，是定语从句。",
+      "difficulty": 3,
+      "tags": [
+        "读名胜短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-051"
+    },
+    {
+      "type": "single",
+      "stem": "Where there is a tower, visitors queue for photos. Whoever the guide is, the group meets at the statue. The temple where they prayed is older than the tower. 导游换了人，集合时间会变吗？",
+      "options": [
+        "不会，无论谁当导游都在雕像处集合",
+        "会改到塔上",
+        "短文说取消集合",
+        "只有原导游才集合"
+      ],
+      "answer": "A",
+      "analysis": "Whoever the guide is 表示无论导游是谁。",
+      "difficulty": 3,
+      "tags": [
+        "读名胜短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-052"
+    },
+    {
+      "type": "single",
+      "stem": "要点：有塔就排队、无论谁当导游都在雕像处集合、他们祈祷过的寺庙更古老。哪一句三个要点都有？",
+      "options": [
+        "The tower is tall",
+        "People like photos",
+        "Where there is a tower people queue, whoever the guide is the group meets at the statue, and the temple where they prayed is older",
+        "The temple is old"
+      ],
+      "answer": "C",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写游览说明"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-053"
+    },
+    {
+      "type": "single",
+      "stem": "说明里告诉游客把票放在能看见的地方，哪一句正确？",
+      "options": [
+        "Keep the ticket which you can see it",
+        "Keep the ticket what you can see",
+        "Where keep the ticket you",
+        "Keep the ticket where you can see it"
+      ],
+      "answer": "D",
+      "analysis": "where you can see it 是地点状语从句。",
+      "difficulty": 2,
+      "tags": [
+        "写游览说明"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-054"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为说明的第一句？",
+      "options": [
+        "This walk starts at the city landmark",
+        "This walk start at the city landmark",
+        "This walk starting at the city landmark",
+        "This walk starts in the city landmark"
+      ],
+      "answer": "A",
+      "analysis": "说明可以先写出起点。",
+      "difficulty": 3,
+      "tags": [
+        "写游览说明"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-055"
+    },
+    {
+      "type": "single",
+      "stem": "表示无论景色如何都拍照，哪一句正确？",
+      "options": [
+        "What the scenery is, take a photo",
+        "Whatever the scenery is, take a photo",
+        "No matter whatever take a photo",
+        "Scenery whatever is take"
+      ],
+      "answer": "B",
+      "analysis": "Whatever the scenery is 表示无论景色怎样。",
+      "difficulty": 3,
+      "tags": [
+        "写游览说明"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第2单元 Iconic Attractions",
+      "id": "english-h3-r07-选择性必修第四册-056"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「海洋」？",
+      "options": [
+        "voyage",
+        "harbour",
+        "tide",
+        "ocean"
+      ],
+      "answer": "D",
+      "analysis": "ocean 的意思是海洋。",
+      "difficulty": 2,
+      "tags": [
+        "海洋"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-057"
+    },
+    {
+      "type": "single",
+      "stem": "「voyage」的中文意思是哪一个？",
+      "options": [
+        "航行",
+        "海洋",
+        "港口",
+        "潮汐"
+      ],
+      "answer": "A",
+      "analysis": "voyage 的意思是航行。",
+      "difficulty": 2,
+      "tags": [
+        "海洋"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-058"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「港口」的单词。",
+      "options": [
+        "ocean",
+        "harbour",
+        "voyage",
+        "tide"
+      ],
+      "answer": "B",
+      "analysis": "表示港口的单词是 harbour。",
+      "difficulty": 3,
+      "tags": [
+        "海洋"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-059"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「潮汐」？",
+      "options": [
+        "ocean",
+        "voyage",
+        "tide",
+        "harbour"
+      ],
+      "answer": "C",
+      "analysis": "tide 的意思是潮汐。",
+      "difficulty": 3,
+      "tags": [
+        "海洋"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「水手」？",
+      "options": [
+        "sailor",
+        "compass",
+        "storm",
+        "anchor"
+      ],
+      "answer": "A",
+      "analysis": "sailor 的意思是水手。",
+      "difficulty": 2,
+      "tags": [
+        "航海"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「compass」的中文意思是哪一个？",
+      "options": [
+        "水手",
+        "罗盘",
+        "暴风雨",
+        "锚"
+      ],
+      "answer": "B",
+      "analysis": "compass 的意思是罗盘。",
+      "difficulty": 2,
+      "tags": [
+        "航海"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「暴风雨」的单词。",
+      "options": [
+        "sailor",
+        "compass",
+        "storm",
+        "anchor"
+      ],
+      "answer": "C",
+      "analysis": "表示暴风雨的单词是 storm。",
+      "difficulty": 3,
+      "tags": [
+        "航海"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「锚」？",
+      "options": [
+        "sailor",
+        "compass",
+        "storm",
+        "anchor"
+      ],
+      "answer": "D",
+      "analysis": "anchor 的意思是锚。",
+      "difficulty": 3,
+      "tags": [
+        "航海"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-064"
+    },
+    {
+      "type": "single",
+      "stem": "虽然有暴风雨，水手还是起航了。哪一句正确？",
+      "options": [
+        "Although there was a storm, but the sailors set out",
+        "Although there was a storm, the sailors set out",
+        "Although a storm, the sailors set out",
+        "Despite although the storm, sailors set"
+      ],
+      "answer": "B",
+      "analysis": "although 不和 but 连用。",
+      "difficulty": 2,
+      "tags": [
+        "although 与 while 让步"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-065"
+    },
+    {
+      "type": "single",
+      "stem": "While the tide was high, ___ . 表示尽管潮水很高仍留在港内，横线处填哪一个？",
+      "options": [
+        "but the ship stayed in the harbour",
+        "so the ship stayed and although",
+        "the ship stayed in the harbour",
+        "stayed the ship although"
+      ],
+      "answer": "C",
+      "analysis": "while 这里表示让步，主句直接写 the ship stayed，不加 but。",
+      "difficulty": 2,
+      "tags": [
+        "although 与 while 让步"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-066"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句用 while 表示对比？",
+      "options": [
+        "While the compass worked, but the radio failed",
+        "The compass worked while but the radio",
+        "While compass, radio failed but",
+        "The compass worked, while the radio failed"
+      ],
+      "answer": "D",
+      "analysis": "while 连接两件相反的事，表示对比。",
+      "difficulty": 3,
+      "tags": [
+        "although 与 while 让步"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-067"
+    },
+    {
+      "type": "single",
+      "stem": "although 和 but 可以怎样用？",
+      "options": [
+        "用了 although 就不要再加 but",
+        "两词必须同时出现",
+        "but 要放在 although 前面",
+        "although 只能修饰名词"
+      ],
+      "answer": "A",
+      "analysis": "although 已经表示转折，不再加 but。",
+      "difficulty": 3,
+      "tags": [
+        "although 与 while 让步"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-068"
+    },
+    {
+      "type": "single",
+      "stem": "他们早起航，以便赶上潮水。哪一句正确？",
+      "options": [
+        "They left early so that they can caught the tide",
+        "They left early in case they could catch the tide as their purpose only",
+        "They left early so that they could catch the tide",
+        "So that they left early catch the tide"
+      ],
+      "answer": "C",
+      "analysis": "so that 加 could catch 表示目的。",
+      "difficulty": 2,
+      "tags": [
+        "so that 与 in case"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-069"
+    },
+    {
+      "type": "single",
+      "stem": "Take a compass ___ you get lost. 表示以防迷路，横线处填哪一个？",
+      "options": [
+        "so that",
+        "although",
+        "while",
+        "in case"
+      ],
+      "answer": "D",
+      "analysis": "in case 表示以防万一。so that 表示为了达到某个目的。",
+      "difficulty": 2,
+      "tags": [
+        "so that 与 in case"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-070"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是目的而不是以防万一？",
+      "options": [
+        "She checked the anchor so that the ship would not drift",
+        "She checked the anchor in case the ship drifted",
+        "Although she checked the anchor, it held",
+        "While she checked the anchor, he watched"
+      ],
+      "answer": "A",
+      "analysis": "so that the ship would not drift 是目的。in case 是防备漂移真的发生。",
+      "difficulty": 3,
+      "tags": [
+        "so that 与 in case"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-071"
+    },
+    {
+      "type": "single",
+      "stem": "in case 引导的从句主要表达什么？",
+      "options": [
+        "已经发生的原因",
+        "以防某种情况发生",
+        "和 although 相同的让步",
+        "定语从句"
+      ],
+      "answer": "B",
+      "analysis": "in case 表示以防万一。",
+      "difficulty": 3,
+      "tags": [
+        "so that 与 in case"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-072"
+    },
+    {
+      "type": "single",
+      "stem": "想说虽然有暴风雨仍要起航，哪一句合适？",
+      "options": [
+        "Although there is a storm, but we will set out",
+        "Despite although the storm we set",
+        "Although storm we but set",
+        "Although there is a storm, we will set out"
+      ],
+      "answer": "D",
+      "analysis": "although 不和 but 连用。",
+      "difficulty": 2,
+      "tags": [
+        "说明航海安排"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-073"
+    },
+    {
+      "type": "single",
+      "stem": "想说早走是为了赶上潮水，哪一句合适？",
+      "options": [
+        "We leave early so that we can catch the tide",
+        "We leave early in case we can catch the tide",
+        "So that we leave early catch",
+        "We leave early although we can catch the tide"
+      ],
+      "answer": "A",
+      "analysis": "so that 表示目的。",
+      "difficulty": 2,
+      "tags": [
+        "说明航海安排"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-074"
+    },
+    {
+      "type": "single",
+      "stem": "想提醒带上罗盘以防迷路，哪一句合适？",
+      "options": [
+        "Take a compass so that you get lost",
+        "Take a compass in case you get lost",
+        "Take a compass although you get lost",
+        "In case take a compass you lost"
+      ],
+      "answer": "B",
+      "analysis": "in case you get lost 表示以防迷路。",
+      "difficulty": 3,
+      "tags": [
+        "说明航海安排"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-075"
+    },
+    {
+      "type": "single",
+      "stem": "想对比罗盘还能用、无线电坏了，哪一句合适？",
+      "options": [
+        "The compass works, while but the radio has failed",
+        "While the compass works but the radio",
+        "The compass works, while the radio has failed",
+        "The compass works although but the radio failed"
+      ],
+      "answer": "C",
+      "analysis": "while 可以表示对比，不加 but。",
+      "difficulty": 3,
+      "tags": [
+        "说明航海安排"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-076"
+    },
+    {
+      "type": "single",
+      "stem": "Although the storm was close, the sailors left harbour early so that they could catch the tide. They took a compass in case the radio failed. The anchor held, while the small boat did not. 暴风雨临近时，水手做了什么？",
+      "options": [
+        "仍然早早离开港口",
+        "留在港里",
+        "丢掉罗盘",
+        "只有小船出发"
+      ],
+      "answer": "A",
+      "analysis": "Although the storm was close, the sailors left。",
+      "difficulty": 2,
+      "tags": [
+        "读航海短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-077"
+    },
+    {
+      "type": "single",
+      "stem": "Although the storm was close, the sailors left harbour early so that they could catch the tide. They took a compass in case the radio failed. The anchor held, while the small boat did not. 他们为什么早离开？",
+      "options": [
+        "以防无线电坏掉",
+        "为了赶上潮水",
+        "因为锚断了",
+        "为了对比小船"
+      ],
+      "answer": "B",
+      "analysis": "so that they could catch the tide 是目的。",
+      "difficulty": 2,
+      "tags": [
+        "读航海短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-078"
+    },
+    {
+      "type": "single",
+      "stem": "Although the storm was close, the sailors left harbour early so that they could catch the tide. They took a compass in case the radio failed. The anchor held, while the small boat did not. 带罗盘是为了什么？",
+      "options": [
+        "为了赶上潮水",
+        "为了让小船失败",
+        "以防无线电失灵",
+        "因为暴风雨已经结束"
+      ],
+      "answer": "C",
+      "analysis": "in case the radio failed。",
+      "difficulty": 3,
+      "tags": [
+        "读航海短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-079"
+    },
+    {
+      "type": "single",
+      "stem": "Although the storm was close, the sailors left harbour early so that they could catch the tide. They took a compass in case the radio failed. The anchor held, while the small boat did not. while 对比的是哪两件事？",
+      "options": [
+        "暴风雨和潮水",
+        "罗盘和港口",
+        "水手和无线电的目的",
+        "锚稳住了，小船没有"
+      ],
+      "answer": "D",
+      "analysis": "The anchor held, while the small boat did not。",
+      "difficulty": 3,
+      "tags": [
+        "读航海短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-080"
+    },
+    {
+      "type": "single",
+      "stem": "要点：尽管暴风雨仍离港、早走为了赶潮、带罗盘以防无线电失灵。哪一句三个要点都有？",
+      "options": [
+        "They left the harbour",
+        "Although a storm was close they left so that they could catch the tide, and they took a compass in case the radio failed",
+        "The tide was high",
+        "They had a compass"
+      ],
+      "answer": "B",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写航海备忘"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-081"
+    },
+    {
+      "type": "single",
+      "stem": "备忘里表示锚稳住了而小船没有，哪一句正确？",
+      "options": [
+        "The anchor held, while but the small boat did not",
+        "Although the anchor held, but the boat did not",
+        "The anchor held, while the small boat did not",
+        "While the anchor held but the boat"
+      ],
+      "answer": "C",
+      "analysis": "while 表示对比，不加 but。",
+      "difficulty": 2,
+      "tags": [
+        "写航海备忘"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-082"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为备忘的第一句？",
+      "options": [
+        "Checking the tide before the voyage",
+        "Check tide before the voyage",
+        "Check the tide before the voyage starting",
+        "Check the tide before the voyage"
+      ],
+      "answer": "D",
+      "analysis": "备忘可以先写要检查的事。",
+      "difficulty": 3,
+      "tags": [
+        "写航海备忘"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-083"
+    },
+    {
+      "type": "single",
+      "stem": "表示早起以便看清航线，哪一句正确？",
+      "options": [
+        "Start early so that you can see the route",
+        "Start early in case you can see the route as your only purpose",
+        "Start early although you can see the route",
+        "So that start early you see"
+      ],
+      "answer": "A",
+      "analysis": "so that you can see 是目的。",
+      "difficulty": 3,
+      "tags": [
+        "写航海备忘"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第3单元 Sea Exploration",
+      "id": "english-h3-r07-选择性必修第四册-084"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「捐赠」？",
+      "options": [
+        "volunteer",
+        "charity",
+        "donate",
+        "share"
+      ],
+      "answer": "C",
+      "analysis": "donate 的意思是捐赠。",
+      "difficulty": 2,
+      "tags": [
+        "公益分享"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-085"
+    },
+    {
+      "type": "single",
+      "stem": "「volunteer」的中文意思是哪一个？",
+      "options": [
+        "捐赠",
+        "慈善机构",
+        "分享",
+        "志愿者"
+      ],
+      "answer": "D",
+      "analysis": "volunteer 的意思是志愿者。",
+      "difficulty": 2,
+      "tags": [
+        "公益分享"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-086"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「慈善机构」的单词。",
+      "options": [
+        "charity",
+        "donate",
+        "volunteer",
+        "share"
+      ],
+      "answer": "A",
+      "analysis": "表示慈善机构的单词是 charity。",
+      "difficulty": 3,
+      "tags": [
+        "公益分享"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-087"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「分享」？",
+      "options": [
+        "donate",
+        "share",
+        "volunteer",
+        "charity"
+      ],
+      "answer": "B",
+      "analysis": "share 的意思是分享。",
+      "difficulty": 3,
+      "tags": [
+        "公益分享"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「社区」？",
+      "options": [
+        "shelter",
+        "fundraising",
+        "neighbour",
+        "community"
+      ],
+      "answer": "D",
+      "analysis": "community 的意思是社区。",
+      "difficulty": 2,
+      "tags": [
+        "社区服务"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「shelter」的中文意思是哪一个？",
+      "options": [
+        "庇护所",
+        "社区",
+        "募捐",
+        "邻居"
+      ],
+      "answer": "A",
+      "analysis": "shelter 的意思是庇护所。",
+      "difficulty": 2,
+      "tags": [
+        "社区服务"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「募捐」的单词。",
+      "options": [
+        "community",
+        "fundraising",
+        "shelter",
+        "neighbour"
+      ],
+      "answer": "B",
+      "analysis": "表示募捐的单词是 fundraising。",
+      "difficulty": 3,
+      "tags": [
+        "社区服务"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「邻居」？",
+      "options": [
+        "community",
+        "shelter",
+        "neighbour",
+        "fundraising"
+      ],
+      "answer": "C",
+      "analysis": "neighbour 的意思是邻居。",
+      "difficulty": 3,
+      "tags": [
+        "社区服务"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-092"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的 that 引导同位语从句？",
+      "options": [
+        "The news that the shelter will open spread quickly",
+        "The shelter that opened last year is small",
+        "The volunteer that we met is kind",
+        "The charity that raised money is local"
+      ],
+      "answer": "A",
+      "analysis": "news 后面的 that 从句说明消息的内容，that 不作成分。其余 that 都在从句里作主语或宾语，修饰名词。",
+      "difficulty": 2,
+      "tags": [
+        "同位语从句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-093"
+    },
+    {
+      "type": "single",
+      "stem": "The fact ___ more neighbours donated money surprised us. 横线处填哪一个？",
+      "options": [
+        "which",
+        "that",
+        "what",
+        "whose"
+      ],
+      "answer": "B",
+      "analysis": "fact 后面用 that 引导同位语从句，说明事实的内容。",
+      "difficulty": 2,
+      "tags": [
+        "同位语从句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-094"
+    },
+    {
+      "type": "single",
+      "stem": "The book that you donated 里，that 在从句中作什么？",
+      "options": [
+        "不作成份，只连接同位语",
+        "主语",
+        "宾语",
+        "状语"
+      ],
+      "answer": "C",
+      "analysis": "donated 缺少宾语，that 指 book，所以这是定语从句。",
+      "difficulty": 3,
+      "tags": [
+        "同位语从句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-095"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个名词后面更常见同位语从句？",
+      "options": [
+        "只修饰人的 who",
+        "地点状语 where",
+        "比较级 than",
+        "news、fact、idea 这类表示内容的名词"
+      ],
+      "answer": "D",
+      "analysis": "同位语从句说明 news、fact、idea 的具体内容。",
+      "difficulty": 3,
+      "tags": [
+        "同位语从句和定语从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-096"
+    },
+    {
+      "type": "single",
+      "stem": "___ the volunteers need is more blankets. 横线处填哪一个？",
+      "options": [
+        "That",
+        "What",
+        "Which",
+        "Whatever the thing"
+      ],
+      "answer": "B",
+      "analysis": "从句缺宾语，用 What。That 引导的主语从句不缺成分。",
+      "difficulty": 2,
+      "tags": [
+        "what 引导名词性从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-097"
+    },
+    {
+      "type": "single",
+      "stem": "She asked ___ we could share. 表示问我们能分享的东西，横线处填哪一个？",
+      "options": [
+        "that",
+        "which the blankets",
+        "what",
+        "what that"
+      ],
+      "answer": "C",
+      "analysis": "asked 后面的宾语从句缺 share 的宾语，用 what。",
+      "difficulty": 2,
+      "tags": [
+        "what 引导名词性从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-098"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的 what 在从句中作主语？",
+      "options": [
+        "That surprised the neighbours was the fundraising",
+        "What the neighbours surprised was",
+        "The news what surprised them was true",
+        "What surprised the neighbours was the fundraising"
+      ],
+      "answer": "D",
+      "analysis": "What surprised the neighbours 里 what 是从句的主语。news 后面不能用 what 引导同位语从句。",
+      "difficulty": 3,
+      "tags": [
+        "what 引导名词性从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-099"
+    },
+    {
+      "type": "single",
+      "stem": "what 和 that 引导名词性从句时，主要差别是什么？",
+      "options": [
+        "what 在从句中充当成分，that 不充当",
+        "what 永远不能作主语",
+        "that 必须充当宾语",
+        "两者都只能引导定语从句"
+      ],
+      "answer": "A",
+      "analysis": "what 有意义并作成分，that 只起连接作用。",
+      "difficulty": 3,
+      "tags": [
+        "what 引导名词性从句"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-100"
+    }
+  ]
+}

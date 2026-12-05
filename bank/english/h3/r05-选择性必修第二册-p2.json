@@ -1,0 +1,802 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r05-选择性必修第二册-p2",
+  "title": "选择性必修第二册（2）",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "Really? 用明显的升调，更可能表示什么？",
+      "options": [
+        "已经完全同意并且结束话题",
+        "在读单词重音",
+        "没有任何态度",
+        "惊讶"
+      ],
+      "answer": "D",
+      "analysis": "Really 的升调常表示惊讶。",
+      "difficulty": 2,
+      "tags": [
+        "用语调表达态度"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "Well... I am not sure. 把 Well 拖长并略升，更可能表示什么？",
+      "options": [
+        "犹豫",
+        "愤怒的命令",
+        "高兴地结束对话",
+        "强调火车已经到达"
+      ],
+      "answer": "A",
+      "analysis": "拖长的 Well 常表示犹豫。",
+      "difficulty": 2,
+      "tags": [
+        "用语调表达态度"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "I DID see the frost. 重读 DID，更可能表示什么？",
+      "options": [
+        "否定看见了",
+        "强调自己确实看见了",
+        "询问对方是否看见",
+        "表示与话题无关"
+      ],
+      "answer": "B",
+      "analysis": "重读 did 是在强调谓语，表示确实如此。",
+      "difficulty": 3,
+      "tags": [
+        "用语调表达态度"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪一种读法更礼貌地表示没有听清？",
+      "options": [
+        "Sorry 用很重的降调并突然停止",
+        "把每个词都读成怒气",
+        "Sorry? 用升调",
+        "完全不读 Sorry"
+      ],
+      "answer": "C",
+      "analysis": "升调的 Sorry 常用来请对方再说一遍，比降调生硬的说法更礼貌。",
+      "difficulty": 3,
+      "tags": [
+        "用语调表达态度"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "想说希望自己现在就在车上，哪一句合适？",
+      "options": [
+        "I wish I were on the train",
+        "I wish I am on the train",
+        "Wish I were I am really there",
+        "I wish I had been now as a fact"
+      ],
+      "answer": "A",
+      "analysis": "wish 后面用 were 表示现在不在车上。",
+      "difficulty": 2,
+      "tags": [
+        "描述旅途"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "想说要是当时拍了霜就好了，哪一句合适？",
+      "options": [
+        "If only I photographed the frost",
+        "If only I had photographed the frost",
+        "If only I have photographed the frost",
+        "Photographed if only I had"
+      ],
+      "answer": "B",
+      "analysis": "had photographed 表示当时没拍。",
+      "difficulty": 2,
+      "tags": [
+        "描述旅途"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "想描述一望无际的平原，哪一句合适？",
+      "options": [
+        "The plain was looked boundless",
+        "The plain looked boundles",
+        "The plain looked boundless",
+        "The plain looked boundlessly"
+      ],
+      "answer": "C",
+      "analysis": "looked boundless 用来描述风景。",
+      "difficulty": 3,
+      "tags": [
+        "描述旅途"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "火车延误时想礼貌地表示失望，哪一句合适？",
+      "options": [
+        "I is sorry the train is delayed",
+        "He is sorry the train is delayed",
+        "I am sorry the train are delayed",
+        "I am sorry the train is delayed"
+      ],
+      "answer": "D",
+      "analysis": "I am sorry 用来礼貌地表示失望。",
+      "difficulty": 3,
+      "tags": [
+        "描述旅途"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "The train crossed a boundless plain at dawn. Lin wishes she had sat by the window, because she missed the frost. If only the delay had been shorter. 火车黎明时穿越了什么？",
+      "options": [
+        "一座城市",
+        "一望无际的平原",
+        "一片湿地",
+        "一个实验室"
+      ],
+      "answer": "B",
+      "analysis": "短文写 a boundless plain at dawn。",
+      "difficulty": 2,
+      "tags": [
+        "读旅途短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "The train crossed a boundless plain at dawn. Lin wishes she had sat by the window, because she missed the frost. If only the delay had been shorter. Lin 后悔什么？",
+      "options": [
+        "没有坐火车",
+        "延误太短",
+        "没有坐在窗边，错过了霜",
+        "平原太小"
+      ],
+      "answer": "C",
+      "analysis": "wishes she had sat by the window 说明她没坐在窗边。",
+      "difficulty": 2,
+      "tags": [
+        "读旅途短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "The train crossed a boundless plain at dawn. Lin wishes she had sat by the window, because she missed the frost. If only the delay had been shorter. If only 表达的愿望是什么？",
+      "options": [
+        "平原更小",
+        "不要看见霜",
+        "取消黎明",
+        "延误更短一些"
+      ],
+      "answer": "D",
+      "analysis": "the delay had been shorter。",
+      "difficulty": 3,
+      "tags": [
+        "读旅途短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "The train crossed a boundless plain at dawn. Lin wishes she had sat by the window, because she missed the frost. If only the delay had been shorter. 哪一件事是已经发生的？",
+      "options": [
+        "火车穿越了平原",
+        "她坐在了窗边",
+        "延误很短",
+        "她拍到了霜"
+      ],
+      "answer": "A",
+      "analysis": "第一句是事实。后面两句是愿望。",
+      "difficulty": 3,
+      "tags": [
+        "读旅途短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "要点：黎明穿越平原、后悔没坐窗边、希望延误更短。哪一句三个要点都有？",
+      "options": [
+        "We crossed a plain",
+        "I like windows",
+        "We crossed a plain at dawn, I wish I had sat by the window, and if only the delay had been shorter",
+        "Trains can be late"
+      ],
+      "answer": "C",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写旅途邮件"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "邮件里表示后悔，哪一句正确？",
+      "options": [
+        "I wish I brought a camera now for the past",
+        "I wish I have brought a camera",
+        "Wish I had I brought",
+        "I wish I had brought a camera"
+      ],
+      "answer": "D",
+      "analysis": "had brought 表示当时没带。",
+      "difficulty": 2,
+      "tags": [
+        "写旅途邮件"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为邮件的第一句？",
+      "options": [
+        "I am writing to tell you about the journey",
+        "I am write to tell you about the journey",
+        "I am writing to telling you about the journey",
+        "I am writing to tells you about the journey"
+      ],
+      "answer": "A",
+      "analysis": "邮件可以先写 I am writing to tell you。",
+      "difficulty": 3,
+      "tags": [
+        "写旅途邮件"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是 If only 对现在的愿望？",
+      "options": [
+        "If only the train had arrived yesterday as a wish about now using had for present",
+        "If only the train were here now",
+        "If only the train is here",
+        "If only is the train here"
+      ],
+      "answer": "B",
+      "analysis": "were here now 表示现在火车还不在。",
+      "difficulty": 3,
+      "tags": [
+        "写旅途邮件"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第4单元 Journey Across a Vast Land",
+      "id": "english-h3-r05-选择性必修第二册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「急救」？",
+      "options": [
+        "bleed",
+        "bandage",
+        "choke",
+        "first aid"
+      ],
+      "answer": "D",
+      "analysis": "first aid 的意思是急救。",
+      "difficulty": 2,
+      "tags": [
+        "急救"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "「bleed」的中文意思是哪一个？",
+      "options": [
+        "流血",
+        "急救",
+        "绷带",
+        "窒息"
+      ],
+      "answer": "A",
+      "analysis": "bleed 的意思是流血。",
+      "difficulty": 2,
+      "tags": [
+        "急救"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「绷带」的单词。",
+      "options": [
+        "first aid",
+        "bandage",
+        "bleed",
+        "choke"
+      ],
+      "answer": "B",
+      "analysis": "表示绷带的单词是 bandage。",
+      "difficulty": 3,
+      "tags": [
+        "急救"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「窒息」？",
+      "options": [
+        "first aid",
+        "bleed",
+        "choke",
+        "bandage"
+      ],
+      "answer": "C",
+      "analysis": "choke 的意思是窒息。",
+      "difficulty": 3,
+      "tags": [
+        "急救"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「伤口」？",
+      "options": [
+        "wound",
+        "swelling",
+        "pressure",
+        "ambulance"
+      ],
+      "answer": "A",
+      "analysis": "wound 的意思是伤口。",
+      "difficulty": 2,
+      "tags": [
+        "伤情处理"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "「swelling」的中文意思是哪一个？",
+      "options": [
+        "伤口",
+        "肿胀",
+        "按压",
+        "救护车"
+      ],
+      "answer": "B",
+      "analysis": "swelling 的意思是肿胀。",
+      "difficulty": 2,
+      "tags": [
+        "伤情处理"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「按压」的单词。",
+      "options": [
+        "wound",
+        "swelling",
+        "pressure",
+        "ambulance"
+      ],
+      "answer": "C",
+      "analysis": "表示按压的单词是 pressure。",
+      "difficulty": 3,
+      "tags": [
+        "伤情处理"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「救护车」？",
+      "options": [
+        "wound",
+        "swelling",
+        "pressure",
+        "ambulance"
+      ],
+      "answer": "D",
+      "analysis": "ambulance 的意思是救护车。",
+      "difficulty": 3,
+      "tags": [
+        "伤情处理"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "医生建议她休息。哪一句正确？",
+      "options": [
+        "The doctor suggested that she rests",
+        "The doctor suggested that she should rest",
+        "The doctor suggested that she rested tomorrow as a fact",
+        "The doctor suggested her to rest that"
+      ],
+      "answer": "B",
+      "analysis": "suggest 后面的从句用 should rest，should 也可以省略，但不用 rests。",
+      "difficulty": 2,
+      "tags": [
+        "建议命令的虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "The nurse insisted that the boy ___ still. 横线处填哪一个？",
+      "options": [
+        "stays",
+        "stayed",
+        "stay",
+        "to stay"
+      ],
+      "answer": "C",
+      "analysis": "insist 后面用动词原形 stay。",
+      "difficulty": 2,
+      "tags": [
+        "建议命令的虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "They ordered that the wound was cleaned",
+        "They ordered that the wound is cleaned",
+        "They ordered the wound cleaned that be",
+        "They ordered that the wound be cleaned"
+      ],
+      "answer": "D",
+      "analysis": "order 后面可以用 be cleaned，相当于 should be cleaned。",
+      "difficulty": 3,
+      "tags": [
+        "建议命令的虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "suggest 后面的 should 可以怎样？",
+      "options": [
+        "可以省略，仍用动词原形",
+        "必须改成过去式",
+        "必须改成 -ing",
+        "不能出现在从句里"
+      ],
+      "answer": "A",
+      "analysis": "should 可以省，但谓语仍用原形。",
+      "difficulty": 3,
+      "tags": [
+        "建议命令的虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "他当时在流血，不然他就不会叫救护车。哪一句正确？",
+      "options": [
+        "He was bleeding; otherwise he would not call an ambulance yesterday",
+        "He was bleeding; otherwise he did not call",
+        "He was bleeding; otherwise he would not have called an ambulance",
+        "Otherwise he would not have called, and he was not bleeding"
+      ],
+      "answer": "C",
+      "analysis": "otherwise 接 would not have called，表示与过去事实相反。",
+      "difficulty": 2,
+      "tags": [
+        "otherwise 虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "She pressed the wound. Otherwise it ___ worse. 表示否则会更严重，横线处填哪一个？",
+      "options": [
+        "got",
+        "would get yesterday",
+        "had got",
+        "would have got"
+      ],
+      "answer": "D",
+      "analysis": "与已经避免的过去结果用 would have got。",
+      "difficulty": 2,
+      "tags": [
+        "otherwise 虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句用 otherwise 表示虚拟？",
+      "options": [
+        "He knew first aid; otherwise the boy would have choked",
+        "He knew first aid; otherwise the boy choked",
+        "Otherwise the boy choked because he knew first aid",
+        "He knew first aid otherwise would choked"
+      ],
+      "answer": "A",
+      "analysis": "would have choked 不是实际发生的结果。",
+      "difficulty": 3,
+      "tags": [
+        "otherwise 虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "otherwise 在这些句子里更接近哪一个意思？",
+      "options": [
+        "因此事实就是",
+        "否则",
+        "在……里面",
+        "比……更"
+      ],
+      "answer": "B",
+      "analysis": "otherwise 表示如果不是前面那种情况。",
+      "difficulty": 3,
+      "tags": [
+        "otherwise 虚拟"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "想按步骤说先按压伤口，哪一句合适？",
+      "options": [
+        "First, putting pressure on the wound",
+        "First, put pressurre on the wound",
+        "First, put pressure in the wound",
+        "First, put pressure on the wound"
+      ],
+      "answer": "D",
+      "analysis": "First 开始步骤。",
+      "difficulty": 2,
+      "tags": [
+        "说明急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "想转述医生要求清洗伤口，哪一句合适？",
+      "options": [
+        "The doctor ordered that the wound be cleaned",
+        "The doctor ordered that the wound was cleaned",
+        "The doctor ordered the wound to was clean",
+        "Ordered that was the wound cleaned"
+      ],
+      "answer": "A",
+      "analysis": "order that 后面用 be cleaned。",
+      "difficulty": 2,
+      "tags": [
+        "说明急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "想说不然情况会更糟，哪一句合适？",
+      "options": [
+        "Apply a bandage; otherwise the bleeding continued as the real result of applying it",
+        "Apply a bandage; otherwise the bleeding would have continued",
+        "Otherwise continued the bleeding because of the bandage",
+        "Would have the bleeding otherwise real"
+      ],
+      "answer": "B",
+      "analysis": "otherwise 加 would have continued 表示倘若没包扎。",
+      "difficulty": 3,
+      "tags": [
+        "说明急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "想建议窒息时立即求助，哪一句合适？",
+      "options": [
+        "Choking call someone if an ambulance",
+        "If someone is choke, call an ambulance at once",
+        "If someone is choking, call an ambulance at once",
+        "If someone are choking, call an ambulance at once"
+      ],
+      "answer": "C",
+      "analysis": "call an ambulance 是明确建议。",
+      "difficulty": 3,
+      "tags": [
+        "说明急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "The coach suggested that the student sit down. He put pressure on the wound and then used a bandage. Otherwise the bleeding would have become dangerous. An ambulance arrived ten minutes later. 教练建议学生做什么？",
+      "options": [
+        "坐下",
+        "继续跑步",
+        "自己开车",
+        "拆掉绷带"
+      ],
+      "answer": "A",
+      "analysis": "suggested that the student sit down。",
+      "difficulty": 2,
+      "tags": [
+        "读急救短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "The coach suggested that the student sit down. He put pressure on the wound and then used a bandage. Otherwise the bleeding would have become dangerous. An ambulance arrived ten minutes later. 他接着做了哪两件事？",
+      "options": [
+        "只是等待",
+        "按压伤口然后用绷带",
+        "让学生奔跑",
+        "取消救护车"
+      ],
+      "answer": "B",
+      "analysis": "put pressure 然后 used a bandage。",
+      "difficulty": 2,
+      "tags": [
+        "读急救短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "The coach suggested that the student sit down. He put pressure on the wound and then used a bandage. Otherwise the bleeding would have become dangerous. An ambulance arrived ten minutes later. otherwise 说明什么被避免了？",
+      "options": [
+        "救护车到来",
+        "学生坐下",
+        "流血变得危险",
+        "使用绷带"
+      ],
+      "answer": "C",
+      "analysis": "would have become dangerous 是没有发生的危险结果。",
+      "difficulty": 3,
+      "tags": [
+        "读急救短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "The coach suggested that the student sit down. He put pressure on the wound and then used a bandage. Otherwise the bleeding would have become dangerous. An ambulance arrived ten minutes later. 哪一件事是事实？",
+      "options": [
+        "流血已经变得危险",
+        "没有使用绷带",
+        "教练建议他继续跑",
+        "救护车十分钟后到了"
+      ],
+      "answer": "D",
+      "analysis": "最后一句 arrived 是事实。",
+      "difficulty": 3,
+      "tags": [
+        "读急救短文"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "要点：建议坐下、按压并包扎、否则流血会危险。哪一句三个要点都有？",
+      "options": [
+        "He sat down",
+        "The coach suggested that he sit down, pressure and a bandage were used, and otherwise the bleeding would have become dangerous",
+        "A bandage was used",
+        "Ambulances are fast"
+      ],
+      "answer": "B",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "步骤里转述命令，哪一句正确？",
+      "options": [
+        "They insisted that the patient stayed awake",
+        "They insisted that the patient stays awake",
+        "They insisted that the patient stay awake",
+        "They insisted the patient to stay that"
+      ],
+      "answer": "C",
+      "analysis": "insist 后面用 stay 原形。",
+      "difficulty": 2,
+      "tags": [
+        "写急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为步骤的第一句？",
+      "options": [
+        "Follow these steps when someone is bleed",
+        "Follow these steps when someone are bleeding",
+        "Follow these step when someone is bleeding",
+        "Follow these steps when someone is bleeding"
+      ],
+      "answer": "D",
+      "analysis": "步骤说明可以先写 Follow these steps。",
+      "difficulty": 3,
+      "tags": [
+        "写急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句用 otherwise 表示虚拟？",
+      "options": [
+        "Keep the patient warm; otherwise he would have got worse",
+        "Keep the patient warm; otherwise he got worse",
+        "Otherwise he got worse because you kept him warm",
+        "Would have he got otherwise real"
+      ],
+      "answer": "A",
+      "analysis": "would have got worse 不是保暖之后的真实结果。",
+      "difficulty": 3,
+      "tags": [
+        "写急救步骤"
+      ],
+      "source": "教材同步 · 选择性必修第二册 第5单元 First Aid",
+      "id": "english-h3-r05-选择性必修第二册-p2-044"
+    }
+  ]
+}

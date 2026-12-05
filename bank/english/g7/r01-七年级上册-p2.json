@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "g7",
+  "id": "r01-七年级上册-p2",
+  "title": "七年级上册（2）",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "The sports club meets on Friday. Tom can play basketball. He cannot play tennis. His sister can play tennis. Tom 会打网球吗？",
+      "options": [
+        "会",
+        "只在星期五会，短文没这么说",
+        "短文没说",
+        "不会"
+      ],
+      "answer": "D",
+      "analysis": "He cannot play tennis。",
+      "difficulty": 2,
+      "tags": [
+        "读体育社团短文"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "The sports club meets on Friday. Tom can play basketball. He cannot play tennis. His sister can play tennis. 谁会打网球？",
+      "options": [
+        "Tom 的姐姐或妹妹",
+        "Tom",
+        "老师",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "His sister can play tennis。",
+      "difficulty": 2,
+      "tags": [
+        "读体育社团短文"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "The sports club meets on Friday. Tom can play basketball. He cannot play tennis. His sister can play tennis. 社团在星期几活动？",
+      "options": [
+        "星期一",
+        "星期五",
+        "每天",
+        "星期日"
+      ],
+      "answer": "B",
+      "analysis": "meets on Friday。",
+      "difficulty": 3,
+      "tags": [
+        "读体育社团短文"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "The sports club meets on Friday. Tom can play basketball. He cannot play tennis. His sister can play tennis. 哪一句和短文一致？",
+      "options": [
+        "Tom can play tennis.",
+        "The club meets on Monday.",
+        "Tom can play basketball.",
+        "His sister cannot play tennis."
+      ],
+      "answer": "C",
+      "analysis": "Tom can play basketball，他不会网球。",
+      "difficulty": 3,
+      "tags": [
+        "读体育社团短文"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "她喜欢历史。哪一句正确？",
+      "options": [
+        "She like history.",
+        "She likes histories.",
+        "She likes history.",
+        "She like a history."
+      ],
+      "answer": "C",
+      "analysis": "She 后面动词加 s。",
+      "difficulty": 2,
+      "tags": [
+        "like 的句型"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "我不喜欢地理。哪一句正确？",
+      "options": [
+        "I doesn't like geography.",
+        "I don't likes geography.",
+        "I not like geography.",
+        "I don't like geography."
+      ],
+      "answer": "D",
+      "analysis": "I 的否定用 don't，后面动词用原形。",
+      "difficulty": 2,
+      "tags": [
+        "like 的句型"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "___ she like science? 横线处填哪一个？",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "answer": "A",
+      "analysis": "she 用 Does，like 用原形。",
+      "difficulty": 3,
+      "tags": [
+        "like 的句型"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "Do you like P.E.? 否定回答是哪一句？",
+      "options": [
+        "No, I doesn't.",
+        "No, I don't.",
+        "No, I'm not.",
+        "No, I don't like."
+      ],
+      "answer": "B",
+      "analysis": "Do you 的否定简答是 No, I don't。",
+      "difficulty": 3,
+      "tags": [
+        "like 的句型"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「生日」？",
+      "options": [
+        "party",
+        "birthday",
+        "cake",
+        "balloon"
+      ],
+      "answer": "B",
+      "analysis": "birthday 的意思是生日。",
+      "difficulty": 2,
+      "tags": [
+        "生日聚会"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "「party」的中文意思是哪一个？",
+      "options": [
+        "生日",
+        "蛋糕",
+        "聚会",
+        "气球"
+      ],
+      "answer": "C",
+      "analysis": "party 的意思是聚会。",
+      "difficulty": 2,
+      "tags": [
+        "生日聚会"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「蛋糕」的单词。",
+      "options": [
+        "birthday",
+        "party",
+        "balloon",
+        "cake"
+      ],
+      "answer": "D",
+      "analysis": "表示蛋糕的单词是 cake。",
+      "difficulty": 3,
+      "tags": [
+        "生日聚会"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「气球」？",
+      "options": [
+        "balloon",
+        "birthday",
+        "party",
+        "cake"
+      ],
+      "answer": "A",
+      "analysis": "balloon 的意思是气球。",
+      "difficulty": 3,
+      "tags": [
+        "生日聚会"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "询问这个生日蛋糕多少钱，哪一句正确？",
+      "options": [
+        "How much are this cake?",
+        "How many is this cake?",
+        "How much is this cake?",
+        "How much this cake is?"
+      ],
+      "answer": "C",
+      "analysis": "蛋糕是单数，用 How much is。",
+      "difficulty": 2,
+      "tags": [
+        "How much 问价格"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "这些气球 6 美元。哪一句正确？",
+      "options": [
+        "The balloons is 6 dollars.",
+        "The balloons are 6 dollar.",
+        "The balloons have 6 dollar.",
+        "The balloons are 6 dollars."
+      ],
+      "answer": "D",
+      "analysis": "复数用 are，美元复数用 dollars。",
+      "difficulty": 2,
+      "tags": [
+        "How much 问价格"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "How much are the balloons? 这句在问什么？",
+      "options": [
+        "这些气球多少钱",
+        "气球是什么颜色",
+        "气球在哪里",
+        "你有几个气球"
+      ],
+      "answer": "A",
+      "analysis": "How much 问价格。",
+      "difficulty": 3,
+      "tags": [
+        "How much 问价格"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "蛋糕 15 美元。哪一句正确？",
+      "options": [
+        "The cake are fifteen dollars.",
+        "The cake is fifteen dollars.",
+        "The cake is fifteen dollar.",
+        "The cakes is fifteen dollars."
+      ],
+      "answer": "B",
+      "analysis": "一个蛋糕用 is，dollars 用复数。",
+      "difficulty": 3,
+      "tags": [
+        "How much 问价格"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "在商店想问蛋糕的价格，哪一句合适？",
+      "options": [
+        "How many is the cake?",
+        "What much is the cake?",
+        "How much the cake is?",
+        "How much is the cake?"
+      ],
+      "answer": "D",
+      "analysis": "单数物品用 How much is。",
+      "difficulty": 2,
+      "tags": [
+        "为聚会询价"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "店员说 It is 20 dollars. 你决定买下，哪一句合适？",
+      "options": [
+        "I'll take it.",
+        "I take them are.",
+        "I'll taking it.",
+        "I am take it."
+      ],
+      "answer": "A",
+      "analysis": "I'll take it 表示我买下它。",
+      "difficulty": 2,
+      "tags": [
+        "为聚会询价"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "想要一些气球，哪一句合适？",
+      "options": [
+        "I want a balloons.",
+        "I want some balloons.",
+        "I want some balloones.",
+        "I wants some balloons."
+      ],
+      "answer": "B",
+      "analysis": "some 加复数 balloons。",
+      "difficulty": 3,
+      "tags": [
+        "为聚会询价"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "Can I help you? 店员这句是在做什么？",
+      "options": [
+        "询问你的生日",
+        "说蛋糕很贵",
+        "询问你需要什么帮助",
+        "介绍自己的家人"
+      ],
+      "answer": "C",
+      "analysis": "Can I help you 是商店里的招呼。",
+      "difficulty": 3,
+      "tags": [
+        "为聚会询价"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "Girl: How much is this cake? Clerk: It is 20 dollars. Girl: I'll take it. 蛋糕多少钱？",
+      "options": [
+        "20 美元",
+        "6 美元",
+        "15 美元",
+        "8 美元"
+      ],
+      "answer": "A",
+      "analysis": "It is 20 dollars。",
+      "difficulty": 2,
+      "tags": [
+        "读聚会购物"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "Girl: How much is this cake? Clerk: It is 20 dollars. Girl: I'll take it. 她买了吗？",
+      "options": [
+        "没买",
+        "买了",
+        "只问了颜色",
+        "店员不卖"
+      ],
+      "answer": "B",
+      "analysis": "I'll take it 表示买下。",
+      "difficulty": 2,
+      "tags": [
+        "读聚会购物"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "Boy: How much are the balloons? Clerk: They are 6 dollars. Boy: They are too dear. I will not take them. 按男孩的话，气球贵不贵？",
+      "options": [
+        "他认为很便宜",
+        "他马上买下",
+        "他认为太贵",
+        "短文没谈价格"
+      ],
+      "answer": "C",
+      "analysis": "too dear 是太贵，他不买。",
+      "difficulty": 3,
+      "tags": [
+        "读聚会购物"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "选词填空：The cake is 20 ___. I will take it. 哪个词使句子完整？",
+      "options": [
+        "dollar",
+        "much",
+        "party",
+        "dollars"
+      ],
+      "answer": "D",
+      "analysis": "20 后面用复数 dollars。",
+      "difficulty": 3,
+      "tags": [
+        "读聚会购物"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「一月」？",
+      "options": [
+        "February",
+        "January",
+        "March",
+        "April"
+      ],
+      "answer": "B",
+      "analysis": "January 的意思是一月。",
+      "difficulty": 2,
+      "tags": [
+        "月份与序数词"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "「February」的中文意思是哪一个？",
+      "options": [
+        "一月",
+        "三月",
+        "二月",
+        "四月"
+      ],
+      "answer": "C",
+      "analysis": "February 的意思是二月。",
+      "difficulty": 2,
+      "tags": [
+        "月份与序数词"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「三月」的单词。",
+      "options": [
+        "January",
+        "February",
+        "April",
+        "March"
+      ],
+      "answer": "D",
+      "analysis": "表示三月的单词是 March。",
+      "difficulty": 3,
+      "tags": [
+        "月份与序数词"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「四月」？",
+      "options": [
+        "April",
+        "January",
+        "February",
+        "March"
+      ],
+      "answer": "A",
+      "analysis": "April 的意思是四月。",
+      "difficulty": 3,
+      "tags": [
+        "月份与序数词"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "询问生日是哪一天，哪一句正确？",
+      "options": [
+        "When your birthday is?",
+        "What is your birthday?",
+        "When is your birthday?",
+        "When are your birthday?"
+      ],
+      "answer": "C",
+      "analysis": "When is your birthday 问日期。",
+      "difficulty": 2,
+      "tags": [
+        "When 问日期"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "生日是 5 月 2 日。哪一句正确？",
+      "options": [
+        "My birthday is on May two.",
+        "My birthday is in May 2nd.",
+        "My birthday are on May 2nd.",
+        "My birthday is on May 2nd."
+      ],
+      "answer": "D",
+      "analysis": "具体日期用 on，序数词用 2nd。",
+      "difficulty": 2,
+      "tags": [
+        "When 问日期"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "第一个月是哪一个？",
+      "options": [
+        "January",
+        "February",
+        "March",
+        "April"
+      ],
+      "answer": "A",
+      "analysis": "January 是一月。",
+      "difficulty": 3,
+      "tags": [
+        "When 问日期"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "third 对应的基数词是哪一个？",
+      "options": [
+        "thirdly",
+        "three",
+        "thirty",
+        "thirteen"
+      ],
+      "answer": "B",
+      "analysis": "third 是第三，基数词是 three。",
+      "difficulty": 3,
+      "tags": [
+        "When 问日期"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方的生日，哪一句合适？",
+      "options": [
+        "Where is your birthday?",
+        "When are your birthday?",
+        "How much is your birthday?",
+        "When is your birthday?"
+      ],
+      "answer": "D",
+      "analysis": "问日期用 When is your birthday。",
+      "difficulty": 2,
+      "tags": [
+        "谈论生日"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "你的生日是 9 月 5 日，应回答什么？",
+      "options": [
+        "It is on September 5th.",
+        "It is in September 5.",
+        "It is on September five.",
+        "It are on September 5th."
+      ],
+      "answer": "A",
+      "analysis": "具体日子用 on 加序数词。",
+      "difficulty": 2,
+      "tags": [
+        "谈论生日"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "How old are you? 这句在问什么？",
+      "options": [
+        "你的生日是哪天",
+        "你多大",
+        "你叫什么",
+        "你来自哪里"
+      ],
+      "answer": "B",
+      "analysis": "How old 问年龄。",
+      "difficulty": 3,
+      "tags": [
+        "谈论生日"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "想说 Alice 十二岁，哪一句合适？",
+      "options": [
+        "Alice are twelve.",
+        "Alice is twelfth.",
+        "Alice is twelve.",
+        "Alice has twelve."
+      ],
+      "answer": "C",
+      "analysis": "年龄用基数词 twelve，不是序数词 twelfth。",
+      "difficulty": 3,
+      "tags": [
+        "谈论生日"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "Tom's birthday is on September 21st. His party is on that day. The family dinner is on October 2nd. Tom 的生日是哪一天？",
+      "options": [
+        "9 月 21 日",
+        "10 月 2 日",
+        "9 月 2 日",
+        "10 月 21 日"
+      ],
+      "answer": "A",
+      "analysis": "September 21st 是 9 月 21 日。",
+      "difficulty": 2,
+      "tags": [
+        "读生日安排"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "Tom's birthday is on September 21st. His party is on that day. The family dinner is on October 2nd. 家庭晚餐在哪一天？",
+      "options": [
+        "9 月 21 日",
+        "10 月 2 日",
+        "10 月 21 日",
+        "11 月 2 日"
+      ],
+      "answer": "B",
+      "analysis": "October 2nd 是 10 月 2 日。",
+      "difficulty": 2,
+      "tags": [
+        "读生日安排"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "Tom's birthday is on September 21st. His party is on that day. The family dinner is on October 2nd. 聚会和生日是不是同一天？",
+      "options": [
+        "不是",
+        "聚会在十月",
+        "是",
+        "短文没说聚会"
+      ],
+      "answer": "C",
+      "analysis": "His party is on that day，that day 指生日。",
+      "difficulty": 3,
+      "tags": [
+        "读生日安排"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "Tom's birthday is on September 21st. His party is on that day. The family dinner is on October 2nd. 哪一句和短文一致？",
+      "options": [
+        "The dinner is on September 21st.",
+        "Tom's birthday is on October 2nd.",
+        "There is no party.",
+        "The party is on September 21st."
+      ],
+      "answer": "D",
+      "analysis": "聚会在生日当天，也就是 9 月 21 日。",
+      "difficulty": 3,
+      "tags": [
+        "读生日安排"
+      ],
+      "source": "教材同步 · 七年级上册 第7单元 Happy Birthday!",
+      "id": "english-g7-r01-七年级上册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「学科」？",
+      "options": [
+        "science",
+        "subject",
+        "history",
+        "geography"
+      ],
+      "answer": "B",
+      "analysis": "subject 的意思是学科。",
+      "difficulty": 2,
+      "tags": [
+        "学科词汇"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "「science」的中文意思是哪一个？",
+      "options": [
+        "学科",
+        "历史",
+        "科学",
+        "地理"
+      ],
+      "answer": "C",
+      "analysis": "science 的意思是科学。",
+      "difficulty": 2,
+      "tags": [
+        "学科词汇"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「历史」的单词。",
+      "options": [
+        "subject",
+        "science",
+        "geography",
+        "history"
+      ],
+      "answer": "D",
+      "analysis": "表示历史的单词是 history。",
+      "difficulty": 3,
+      "tags": [
+        "学科词汇"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「地理」？",
+      "options": [
+        "geography",
+        "subject",
+        "science",
+        "history"
+      ],
+      "answer": "A",
+      "analysis": "geography 的意思是地理。",
+      "difficulty": 3,
+      "tags": [
+        "学科词汇"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-044"
+    },
+    {
+      "type": "single",
+      "stem": "Why do you like science? 哪一句适合作为回答？",
+      "options": [
+        "Because it are interesting.",
+        "So it is interesting.",
+        "Because it is interesting.",
+        "Why it is interesting."
+      ],
+      "answer": "C",
+      "analysis": "回答 why 用 because，it 用 is。",
+      "difficulty": 2,
+      "tags": [
+        "because 说明原因"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-045"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句正确？",
+      "options": [
+        "I like history because it are fun.",
+        "I like history so it is fun.",
+        "Because I like history it is fun.",
+        "I like history because it is fun."
+      ],
+      "answer": "D",
+      "analysis": "because 连接原因，it is fun。",
+      "difficulty": 2,
+      "tags": [
+        "because 说明原因"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-046"
+    },
+    {
+      "type": "single",
+      "stem": "Because he likes P.E. 这半句是在做什么？",
+      "options": [
+        "说明原因",
+        "询问时间",
+        "询问价格",
+        "发出命令"
+      ],
+      "answer": "A",
+      "analysis": "because 用来说明原因。",
+      "difficulty": 3,
+      "tags": [
+        "because 说明原因"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-047"
+    },
+    {
+      "type": "single",
+      "stem": "她喜欢地理，因为它有用。哪一句正确？",
+      "options": [
+        "She like geography because it is useful.",
+        "She likes geography because it is useful.",
+        "She likes geography because it are useful.",
+        "She likes geography so it is useful."
+      ],
+      "answer": "B",
+      "analysis": "She likes，because 从句里 it is。",
+      "difficulty": 3,
+      "tags": [
+        "because 说明原因"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-048"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方最喜欢的学科，哪一句合适？",
+      "options": [
+        "What's your favorite subjects?",
+        "What your favorite subject is?",
+        "How much is your favorite subject?",
+        "What's your favorite subject?"
+      ],
+      "answer": "D",
+      "analysis": "What's your favorite subject 问最喜欢的一门学科。",
+      "difficulty": 2,
+      "tags": [
+        "谈论最喜欢的学科"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-049"
+    },
+    {
+      "type": "single",
+      "stem": "你最喜欢科学，应回答什么？",
+      "options": [
+        "My favorite subject is science.",
+        "My favorite subject are science.",
+        "I favorite science.",
+        "Science is my favorite subject are."
+      ],
+      "answer": "A",
+      "analysis": "subject 是单数，用 is。",
+      "difficulty": 2,
+      "tags": [
+        "谈论最喜欢的学科"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-050"
+    },
+    {
+      "type": "single",
+      "stem": "想问为什么喜欢历史，哪一句合适？",
+      "options": [
+        "Why does you like history?",
+        "Why do you like history?",
+        "Why do you likes history?",
+        "Because do you like history?"
+      ],
+      "answer": "B",
+      "analysis": "you 用 Why do you like。",
+      "difficulty": 3,
+      "tags": [
+        "谈论最喜欢的学科"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-051"
+    },
+    {
+      "type": "single",
+      "stem": "Friday 下午有地理课。想告诉同学，哪一句合适？",
+      "options": [
+        "We has geography on Friday afternoon.",
+        "We have geography in Friday afternoon.",
+        "We have geography on Friday afternoon.",
+        "We have geography on Friday the afternoon is."
+      ],
+      "answer": "C",
+      "analysis": "在星期几的下午用 on Friday afternoon，we have。",
+      "difficulty": 3,
+      "tags": [
+        "谈论最喜欢的学科"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-052"
+    },
+    {
+      "type": "single",
+      "stem": "My favorite subject is science. I have it on Monday. I like it because it is interesting. 最喜欢的学科是什么？",
+      "options": [
+        "科学",
+        "历史",
+        "地理",
+        "体育"
+      ],
+      "answer": "A",
+      "analysis": "favorite subject is science。",
+      "difficulty": 2,
+      "tags": [
+        "读课程介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-053"
+    },
+    {
+      "type": "single",
+      "stem": "My favorite subject is science. I have it on Monday. I like it because it is interesting. 为什么喜欢？",
+      "options": [
+        "因为它很难",
+        "因为它有趣",
+        "因为在星期五",
+        "因为老师很严格，短文没有写别的原因"
+      ],
+      "answer": "B",
+      "analysis": "because it is interesting。",
+      "difficulty": 2,
+      "tags": [
+        "读课程介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-054"
+    },
+    {
+      "type": "single",
+      "stem": "Jack's favorite subject is history. He thinks it is useful. He doesn't like geography. Jack 喜欢地理吗？",
+      "options": [
+        "喜欢",
+        "只在星期一喜欢",
+        "不喜欢",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "He doesn't like geography。",
+      "difficulty": 3,
+      "tags": [
+        "读课程介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-055"
+    },
+    {
+      "type": "single",
+      "stem": "Jack's favorite subject is history. He thinks it is useful. 哪一句和短文一致？",
+      "options": [
+        "Jack likes geography.",
+        "Jack's favorite subject is science.",
+        "History is not useful for Jack.",
+        "Jack likes history."
+      ],
+      "answer": "D",
+      "analysis": "favorite subject is history，而且他认为有用。",
+      "difficulty": 3,
+      "tags": [
+        "读课程介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第4单元 My Favourite Subject",
+      "id": "english-g7-r01-七年级上册-p2-056"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「吉他」？",
+      "options": [
+        "chess",
+        "guitar",
+        "club",
+        "dance"
+      ],
+      "answer": "B",
+      "analysis": "guitar 的意思是吉他。",
+      "difficulty": 2,
+      "tags": [
+        "才艺与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-057"
+    },
+    {
+      "type": "single",
+      "stem": "「chess」的中文意思是哪一个？",
+      "options": [
+        "吉他",
+        "俱乐部",
+        "国际象棋",
+        "跳舞"
+      ],
+      "answer": "C",
+      "analysis": "chess 的意思是国际象棋。",
+      "difficulty": 2,
+      "tags": [
+        "才艺与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-058"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「俱乐部」的单词。",
+      "options": [
+        "guitar",
+        "chess",
+        "dance",
+        "club"
+      ],
+      "answer": "D",
+      "analysis": "表示俱乐部的单词是 club。",
+      "difficulty": 3,
+      "tags": [
+        "才艺与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-059"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「跳舞」？",
+      "options": [
+        "dance",
+        "guitar",
+        "chess",
+        "club"
+      ],
+      "answer": "A",
+      "analysis": "dance 的意思是跳舞。",
+      "difficulty": 3,
+      "tags": [
+        "才艺与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-060"
+    },
+    {
+      "type": "single",
+      "stem": "我会弹吉他。哪一句正确？",
+      "options": [
+        "I can to play the guitar.",
+        "I can plays the guitar.",
+        "I can play the guitar.",
+        "I can play guitar the."
+      ],
+      "answer": "C",
+      "analysis": "can 后面用动词原形；乐器前通常加 the。",
+      "difficulty": 2,
+      "tags": [
+        "情态动词 can"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-061"
+    },
+    {
+      "type": "single",
+      "stem": "她不会下棋。哪一句正确？",
+      "options": [
+        "She can't plays chess.",
+        "She can not to play chess.",
+        "She doesn't can play chess.",
+        "She can't play chess."
+      ],
+      "answer": "D",
+      "analysis": "can't 后面用动词原形 play。",
+      "difficulty": 2,
+      "tags": [
+        "情态动词 can"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-062"
+    },
+    {
+      "type": "single",
+      "stem": "Can you swim? 肯定简答是哪一句？",
+      "options": [
+        "Yes, I can.",
+        "Yes, I do.",
+        "Yes, I can swim yes.",
+        "Yes, I am."
+      ],
+      "answer": "A",
+      "analysis": "can 提问用 can 回答。",
+      "difficulty": 3,
+      "tags": [
+        "情态动词 can"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-063"
+    },
+    {
+      "type": "single",
+      "stem": "他会跳舞吗？哪一句是正确的疑问句？",
+      "options": [
+        "Does he can dance?",
+        "Can he dance?",
+        "Can he dances?",
+        "Is he can dance?"
+      ],
+      "answer": "B",
+      "analysis": "can 直接提前，后面用原形。",
+      "difficulty": 3,
+      "tags": [
+        "情态动词 can"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-064"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方会不会画画，哪一句合适？",
+      "options": [
+        "Do you can draw?",
+        "Can you draws?",
+        "Are you can draw?",
+        "Can you draw?"
+      ],
+      "answer": "D",
+      "analysis": "Can you draw 询问能力。",
+      "difficulty": 2,
+      "tags": [
+        "谈论才能与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-065"
+    },
+    {
+      "type": "single",
+      "stem": "想加入音乐俱乐部，哪一句合适？",
+      "options": [
+        "I want to join the music club.",
+        "I want join the music club.",
+        "I want to join the music clubbing.",
+        "I wants to join the music club."
+      ],
+      "answer": "A",
+      "analysis": "want to join 表示想加入。",
+      "difficulty": 2,
+      "tags": [
+        "谈论才能与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-066"
+    },
+    {
+      "type": "single",
+      "stem": "对方问 Can you play the piano? 你不会，应回答什么？",
+      "options": [
+        "No, I don't.",
+        "No, I can't.",
+        "No, I am not.",
+        "No, I can."
+      ],
+      "answer": "B",
+      "analysis": "can 的否定简答是 No, I can't。",
+      "difficulty": 3,
+      "tags": [
+        "谈论才能与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-067"
+    },
+    {
+      "type": "single",
+      "stem": "What club do you want to join? 这句在问什么？",
+      "options": [
+        "你会不会游泳",
+        "俱乐部在哪里",
+        "你想加入哪个俱乐部",
+        "吉他多少钱"
+      ],
+      "answer": "C",
+      "analysis": "what club 问哪一个俱乐部。",
+      "difficulty": 3,
+      "tags": [
+        "谈论才能与俱乐部"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-068"
+    },
+    {
+      "type": "single",
+      "stem": "Music Club. Can you sing or dance? Come and join us. Call Mr. Brown. 这个俱乐部需要什么才能？",
+      "options": [
+        "唱歌或跳舞",
+        "下棋",
+        "踢足球",
+        "画画"
+      ],
+      "answer": "A",
+      "analysis": "sing or dance 是唱歌或跳舞。",
+      "difficulty": 2,
+      "tags": [
+        "读俱乐部广告"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-069"
+    },
+    {
+      "type": "single",
+      "stem": "Music Club. Can you sing or dance? Come and join us. Call Mr. Brown. 要联系谁？",
+      "options": [
+        "Mr. Green",
+        "Mr. Brown",
+        "Gina",
+        "Tom"
+      ],
+      "answer": "B",
+      "analysis": "Call Mr. Brown。",
+      "difficulty": 2,
+      "tags": [
+        "读俱乐部广告"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-070"
+    },
+    {
+      "type": "single",
+      "stem": "We need students for the chess club. Can you play chess? 他们需要会什么的学生？",
+      "options": [
+        "会弹吉他",
+        "会游泳",
+        "会下国际象棋",
+        "会说英语"
+      ],
+      "answer": "C",
+      "analysis": "play chess 是下棋。",
+      "difficulty": 3,
+      "tags": [
+        "读俱乐部广告"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-071"
+    },
+    {
+      "type": "single",
+      "stem": "We need students for the chess club. Can you play chess? 哪一句和广告一致？",
+      "options": [
+        "The club wants singers.",
+        "Students must play the guitar.",
+        "The club is only for teachers.",
+        "The club wants students who can play chess."
+      ],
+      "answer": "D",
+      "analysis": "广告要会下棋的学生。",
+      "difficulty": 3,
+      "tags": [
+        "读俱乐部广告"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-p2-072"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「淋浴」？",
+      "options": [
+        "exercise",
+        "shower",
+        "quarter",
+        "homework"
+      ],
+      "answer": "B",
+      "analysis": "shower 的意思是淋浴。",
+      "difficulty": 2,
+      "tags": [
+        "日常作息"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-073"
+    },
+    {
+      "type": "single",
+      "stem": "「exercise」的中文意思是哪一个？",
+      "options": [
+        "淋浴",
+        "一刻钟",
+        "锻炼",
+        "家庭作业"
+      ],
+      "answer": "C",
+      "analysis": "exercise 的意思是锻炼。",
+      "difficulty": 2,
+      "tags": [
+        "日常作息"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-074"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「一刻钟」的单词。",
+      "options": [
+        "shower",
+        "exercise",
+        "homework",
+        "quarter"
+      ],
+      "answer": "D",
+      "analysis": "表示一刻钟的单词是 quarter。",
+      "difficulty": 3,
+      "tags": [
+        "日常作息"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-075"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「家庭作业」？",
+      "options": [
+        "homework",
+        "shower",
+        "exercise",
+        "quarter"
+      ],
+      "answer": "A",
+      "analysis": "homework 的意思是家庭作业。",
+      "difficulty": 3,
+      "tags": [
+        "日常作息"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-076"
+    },
+    {
+      "type": "single",
+      "stem": "6:15 用哪一种说法？",
+      "options": [
+        "a quarter to six",
+        "six past a quarter",
+        "a quarter past six",
+        "half past six"
+      ],
+      "answer": "C",
+      "analysis": "15 分是 a quarter past。",
+      "difficulty": 2,
+      "tags": [
+        "时刻表达"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-077"
+    },
+    {
+      "type": "single",
+      "stem": "6:30 用哪一种说法？",
+      "options": [
+        "half to six",
+        "six half",
+        "a quarter past six",
+        "half past six"
+      ],
+      "answer": "D",
+      "analysis": "30 分是 half past。",
+      "difficulty": 2,
+      "tags": [
+        "时刻表达"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-078"
+    },
+    {
+      "type": "single",
+      "stem": "6:45 用哪一种说法？",
+      "options": [
+        "a quarter to seven",
+        "a quarter past seven",
+        "seven to a quarter",
+        "half to seven"
+      ],
+      "answer": "A",
+      "analysis": "差 15 分到 7 点是 a quarter to seven。",
+      "difficulty": 3,
+      "tags": [
+        "时刻表达"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-079"
+    },
+    {
+      "type": "single",
+      "stem": "What time do you get up? 这句在问什么？",
+      "options": [
+        "你在哪里起床",
+        "你几点起床",
+        "你为什么起床",
+        "你和谁起床"
+      ],
+      "answer": "B",
+      "analysis": "What time 问时刻。",
+      "difficulty": 3,
+      "tags": [
+        "时刻表达"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-080"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方几点上学，哪一句合适？",
+      "options": [
+        "What time do you go to school?",
+        "What time does you go to school?",
+        "What time do you goes to school?",
+        "When time do you go to school?"
+      ],
+      "answer": "A",
+      "analysis": "you 用 What time do you。",
+      "difficulty": 2,
+      "tags": [
+        "谈论作息时间"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-081"
+    },
+    {
+      "type": "single",
+      "stem": "你六点半起床，应怎么说？",
+      "options": [
+        "I get up in half past six.",
+        "I get up at half past six.",
+        "I gets up at half past six.",
+        "I get up on half past six."
+      ],
+      "answer": "B",
+      "analysis": "在时刻前用 at，I get up。",
+      "difficulty": 2,
+      "tags": [
+        "谈论作息时间"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-082"
+    },
+    {
+      "type": "single",
+      "stem": "When do you usually exercise? 这句在问什么？",
+      "options": [
+        "你会不会锻炼",
+        "锻炼在哪里",
+        "你通常什么时候锻炼",
+        "锻炼多少钱"
+      ],
+      "answer": "C",
+      "analysis": "When 加 usually 问通常的时间。",
+      "difficulty": 3,
+      "tags": [
+        "谈论作息时间"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-083"
+    },
+    {
+      "type": "single",
+      "stem": "想说他通常晚上做作业，哪一句合适？",
+      "options": [
+        "He usually do his homework in the evening.",
+        "He usually does his homework on the evening.",
+        "He usually does his homeworks in the evening.",
+        "He usually does his homework in the evening."
+      ],
+      "answer": "D",
+      "analysis": "He does，homework 不可数，in the evening。",
+      "difficulty": 3,
+      "tags": [
+        "谈论作息时间"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-084"
+    },
+    {
+      "type": "single",
+      "stem": "Scott gets up at 6:00. He exercises at 6:30. He goes to school at 7:15. 他几点锻炼？",
+      "options": [
+        "6:00",
+        "6:30",
+        "7:15",
+        "8:00"
+      ],
+      "answer": "B",
+      "analysis": "exercises at 6:30。",
+      "difficulty": 2,
+      "tags": [
+        "读一天的安排"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-085"
+    },
+    {
+      "type": "single",
+      "stem": "Scott gets up at 6:00. He exercises at 6:30. He goes to school at 7:15. 他几点上学？",
+      "options": [
+        "6:00",
+        "6:30",
+        "7:15",
+        "7:45"
+      ],
+      "answer": "C",
+      "analysis": "goes to school at 7:15。",
+      "difficulty": 2,
+      "tags": [
+        "读一天的安排"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-086"
+    },
+    {
+      "type": "single",
+      "stem": "Mary usually does her homework at 7:00 in the evening. She never watches TV on school nights. 上学的晚上她看电视吗？",
+      "options": [
+        "总是看",
+        "有时看",
+        "只看半小时",
+        "从不看"
+      ],
+      "answer": "D",
+      "analysis": "never watches TV on school nights。",
+      "difficulty": 3,
+      "tags": [
+        "读一天的安排"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-087"
+    },
+    {
+      "type": "single",
+      "stem": "Mary usually does her homework at 7:00 in the evening. 哪一句和短文一致？",
+      "options": [
+        "Mary usually does homework at seven in the evening.",
+        "Mary never does homework.",
+        "Mary does homework at seven in the morning.",
+        "Mary gets up at 7:00."
+      ],
+      "answer": "A",
+      "analysis": "at 7:00 in the evening 是晚上七点。",
+      "difficulty": 3,
+      "tags": [
+        "读一天的安排"
+      ],
+      "source": "教材同步 · 七年级上册 第6单元 A Day in the Life",
+      "id": "english-g7-r01-七年级上册-p2-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「火车」？",
+      "options": [
+        "subway",
+        "bike",
+        "train",
+        "bus"
+      ],
+      "answer": "C",
+      "analysis": "train 的意思是火车。",
+      "difficulty": 2,
+      "tags": [
+        "交通方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-089"
+    },
+    {
+      "type": "single",
+      "stem": "「subway」的中文意思是哪一个？",
+      "options": [
+        "火车",
+        "自行车",
+        "公共汽车",
+        "地铁"
+      ],
+      "answer": "D",
+      "analysis": "subway 的意思是地铁。",
+      "difficulty": 2,
+      "tags": [
+        "交通方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「自行车」的单词。",
+      "options": [
+        "bike",
+        "train",
+        "subway",
+        "bus"
+      ],
+      "answer": "A",
+      "analysis": "表示自行车的单词是 bike。",
+      "difficulty": 3,
+      "tags": [
+        "交通方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「公共汽车」？",
+      "options": [
+        "train",
+        "bus",
+        "subway",
+        "bike"
+      ],
+      "answer": "B",
+      "analysis": "bus 的意思是公共汽车。",
+      "difficulty": 3,
+      "tags": [
+        "交通方式"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-092"
+    },
+    {
+      "type": "single",
+      "stem": "询问对方怎么去学校，哪一句正确？",
+      "options": [
+        "How does you get to school?",
+        "How do you gets to school?",
+        "How you get to school?",
+        "How do you get to school?"
+      ],
+      "answer": "D",
+      "analysis": "you 用 How do you get。",
+      "difficulty": 2,
+      "tags": [
+        "How 问交通"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-093"
+    },
+    {
+      "type": "single",
+      "stem": "路程大约 10 公里。哪一句正确？",
+      "options": [
+        "It is about ten kilometers.",
+        "It are about ten kilometers.",
+        "It is about ten kilometer.",
+        "It is about ten kilometers far."
+      ],
+      "answer": "A",
+      "analysis": "it is，kilometer 的复数是 kilometers。far 不和具体距离叠用。",
+      "difficulty": 2,
+      "tags": [
+        "How 问交通"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-094"
+    },
+    {
+      "type": "single",
+      "stem": "How long does it take? 这句在问什么？",
+      "options": [
+        "有多远",
+        "需要多长时间",
+        "怎么去",
+        "在哪里"
+      ],
+      "answer": "B",
+      "analysis": "how long 问时间长度。",
+      "difficulty": 3,
+      "tags": [
+        "How 问交通"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-095"
+    },
+    {
+      "type": "single",
+      "stem": "她步行上学。哪一句正确？",
+      "options": [
+        "She goes to school by foot.",
+        "She walk to school.",
+        "She walks to school.",
+        "She walks to school by foot."
+      ],
+      "answer": "C",
+      "analysis": "步行用 walks；by foot 不是标准说法，应说 on foot，且不再叠用 walks to。",
+      "difficulty": 3,
+      "tags": [
+        "How 问交通"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-096"
+    },
+    {
+      "type": "single",
+      "stem": "想说你乘地铁上学，哪一句合适？",
+      "options": [
+        "I take the subway to school.",
+        "I by the subway to school.",
+        "I take the subway to school by.",
+        "I takes the subway to school."
+      ],
+      "answer": "A",
+      "analysis": "I take the subway。",
+      "difficulty": 2,
+      "tags": [
+        "谈论怎么上学"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-097"
+    },
+    {
+      "type": "single",
+      "stem": "想问学校有多远，哪一句合适？",
+      "options": [
+        "How long is it from your home to school?",
+        "How far is it from your home to school?",
+        "How far it is from your home to school?",
+        "How old is it from your home to school?"
+      ],
+      "answer": "B",
+      "analysis": "问距离用 How far。",
+      "difficulty": 2,
+      "tags": [
+        "谈论怎么上学"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-098"
+    },
+    {
+      "type": "single",
+      "stem": "对方说 It takes me 20 minutes. 这句话的意思是什么？",
+      "options": [
+        "学校有 20 公里",
+        "我有 20 辆自行车",
+        "这花费我 20 分钟",
+        "我 20 岁"
+      ],
+      "answer": "C",
+      "analysis": "take 加时间表示花费时间。",
+      "difficulty": 3,
+      "tags": [
+        "谈论怎么上学"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-099"
+    },
+    {
+      "type": "single",
+      "stem": "想说他骑自行车，哪一句合适？",
+      "options": [
+        "He ride his bike to school.",
+        "He rides his bike by bike.",
+        "He by bike to school.",
+        "He rides his bike to school."
+      ],
+      "answer": "D",
+      "analysis": "He rides his bike。不必再加 by bike。",
+      "difficulty": 3,
+      "tags": [
+        "谈论怎么上学"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-p2-100"
+    }
+  ]
+}

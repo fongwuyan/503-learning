@@ -1,0 +1,1455 @@
+{
+  "version": 20251212,
+  "name": "503 learning 2025 题库",
+  "updated": "2025-12-12",
+  "notice": "题目按中考/高考真题风格命制；改了题目就把 version 调大，App 同步后生效。",
+  "grades": [
+    {
+      "id": "g7",
+      "name": "七年级"
+    },
+    {
+      "id": "g8",
+      "name": "八年级"
+    },
+    {
+      "id": "g9",
+      "name": "九年级"
+    },
+    {
+      "id": "h1",
+      "name": "高一"
+    },
+    {
+      "id": "h2",
+      "name": "高二"
+    },
+    {
+      "id": "h3",
+      "name": "高三"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "chinese",
+      "name": "语文",
+      "icon": "chinese",
+      "color": "#E4483F",
+      "desc": "古诗文 · 现代文 · 文言文 · 写作",
+      "chapters": [
+        {
+          "id": "g7-ch01",
+          "grade": "g7",
+          "title": "字词与古诗文默写",
+          "file": "g7/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch02",
+          "grade": "g7",
+          "title": "记叙文阅读",
+          "file": "g7/ch02.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch03",
+          "grade": "g7",
+          "title": "文言文基础",
+          "file": "g7/ch03.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch04",
+          "grade": "g7",
+          "title": "语言运用与病句",
+          "file": "g7/ch04.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch05",
+          "grade": "g7",
+          "title": "名著阅读",
+          "file": "g7/ch05.json",
+          "count": 50
+        },
+        {
+          "id": "g7-r01-七年级上册-p2",
+          "grade": "g7",
+          "title": "七年级上册（2）",
+          "file": "g7/r01-七年级上册-p2.json",
+          "count": 16
+        },
+        {
+          "id": "g7-r01-七年级上册",
+          "grade": "g7",
+          "title": "七年级上册",
+          "file": "g7/r01-七年级上册.json",
+          "count": 100
+        },
+        {
+          "id": "g7-r02-七年级下册-p2",
+          "grade": "g7",
+          "title": "七年级下册（2）",
+          "file": "g7/r02-七年级下册-p2.json",
+          "count": 20
+        },
+        {
+          "id": "g7-r02-七年级下册",
+          "grade": "g7",
+          "title": "七年级下册",
+          "file": "g7/r02-七年级下册.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r03-八年级上册-p2",
+          "grade": "g8",
+          "title": "八年级上册（2）",
+          "file": "g8/r03-八年级上册-p2.json",
+          "count": 32
+        },
+        {
+          "id": "g8-r03-八年级上册",
+          "grade": "g8",
+          "title": "八年级上册",
+          "file": "g8/r03-八年级上册.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r04-八年级下册-p2",
+          "grade": "g8",
+          "title": "八年级下册（2）",
+          "file": "g8/r04-八年级下册-p2.json",
+          "count": 36
+        },
+        {
+          "id": "g8-r04-八年级下册",
+          "grade": "g8",
+          "title": "八年级下册",
+          "file": "g8/r04-八年级下册.json",
+          "count": 100
+        },
+        {
+          "id": "g9-r05-九年级上册-p2",
+          "grade": "g9",
+          "title": "九年级上册（2）",
+          "file": "g9/r05-九年级上册-p2.json",
+          "count": 40
+        },
+        {
+          "id": "g9-r05-九年级上册",
+          "grade": "g9",
+          "title": "九年级上册",
+          "file": "g9/r05-九年级上册.json",
+          "count": 100
+        },
+        {
+          "id": "g9-r06-九年级下册-p2",
+          "grade": "g9",
+          "title": "九年级下册（2）",
+          "file": "g9/r06-九年级下册-p2.json",
+          "count": 12
+        },
+        {
+          "id": "g9-r06-九年级下册",
+          "grade": "g9",
+          "title": "九年级下册",
+          "file": "g9/r06-九年级下册.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r01-2013",
+          "grade": "h3",
+          "title": "高考真题 · 2013",
+          "file": "h3/r01-2013.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r02-2014",
+          "grade": "h3",
+          "title": "高考真题 · 2014",
+          "file": "h3/r02-2014.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r03-2024",
+          "grade": "h3",
+          "title": "高考真题 · 2024",
+          "file": "h3/r03-2024.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r04-2015",
+          "grade": "h3",
+          "title": "高考真题 · 2015",
+          "file": "h3/r04-2015.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r05-2012",
+          "grade": "h3",
+          "title": "高考真题 · 2012",
+          "file": "h3/r05-2012.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r06-2017",
+          "grade": "h3",
+          "title": "高考真题 · 2017",
+          "file": "h3/r06-2017.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r07-2010",
+          "grade": "h3",
+          "title": "高考真题 · 2010",
+          "file": "h3/r07-2010.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r08-2011",
+          "grade": "h3",
+          "title": "高考真题 · 2011",
+          "file": "h3/r08-2011.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r09-2016",
+          "grade": "h3",
+          "title": "高考真题 · 2016",
+          "file": "h3/r09-2016.json",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "数学",
+      "icon": "math",
+      "color": "#3D6FE0",
+      "desc": "代数 · 几何 · 函数 · 概率统计",
+      "chapters": [
+        {
+          "id": "g7-ch01",
+          "grade": "g7",
+          "title": "第一章 有理数与实数",
+          "file": "g7/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g7-r01-七上-p2",
+          "grade": "g7",
+          "title": "七上（2）",
+          "file": "g7/r01-七上-p2.json",
+          "count": 100
+        },
+        {
+          "id": "g7-r01-七上-p3",
+          "grade": "g7",
+          "title": "七上（3）",
+          "file": "g7/r01-七上-p3.json",
+          "count": 43
+        },
+        {
+          "id": "g7-r01-七上",
+          "grade": "g7",
+          "title": "七上",
+          "file": "g7/r01-七上.json",
+          "count": 100
+        },
+        {
+          "id": "g7-r02-七下-p2",
+          "grade": "g7",
+          "title": "七下（2）",
+          "file": "g7/r02-七下-p2.json",
+          "count": 100
+        },
+        {
+          "id": "g7-r02-七下-p3",
+          "grade": "g7",
+          "title": "七下（3）",
+          "file": "g7/r02-七下-p3.json",
+          "count": 48
+        },
+        {
+          "id": "g7-r02-七下",
+          "grade": "g7",
+          "title": "七下",
+          "file": "g7/r02-七下.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r03-八上-p2",
+          "grade": "g8",
+          "title": "八上（2）",
+          "file": "g8/r03-八上-p2.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r03-八上-p3",
+          "grade": "g8",
+          "title": "八上（3）",
+          "file": "g8/r03-八上-p3.json",
+          "count": 54
+        },
+        {
+          "id": "g8-r03-八上",
+          "grade": "g8",
+          "title": "八上",
+          "file": "g8/r03-八上.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r04-八下-p2",
+          "grade": "g8",
+          "title": "八下（2）",
+          "file": "g8/r04-八下-p2.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r04-八下-p3",
+          "grade": "g8",
+          "title": "八下（3）",
+          "file": "g8/r04-八下-p3.json",
+          "count": 41
+        },
+        {
+          "id": "g8-r04-八下",
+          "grade": "g8",
+          "title": "八下",
+          "file": "g8/r04-八下.json",
+          "count": 100
+        },
+        {
+          "id": "g9-r05-九上-p2",
+          "grade": "g9",
+          "title": "九上（2）",
+          "file": "g9/r05-九上-p2.json",
+          "count": 100
+        },
+        {
+          "id": "g9-r05-九上-p3",
+          "grade": "g9",
+          "title": "九上（3）",
+          "file": "g9/r05-九上-p3.json",
+          "count": 9
+        },
+        {
+          "id": "g9-r05-九上",
+          "grade": "g9",
+          "title": "九上",
+          "file": "g9/r05-九上.json",
+          "count": 100
+        },
+        {
+          "id": "g9-r06-九下-p2",
+          "grade": "g9",
+          "title": "九下（2）",
+          "file": "g9/r06-九下-p2.json",
+          "count": 37
+        },
+        {
+          "id": "g9-r06-九下",
+          "grade": "g9",
+          "title": "九下",
+          "file": "g9/r06-九下.json",
+          "count": 100
+        },
+        {
+          "id": "h1-r01-高一-p2",
+          "grade": "h1",
+          "title": "高一（2）",
+          "file": "h1/r01-高一-p2.json",
+          "count": 100
+        },
+        {
+          "id": "h1-r01-高一-p3",
+          "grade": "h1",
+          "title": "高一（3）",
+          "file": "h1/r01-高一-p3.json",
+          "count": 100
+        },
+        {
+          "id": "h1-r01-高一-p4",
+          "grade": "h1",
+          "title": "高一（4）",
+          "file": "h1/r01-高一-p4.json",
+          "count": 12
+        },
+        {
+          "id": "h1-r01-高一",
+          "grade": "h1",
+          "title": "高一",
+          "file": "h1/r01-高一.json",
+          "count": 100
+        },
+        {
+          "id": "h2-r02-高二-p2",
+          "grade": "h2",
+          "title": "高二（2）",
+          "file": "h2/r02-高二-p2.json",
+          "count": 100
+        },
+        {
+          "id": "h2-r02-高二-p3",
+          "grade": "h2",
+          "title": "高二（3）",
+          "file": "h2/r02-高二-p3.json",
+          "count": 34
+        },
+        {
+          "id": "h2-r02-高二",
+          "grade": "h2",
+          "title": "高二",
+          "file": "h2/r02-高二.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r01-2013",
+          "grade": "h3",
+          "title": "高考真题 · 2013",
+          "file": "h3/r01-2013.json",
+          "count": 21
+        },
+        {
+          "id": "h3-r02-2014",
+          "grade": "h3",
+          "title": "高考真题 · 2014",
+          "file": "h3/r02-2014.json",
+          "count": 26
+        },
+        {
+          "id": "h3-r03-2022",
+          "grade": "h3",
+          "title": "高考真题 · 2022",
+          "file": "h3/r03-2022.json",
+          "count": 23
+        },
+        {
+          "id": "h3-r03-选必一-p2",
+          "grade": "h3",
+          "title": "选必一（2）",
+          "file": "h3/r03-选必一-p2.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r03-选必一-p3",
+          "grade": "h3",
+          "title": "选必一（3）",
+          "file": "h3/r03-选必一-p3.json",
+          "count": 11
+        },
+        {
+          "id": "h3-r03-选必一",
+          "grade": "h3",
+          "title": "选必一",
+          "file": "h3/r03-选必一.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r04-2024",
+          "grade": "h3",
+          "title": "高考真题 · 2024",
+          "file": "h3/r04-2024.json",
+          "count": 35
+        },
+        {
+          "id": "h3-r04-选必二-p2",
+          "grade": "h3",
+          "title": "选必二（2）",
+          "file": "h3/r04-选必二-p2.json",
+          "count": 32
+        },
+        {
+          "id": "h3-r04-选必二",
+          "grade": "h3",
+          "title": "选必二",
+          "file": "h3/r04-选必二.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r05-2023",
+          "grade": "h3",
+          "title": "高考真题 · 2023",
+          "file": "h3/r05-2023.json",
+          "count": 41
+        },
+        {
+          "id": "h3-r05-选必三-p2",
+          "grade": "h3",
+          "title": "选必三（2）",
+          "file": "h3/r05-选必三-p2.json",
+          "count": 68
+        },
+        {
+          "id": "h3-r05-选必三",
+          "grade": "h3",
+          "title": "选必三",
+          "file": "h3/r05-选必三.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r06-2015",
+          "grade": "h3",
+          "title": "高考真题 · 2015",
+          "file": "h3/r06-2015.json",
+          "count": 16
+        },
+        {
+          "id": "h3-r07-2012",
+          "grade": "h3",
+          "title": "高考真题 · 2012",
+          "file": "h3/r07-2012.json",
+          "count": 8
+        },
+        {
+          "id": "h3-r08-2017",
+          "grade": "h3",
+          "title": "高考真题 · 2017",
+          "file": "h3/r08-2017.json",
+          "count": 37
+        },
+        {
+          "id": "h3-r09-2010",
+          "grade": "h3",
+          "title": "高考真题 · 2010",
+          "file": "h3/r09-2010.json",
+          "count": 13
+        },
+        {
+          "id": "h3-r10-2019",
+          "grade": "h3",
+          "title": "高考真题 · 2019",
+          "file": "h3/r10-2019.json",
+          "count": 40
+        },
+        {
+          "id": "h3-r11-2021",
+          "grade": "h3",
+          "title": "高考真题 · 2021",
+          "file": "h3/r11-2021.json",
+          "count": 29
+        },
+        {
+          "id": "h3-r12-2020",
+          "grade": "h3",
+          "title": "高考真题 · 2020",
+          "file": "h3/r12-2020.json",
+          "count": 47
+        },
+        {
+          "id": "h3-r13-2018",
+          "grade": "h3",
+          "title": "高考真题 · 2018",
+          "file": "h3/r13-2018.json",
+          "count": 43
+        },
+        {
+          "id": "h3-r14-2011",
+          "grade": "h3",
+          "title": "高考真题 · 2011",
+          "file": "h3/r14-2011.json",
+          "count": 15
+        },
+        {
+          "id": "h3-r15-2016",
+          "grade": "h3",
+          "title": "高考真题 · 2016",
+          "file": "h3/r15-2016.json",
+          "count": 35
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name": "英语",
+      "icon": "english",
+      "color": "#8B5CF6",
+      "desc": "词汇语法 · 阅读 · 完形 · 写作",
+      "chapters": [
+        {
+          "id": "g7-r01-七年级上册-p2",
+          "grade": "g7",
+          "title": "七年级上册（2）",
+          "file": "g7/r01-七年级上册-p2.json",
+          "count": 100
+        },
+        {
+          "id": "g7-r01-七年级上册-p3",
+          "grade": "g7",
+          "title": "七年级上册（3）",
+          "file": "g7/r01-七年级上册-p3.json",
+          "count": 48
+        },
+        {
+          "id": "g7-r01-七年级上册",
+          "grade": "g7",
+          "title": "七年级上册",
+          "file": "g7/r01-七年级上册.json",
+          "count": 100
+        },
+        {
+          "id": "g7-r02-七年级下册-p2",
+          "grade": "g7",
+          "title": "七年级下册（2）",
+          "file": "g7/r02-七年级下册-p2.json",
+          "count": 84
+        },
+        {
+          "id": "g7-r02-七年级下册",
+          "grade": "g7",
+          "title": "七年级下册",
+          "file": "g7/r02-七年级下册.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r03-八年级上册-p2",
+          "grade": "g8",
+          "title": "八年级上册（2）",
+          "file": "g8/r03-八年级上册-p2.json",
+          "count": 68
+        },
+        {
+          "id": "g8-r03-八年级上册",
+          "grade": "g8",
+          "title": "八年级上册",
+          "file": "g8/r03-八年级上册.json",
+          "count": 100
+        },
+        {
+          "id": "g8-r04-八年级下册-p2",
+          "grade": "g8",
+          "title": "八年级下册（2）",
+          "file": "g8/r04-八年级下册-p2.json",
+          "count": 84
+        },
+        {
+          "id": "g8-r04-八年级下册",
+          "grade": "g8",
+          "title": "八年级下册",
+          "file": "g8/r04-八年级下册.json",
+          "count": 100
+        },
+        {
+          "id": "g9-r05-九年级上册-p2",
+          "grade": "g9",
+          "title": "九年级上册（2）",
+          "file": "g9/r05-九年级上册-p2.json",
+          "count": 28
+        },
+        {
+          "id": "g9-r05-九年级上册",
+          "grade": "g9",
+          "title": "九年级上册",
+          "file": "g9/r05-九年级上册.json",
+          "count": 100
+        },
+        {
+          "id": "g9-r06-九年级全册-p2",
+          "grade": "g9",
+          "title": "九年级全册（2）",
+          "file": "g9/r06-九年级全册-p2.json",
+          "count": 16
+        },
+        {
+          "id": "g9-r06-九年级全册",
+          "grade": "g9",
+          "title": "九年级全册",
+          "file": "g9/r06-九年级全册.json",
+          "count": 100
+        },
+        {
+          "id": "h1-r01-必修第一册-p2",
+          "grade": "h1",
+          "title": "必修第一册（2）",
+          "file": "h1/r01-必修第一册-p2.json",
+          "count": 76
+        },
+        {
+          "id": "h1-r01-必修第一册",
+          "grade": "h1",
+          "title": "必修第一册",
+          "file": "h1/r01-必修第一册.json",
+          "count": 100
+        },
+        {
+          "id": "h2-r02-必修第二册-p2",
+          "grade": "h2",
+          "title": "必修第二册（2）",
+          "file": "h2/r02-必修第二册-p2.json",
+          "count": 48
+        },
+        {
+          "id": "h2-r02-必修第二册",
+          "grade": "h2",
+          "title": "必修第二册",
+          "file": "h2/r02-必修第二册.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r03-必修第三册-p2",
+          "grade": "h3",
+          "title": "必修第三册（2）",
+          "file": "h3/r03-必修第三册-p2.json",
+          "count": 44
+        },
+        {
+          "id": "h3-r03-必修第三册",
+          "grade": "h3",
+          "title": "必修第三册",
+          "file": "h3/r03-必修第三册.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r04-选择性必修第一册-p2",
+          "grade": "h3",
+          "title": "选择性必修第一册（2）",
+          "file": "h3/r04-选择性必修第一册-p2.json",
+          "count": 40
+        },
+        {
+          "id": "h3-r04-选择性必修第一册",
+          "grade": "h3",
+          "title": "选择性必修第一册",
+          "file": "h3/r04-选择性必修第一册.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r05-选择性必修第二册-p2",
+          "grade": "h3",
+          "title": "选择性必修第二册（2）",
+          "file": "h3/r05-选择性必修第二册-p2.json",
+          "count": 44
+        },
+        {
+          "id": "h3-r05-选择性必修第二册",
+          "grade": "h3",
+          "title": "选择性必修第二册",
+          "file": "h3/r05-选择性必修第二册.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r06-选择性必修第三册-p2",
+          "grade": "h3",
+          "title": "选择性必修第三册（2）",
+          "file": "h3/r06-选择性必修第三册-p2.json",
+          "count": 40
+        },
+        {
+          "id": "h3-r06-选择性必修第三册",
+          "grade": "h3",
+          "title": "选择性必修第三册",
+          "file": "h3/r06-选择性必修第三册.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r07-选择性必修第四册-p2",
+          "grade": "h3",
+          "title": "选择性必修第四册（2）",
+          "file": "h3/r07-选择性必修第四册-p2.json",
+          "count": 44
+        },
+        {
+          "id": "h3-r07-选择性必修第四册",
+          "grade": "h3",
+          "title": "选择性必修第四册",
+          "file": "h3/r07-选择性必修第四册.json",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "name": "物理",
+      "icon": "physics",
+      "color": "#0EA5E9",
+      "desc": "力学 · 声光热 · 电学 · 实验",
+      "chapters": [
+        {
+          "id": "g8-r01-八上",
+          "grade": "g8",
+          "title": "八上",
+          "file": "g8/r01-八上.json",
+          "count": 95
+        },
+        {
+          "id": "g8-r02-八下",
+          "grade": "g8",
+          "title": "八下",
+          "file": "g8/r02-八下.json",
+          "count": 76
+        },
+        {
+          "id": "g9-r03-九全-p2",
+          "grade": "g9",
+          "title": "九全（2）",
+          "file": "g9/r03-九全-p2.json",
+          "count": 47
+        },
+        {
+          "id": "g9-r03-九全",
+          "grade": "g9",
+          "title": "九全",
+          "file": "g9/r03-九全.json",
+          "count": 100
+        },
+        {
+          "id": "h1-r01-必修一",
+          "grade": "h1",
+          "title": "必修一",
+          "file": "h1/r01-必修一.json",
+          "count": 56
+        },
+        {
+          "id": "h2-r02-必修二",
+          "grade": "h2",
+          "title": "必修二",
+          "file": "h2/r02-必修二.json",
+          "count": 65
+        },
+        {
+          "id": "h3-r01-2013",
+          "grade": "h3",
+          "title": "高考真题 · 2013",
+          "file": "h3/r01-2013.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r02-2014",
+          "grade": "h3",
+          "title": "高考真题 · 2014",
+          "file": "h3/r02-2014.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r03-2022",
+          "grade": "h3",
+          "title": "高考真题 · 2022",
+          "file": "h3/r03-2022.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r03-必修三-p2",
+          "grade": "h3",
+          "title": "必修三（2）",
+          "file": "h3/r03-必修三-p2.json",
+          "count": 48
+        },
+        {
+          "id": "h3-r03-必修三",
+          "grade": "h3",
+          "title": "必修三",
+          "file": "h3/r03-必修三.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r04-2024",
+          "grade": "h3",
+          "title": "高考真题 · 2024",
+          "file": "h3/r04-2024.json",
+          "count": 5
+        },
+        {
+          "id": "h3-r04-选必一",
+          "grade": "h3",
+          "title": "选必一",
+          "file": "h3/r04-选必一.json",
+          "count": 93
+        },
+        {
+          "id": "h3-r05-2023",
+          "grade": "h3",
+          "title": "高考真题 · 2023",
+          "file": "h3/r05-2023.json",
+          "count": 11
+        },
+        {
+          "id": "h3-r05-选必二-p2",
+          "grade": "h3",
+          "title": "选必二（2）",
+          "file": "h3/r05-选必二-p2.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r05-选必二",
+          "grade": "h3",
+          "title": "选必二",
+          "file": "h3/r05-选必二.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r06-2015",
+          "grade": "h3",
+          "title": "高考真题 · 2015",
+          "file": "h3/r06-2015.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r06-选必三-p2",
+          "grade": "h3",
+          "title": "选必三（2）",
+          "file": "h3/r06-选必三-p2.json",
+          "count": 36
+        },
+        {
+          "id": "h3-r06-选必三",
+          "grade": "h3",
+          "title": "选必三",
+          "file": "h3/r06-选必三.json",
+          "count": 100
+        },
+        {
+          "id": "h3-r07-2012",
+          "grade": "h3",
+          "title": "高考真题 · 2012",
+          "file": "h3/r07-2012.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r08-2017",
+          "grade": "h3",
+          "title": "高考真题 · 2017",
+          "file": "h3/r08-2017.json",
+          "count": 7
+        },
+        {
+          "id": "h3-r09-2010",
+          "grade": "h3",
+          "title": "高考真题 · 2010",
+          "file": "h3/r09-2010.json",
+          "count": 5
+        },
+        {
+          "id": "h3-r10-2019",
+          "grade": "h3",
+          "title": "高考真题 · 2019",
+          "file": "h3/r10-2019.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r11-2021",
+          "grade": "h3",
+          "title": "高考真题 · 2021",
+          "file": "h3/r11-2021.json",
+          "count": 3
+        },
+        {
+          "id": "h3-r12-2020",
+          "grade": "h3",
+          "title": "高考真题 · 2020",
+          "file": "h3/r12-2020.json",
+          "count": 8
+        },
+        {
+          "id": "h3-r13-2018",
+          "grade": "h3",
+          "title": "高考真题 · 2018",
+          "file": "h3/r13-2018.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r14-2011",
+          "grade": "h3",
+          "title": "高考真题 · 2011",
+          "file": "h3/r14-2011.json",
+          "count": 3
+        },
+        {
+          "id": "h3-r15-2016",
+          "grade": "h3",
+          "title": "高考真题 · 2016",
+          "file": "h3/r15-2016.json",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "化学",
+      "icon": "chemistry",
+      "color": "#10B981",
+      "desc": "物质构成 · 方程式 · 实验 · 计算",
+      "chapters": [
+        {
+          "id": "g9-ch01",
+          "grade": "g9",
+          "title": "走进化学世界",
+          "file": "g9/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch02",
+          "grade": "g9",
+          "title": "我们周围的空气",
+          "file": "g9/ch02.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch03",
+          "grade": "g9",
+          "title": "物质构成的奥秘",
+          "file": "g9/ch03.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch04",
+          "grade": "g9",
+          "title": "自然界的水",
+          "file": "g9/ch04.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch05",
+          "grade": "g9",
+          "title": "化学方程式",
+          "file": "g9/ch05.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch06",
+          "grade": "g9",
+          "title": "碳和碳的氧化物",
+          "file": "g9/ch06.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch07",
+          "grade": "g9",
+          "title": "燃料及其利用",
+          "file": "g9/ch07.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch08",
+          "grade": "g9",
+          "title": "金属和金属材料",
+          "file": "g9/ch08.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch09",
+          "grade": "g9",
+          "title": "溶液",
+          "file": "g9/ch09.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch10",
+          "grade": "g9",
+          "title": "酸和碱",
+          "file": "g9/ch10.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch11",
+          "grade": "g9",
+          "title": "盐和化肥",
+          "file": "g9/ch11.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch12",
+          "grade": "g9",
+          "title": "化学与生活",
+          "file": "g9/ch12.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch13",
+          "grade": "g9",
+          "title": "化学式计算",
+          "file": "g9/ch13.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch14",
+          "grade": "g9",
+          "title": "化学方程式计算",
+          "file": "g9/ch14.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch15",
+          "grade": "g9",
+          "title": "实验基本操作",
+          "file": "g9/ch15.json",
+          "count": 50
+        },
+        {
+          "id": "g9-r01-九年级上册",
+          "grade": "g9",
+          "title": "九年级上册",
+          "file": "g9/r01-九年级上册.json",
+          "count": 74
+        },
+        {
+          "id": "g9-r02-九年级下册",
+          "grade": "g9",
+          "title": "九年级下册",
+          "file": "g9/r02-九年级下册.json",
+          "count": 57
+        },
+        {
+          "id": "h3-r01-2013",
+          "grade": "h3",
+          "title": "高考真题 · 2013",
+          "file": "h3/r01-2013.json",
+          "count": 8
+        },
+        {
+          "id": "h3-r02-2014",
+          "grade": "h3",
+          "title": "高考真题 · 2014",
+          "file": "h3/r02-2014.json",
+          "count": 9
+        },
+        {
+          "id": "h3-r03-2022",
+          "grade": "h3",
+          "title": "高考真题 · 2022",
+          "file": "h3/r03-2022.json",
+          "count": 7
+        },
+        {
+          "id": "h3-r04-2024",
+          "grade": "h3",
+          "title": "高考真题 · 2024",
+          "file": "h3/r04-2024.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r05-2023",
+          "grade": "h3",
+          "title": "高考真题 · 2023",
+          "file": "h3/r05-2023.json",
+          "count": 5
+        },
+        {
+          "id": "h3-r06-2015",
+          "grade": "h3",
+          "title": "高考真题 · 2015",
+          "file": "h3/r06-2015.json",
+          "count": 8
+        },
+        {
+          "id": "h3-r07-2012",
+          "grade": "h3",
+          "title": "高考真题 · 2012",
+          "file": "h3/r07-2012.json",
+          "count": 7
+        },
+        {
+          "id": "h3-r08-2017",
+          "grade": "h3",
+          "title": "高考真题 · 2017",
+          "file": "h3/r08-2017.json",
+          "count": 13
+        },
+        {
+          "id": "h3-r09-2010",
+          "grade": "h3",
+          "title": "高考真题 · 2010",
+          "file": "h3/r09-2010.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r10-2019",
+          "grade": "h3",
+          "title": "高考真题 · 2019",
+          "file": "h3/r10-2019.json",
+          "count": 11
+        },
+        {
+          "id": "h3-r11-2021",
+          "grade": "h3",
+          "title": "高考真题 · 2021",
+          "file": "h3/r11-2021.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r12-2020",
+          "grade": "h3",
+          "title": "高考真题 · 2020",
+          "file": "h3/r12-2020.json",
+          "count": 10
+        },
+        {
+          "id": "h3-r13-2018",
+          "grade": "h3",
+          "title": "高考真题 · 2018",
+          "file": "h3/r13-2018.json",
+          "count": 8
+        },
+        {
+          "id": "h3-r14-2011",
+          "grade": "h3",
+          "title": "高考真题 · 2011",
+          "file": "h3/r14-2011.json",
+          "count": 5
+        },
+        {
+          "id": "h3-r15-2016",
+          "grade": "h3",
+          "title": "高考真题 · 2016",
+          "file": "h3/r15-2016.json",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "历史",
+      "icon": "history",
+      "color": "#D97706",
+      "desc": "中国史 · 世界史 · 史料分析",
+      "chapters": [
+        {
+          "id": "g7-r01-七年级上册",
+          "grade": "g7",
+          "title": "七年级上册",
+          "file": "g7/r01-七年级上册.json",
+          "count": 78
+        },
+        {
+          "id": "g7-r02-七年级下册",
+          "grade": "g7",
+          "title": "七年级下册",
+          "file": "g7/r02-七年级下册.json",
+          "count": 80
+        },
+        {
+          "id": "g8-r03-八年级上册",
+          "grade": "g8",
+          "title": "八年级上册",
+          "file": "g8/r03-八年级上册.json",
+          "count": 80
+        },
+        {
+          "id": "g8-r04-八年级下册",
+          "grade": "g8",
+          "title": "八年级下册",
+          "file": "g8/r04-八年级下册.json",
+          "count": 94
+        },
+        {
+          "id": "g9-r05-九年级上册",
+          "grade": "g9",
+          "title": "九年级上册",
+          "file": "g9/r05-九年级上册.json",
+          "count": 76
+        },
+        {
+          "id": "g9-r06-九年级下册",
+          "grade": "g9",
+          "title": "九年级下册",
+          "file": "g9/r06-九年级下册.json",
+          "count": 88
+        },
+        {
+          "id": "h3-r01-2013",
+          "grade": "h3",
+          "title": "高考真题 · 2013",
+          "file": "h3/r01-2013.json",
+          "count": 10
+        },
+        {
+          "id": "h3-r02-2014",
+          "grade": "h3",
+          "title": "高考真题 · 2014",
+          "file": "h3/r02-2014.json",
+          "count": 7
+        },
+        {
+          "id": "h3-r03-2023",
+          "grade": "h3",
+          "title": "高考真题 · 2023",
+          "file": "h3/r03-2023.json",
+          "count": 5
+        },
+        {
+          "id": "h3-r04-2015",
+          "grade": "h3",
+          "title": "高考真题 · 2015",
+          "file": "h3/r04-2015.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r05-2012",
+          "grade": "h3",
+          "title": "高考真题 · 2012",
+          "file": "h3/r05-2012.json",
+          "count": 8
+        },
+        {
+          "id": "h3-r06-2017",
+          "grade": "h3",
+          "title": "高考真题 · 2017",
+          "file": "h3/r06-2017.json",
+          "count": 14
+        },
+        {
+          "id": "h3-r07-2010",
+          "grade": "h3",
+          "title": "高考真题 · 2010",
+          "file": "h3/r07-2010.json",
+          "count": 1
+        },
+        {
+          "id": "h3-r08-2019",
+          "grade": "h3",
+          "title": "高考真题 · 2019",
+          "file": "h3/r08-2019.json",
+          "count": 11
+        },
+        {
+          "id": "h3-r09-2021",
+          "grade": "h3",
+          "title": "高考真题 · 2021",
+          "file": "h3/r09-2021.json",
+          "count": 3
+        },
+        {
+          "id": "h3-r10-2020",
+          "grade": "h3",
+          "title": "高考真题 · 2020",
+          "file": "h3/r10-2020.json",
+          "count": 14
+        },
+        {
+          "id": "h3-r11-2018",
+          "grade": "h3",
+          "title": "高考真题 · 2018",
+          "file": "h3/r11-2018.json",
+          "count": 6
+        },
+        {
+          "id": "h3-r12-2011",
+          "grade": "h3",
+          "title": "高考真题 · 2011",
+          "file": "h3/r12-2011.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r13-2016",
+          "grade": "h3",
+          "title": "高考真题 · 2016",
+          "file": "h3/r13-2016.json",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "daofa",
+      "name": "道法",
+      "icon": "daofa",
+      "color": "#EC4899",
+      "desc": "成长 · 法治 · 国情 · 时政",
+      "chapters": [
+        {
+          "id": "g7-r01-七年级上册",
+          "grade": "g7",
+          "title": "七年级上册",
+          "file": "g7/r01-七年级上册.json",
+          "count": 100
+        },
+        {
+          "id": "g7-r02-七年级下册",
+          "grade": "g7",
+          "title": "七年级下册",
+          "file": "g7/r02-七年级下册.json",
+          "count": 72
+        },
+        {
+          "id": "g8-r03-八年级上册",
+          "grade": "g8",
+          "title": "八年级上册",
+          "file": "g8/r03-八年级上册.json",
+          "count": 72
+        },
+        {
+          "id": "g8-r04-八年级下册",
+          "grade": "g8",
+          "title": "八年级下册",
+          "file": "g8/r04-八年级下册.json",
+          "count": 96
+        },
+        {
+          "id": "h3-r01-2013",
+          "grade": "h3",
+          "title": "高考真题 · 2013",
+          "file": "h3/r01-2013.json",
+          "count": 3
+        },
+        {
+          "id": "h3-r02-2014",
+          "grade": "h3",
+          "title": "高考真题 · 2014",
+          "file": "h3/r02-2014.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r03-2022",
+          "grade": "h3",
+          "title": "高考真题 · 2022",
+          "file": "h3/r03-2022.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r04-2024",
+          "grade": "h3",
+          "title": "高考真题 · 2024",
+          "file": "h3/r04-2024.json",
+          "count": 1
+        },
+        {
+          "id": "h3-r05-2015",
+          "grade": "h3",
+          "title": "高考真题 · 2015",
+          "file": "h3/r05-2015.json",
+          "count": 3
+        },
+        {
+          "id": "h3-r06-2012",
+          "grade": "h3",
+          "title": "高考真题 · 2012",
+          "file": "h3/r06-2012.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r07-2017",
+          "grade": "h3",
+          "title": "高考真题 · 2017",
+          "file": "h3/r07-2017.json",
+          "count": 3
+        },
+        {
+          "id": "h3-r08-2019",
+          "grade": "h3",
+          "title": "高考真题 · 2019",
+          "file": "h3/r08-2019.json",
+          "count": 2
+        },
+        {
+          "id": "h3-r09-2020",
+          "grade": "h3",
+          "title": "高考真题 · 2020",
+          "file": "h3/r09-2020.json",
+          "count": 1
+        },
+        {
+          "id": "h3-r10-2011",
+          "grade": "h3",
+          "title": "高考真题 · 2011",
+          "file": "h3/r10-2011.json",
+          "count": 4
+        },
+        {
+          "id": "h3-r11-2016",
+          "grade": "h3",
+          "title": "高考真题 · 2016",
+          "file": "h3/r11-2016.json",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

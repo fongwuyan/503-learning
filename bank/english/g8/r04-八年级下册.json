@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "g8",
+  "id": "r04-八年级下册",
+  "title": "八年级下册",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「情景喜剧」？",
+      "options": [
+        "news",
+        "educational",
+        "sitcom",
+        "cartoon"
+      ],
+      "answer": "C",
+      "analysis": "sitcom 的意思是情景喜剧。",
+      "difficulty": 2,
+      "tags": [
+        "电视节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「news」的中文意思是哪一个？",
+      "options": [
+        "情景喜剧",
+        "有教育意义的",
+        "动画片",
+        "新闻"
+      ],
+      "answer": "D",
+      "analysis": "news 的意思是新闻。",
+      "difficulty": 2,
+      "tags": [
+        "电视节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「有教育意义的」的单词。",
+      "options": [
+        "educational",
+        "sitcom",
+        "news",
+        "cartoon"
+      ],
+      "answer": "A",
+      "analysis": "表示有教育意义的的单词是 educational。",
+      "difficulty": 3,
+      "tags": [
+        "电视节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「动画片」？",
+      "options": [
+        "sitcom",
+        "cartoon",
+        "news",
+        "educational"
+      ],
+      "answer": "B",
+      "analysis": "cartoon 的意思是动画片。",
+      "difficulty": 3,
+      "tags": [
+        "电视节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-004"
+    },
+    {
+      "type": "single",
+      "stem": "想约对方看情景喜剧，哪一句合适？",
+      "options": [
+        "Do you want to watch a sitcom?",
+        "Do you want watch a sitcom?",
+        "Do you want to watching a sitcom?",
+        "Are you want to watch a sitcom?"
+      ],
+      "answer": "A",
+      "analysis": "Do you want to watch。",
+      "difficulty": 2,
+      "tags": [
+        "谈论想看的节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-005"
+    },
+    {
+      "type": "single",
+      "stem": "你觉得新闻有教育意义，应怎么说？",
+      "options": [
+        "I think the news are educational.",
+        "I think the news is educational.",
+        "I think the news is education.",
+        "I am think the news is educational."
+      ],
+      "answer": "B",
+      "analysis": "news 作节目名，这里用 is educational。",
+      "difficulty": 2,
+      "tags": [
+        "谈论想看的节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-006"
+    },
+    {
+      "type": "single",
+      "stem": "What do you think of talk shows? 这句在问什么？",
+      "options": [
+        "谈话节目在几点",
+        "你想成为主持人吗",
+        "你觉得谈话节目怎么样",
+        "谈话节目是谁的"
+      ],
+      "answer": "C",
+      "analysis": "What do you think of 用来问评价。",
+      "difficulty": 3,
+      "tags": [
+        "谈论想看的节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-007"
+    },
+    {
+      "type": "single",
+      "stem": "你不能忍受这个节目，哪一句合适？",
+      "options": [
+        "I can't stand watch it.",
+        "I can't stands it.",
+        "I am can't stand it.",
+        "I can't stand it."
+      ],
+      "answer": "D",
+      "analysis": "can't stand 后面可以直接接 it。",
+      "difficulty": 3,
+      "tags": [
+        "谈论想看的节目"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-008"
+    },
+    {
+      "type": "single",
+      "stem": "Lisa wants to watch a cartoon. Tom plans to watch the news. 谁想看动画片？",
+      "options": [
+        "Tom",
+        "Lisa",
+        "两个人都想看新闻",
+        "老师"
+      ],
+      "answer": "B",
+      "analysis": "Lisa wants to watch a cartoon。",
+      "difficulty": 2,
+      "tags": [
+        "读节目选择"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-009"
+    },
+    {
+      "type": "single",
+      "stem": "Lisa wants to watch a cartoon. Tom plans to watch the news. Tom 打算看什么？",
+      "options": [
+        "动画片",
+        "情景喜剧",
+        "新闻",
+        "体育比赛"
+      ],
+      "answer": "C",
+      "analysis": "plans to watch the news。",
+      "difficulty": 2,
+      "tags": [
+        "读节目选择"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-010"
+    },
+    {
+      "type": "single",
+      "stem": "Gina hopes to watch an educational sitcom. She does not like scary shows. 她喜欢恐怖节目吗？",
+      "options": [
+        "喜欢",
+        "只在周末看",
+        "短文没说",
+        "不喜欢"
+      ],
+      "answer": "D",
+      "analysis": "does not like scary shows。",
+      "difficulty": 3,
+      "tags": [
+        "读节目选择"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-011"
+    },
+    {
+      "type": "single",
+      "stem": "Gina hopes to watch an educational sitcom. 哪一句和短文一致？",
+      "options": [
+        "Gina hopes to watch a sitcom.",
+        "Gina wants to watch the news.",
+        "Gina likes scary shows.",
+        "Gina plans to watch a cartoon."
+      ],
+      "answer": "A",
+      "analysis": "hopes to watch an educational sitcom。",
+      "difficulty": 3,
+      "tags": [
+        "读节目选择"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-012"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「头痛」？",
+      "options": [
+        "stomachache",
+        "fever",
+        "cough",
+        "headache"
+      ],
+      "answer": "D",
+      "analysis": "headache 的意思是头痛。",
+      "difficulty": 2,
+      "tags": [
+        "身体不适"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-013"
+    },
+    {
+      "type": "single",
+      "stem": "「stomachache」的中文意思是哪一个？",
+      "options": [
+        "胃痛",
+        "头痛",
+        "发烧",
+        "咳嗽"
+      ],
+      "answer": "A",
+      "analysis": "stomachache 的意思是胃痛。",
+      "difficulty": 2,
+      "tags": [
+        "身体不适"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-014"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「发烧」的单词。",
+      "options": [
+        "headache",
+        "fever",
+        "stomachache",
+        "cough"
+      ],
+      "answer": "B",
+      "analysis": "表示发烧的单词是 fever。",
+      "difficulty": 3,
+      "tags": [
+        "身体不适"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「咳嗽」？",
+      "options": [
+        "headache",
+        "stomachache",
+        "cough",
+        "fever"
+      ],
+      "answer": "C",
+      "analysis": "cough 的意思是咳嗽。",
+      "difficulty": 3,
+      "tags": [
+        "身体不适"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-016"
+    },
+    {
+      "type": "single",
+      "stem": "你应该去看医生。哪一句正确？",
+      "options": [
+        "You should see a doctor.",
+        "You should to see a doctor.",
+        "You should sees a doctor.",
+        "You should seeing a doctor."
+      ],
+      "answer": "A",
+      "analysis": "should 后面用动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "should 表示建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-017"
+    },
+    {
+      "type": "single",
+      "stem": "你不该吃这么多。哪一句正确？",
+      "options": [
+        "You shouldn't to eat so much.",
+        "You shouldn't eat so much.",
+        "You shouldn't eats so much.",
+        "You don't should eat so much."
+      ],
+      "answer": "B",
+      "analysis": "shouldn't 后面用动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "should 表示建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-018"
+    },
+    {
+      "type": "single",
+      "stem": "她牙痛，哪一条建议合适？",
+      "options": [
+        "She should sees a dentist.",
+        "She should to see a dentist.",
+        "She should see a dentist.",
+        "She should seeing a dentist."
+      ],
+      "answer": "C",
+      "analysis": "should see。",
+      "difficulty": 3,
+      "tags": [
+        "should 表示建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-019"
+    },
+    {
+      "type": "single",
+      "stem": "should 在这些句子里表示什么？",
+      "options": [
+        "过去的事实",
+        "正在进行",
+        "已经完成",
+        "建议"
+      ],
+      "answer": "D",
+      "analysis": "should 用来告诉别人宜做什么。",
+      "difficulty": 3,
+      "tags": [
+        "should 表示建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-020"
+    },
+    {
+      "type": "single",
+      "stem": "看到同学不舒服，哪一句合适？",
+      "options": [
+        "What's the matter yesterday happened?",
+        "What's the matter?",
+        "What the matter is you?",
+        "How the matter are you?"
+      ],
+      "answer": "B",
+      "analysis": "What's the matter 用来问出了什么问题。",
+      "difficulty": 2,
+      "tags": [
+        "关心身体"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-021"
+    },
+    {
+      "type": "single",
+      "stem": "你头痛，应怎么说？",
+      "options": [
+        "I have headache.",
+        "I has a headache.",
+        "I have a headache.",
+        "I have an headache."
+      ],
+      "answer": "C",
+      "analysis": "have a headache。",
+      "difficulty": 2,
+      "tags": [
+        "关心身体"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-022"
+    },
+    {
+      "type": "single",
+      "stem": "对方发烧了，你建议他躺下。哪一句合适？",
+      "options": [
+        "You should lies down and rest.",
+        "You should to lie down and rest.",
+        "You should lying down and rest.",
+        "You should lie down and rest."
+      ],
+      "answer": "D",
+      "analysis": "should lie。",
+      "difficulty": 3,
+      "tags": [
+        "关心身体"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-023"
+    },
+    {
+      "type": "single",
+      "stem": "对方说 I have a cough. 你还想问持续多久，哪一句合适？",
+      "options": [
+        "How long have you had it?",
+        "How long did you had it tomorrow?",
+        "How far have you had it?",
+        "How often you have it yesterday now?"
+      ],
+      "answer": "A",
+      "analysis": "How long 问持续了多久。",
+      "difficulty": 3,
+      "tags": [
+        "关心身体"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-024"
+    },
+    {
+      "type": "single",
+      "stem": "Ben has a stomachache. The doctor says he should not eat cold food. 他怎么了？",
+      "options": [
+        "头痛",
+        "咳嗽",
+        "胃痛",
+        "牙疼"
+      ],
+      "answer": "C",
+      "analysis": "has a stomachache。",
+      "difficulty": 2,
+      "tags": [
+        "读健康建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-025"
+    },
+    {
+      "type": "single",
+      "stem": "Ben has a stomachache. The doctor says he should not eat cold food. 医生建议他怎样？",
+      "options": [
+        "多吃冰淇淋",
+        "去跑步",
+        "不休息",
+        "别吃冷的食物"
+      ],
+      "answer": "D",
+      "analysis": "should not eat cold food。",
+      "difficulty": 2,
+      "tags": [
+        "读健康建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-026"
+    },
+    {
+      "type": "single",
+      "stem": "Lisa has a fever and a cough. She should drink more water. 她应该做什么？",
+      "options": [
+        "多喝水",
+        "少喝水",
+        "吃更多糖",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "should drink more water。",
+      "difficulty": 3,
+      "tags": [
+        "读健康建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-027"
+    },
+    {
+      "type": "single",
+      "stem": "Lisa has a fever and a cough. 哪一句和短文一致？",
+      "options": [
+        "Lisa only has a headache.",
+        "Lisa has both a fever and a cough.",
+        "Lisa should not drink water.",
+        "Ben has a fever in this sentence."
+      ],
+      "answer": "B",
+      "analysis": "fever and a cough 都有。",
+      "difficulty": 3,
+      "tags": [
+        "读健康建议"
+      ],
+      "source": "教材同步 · 八年级下册 第2单元 Stay Healthy",
+      "id": "english-g8-r04-八年级下册-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「志愿者」？",
+      "options": [
+        "lonely",
+        "sign",
+        "notice",
+        "volunteer"
+      ],
+      "answer": "D",
+      "analysis": "volunteer 的意思是志愿者。",
+      "difficulty": 2,
+      "tags": [
+        "志愿服务"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-029"
+    },
+    {
+      "type": "single",
+      "stem": "「lonely」的中文意思是哪一个？",
+      "options": [
+        "孤独的",
+        "志愿者",
+        "标牌",
+        "通知"
+      ],
+      "answer": "A",
+      "analysis": "lonely 的意思是孤独的。",
+      "difficulty": 2,
+      "tags": [
+        "志愿服务"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「标牌」的单词。",
+      "options": [
+        "volunteer",
+        "sign",
+        "lonely",
+        "notice"
+      ],
+      "answer": "B",
+      "analysis": "表示标牌的单词是 sign。",
+      "difficulty": 3,
+      "tags": [
+        "志愿服务"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「通知」？",
+      "options": [
+        "volunteer",
+        "lonely",
+        "notice",
+        "sign"
+      ],
+      "answer": "C",
+      "analysis": "notice 的意思是通知。",
+      "difficulty": 3,
+      "tags": [
+        "志愿服务"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-032"
+    },
+    {
+      "type": "single",
+      "stem": "我去公园是为了做志愿者。哪一句正确？",
+      "options": [
+        "I went to the park to volunteer.",
+        "I went to the park for volunteer.",
+        "I went to the park volunteering.",
+        "I went to the park to volunteering."
+      ],
+      "answer": "A",
+      "analysis": "to volunteer 表示目的。",
+      "difficulty": 2,
+      "tags": [
+        "不定式表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-033"
+    },
+    {
+      "type": "single",
+      "stem": "她张贴通知是为了找帮手。哪一句正确？",
+      "options": [
+        "She put up a notice find helpers.",
+        "She put up a notice to find helpers.",
+        "She put up a notice to found helpers.",
+        "She put up a notice for find helpers."
+      ],
+      "answer": "B",
+      "analysis": "to find 表示目的。",
+      "difficulty": 2,
+      "tags": [
+        "不定式表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-034"
+    },
+    {
+      "type": "single",
+      "stem": "to do 放在句子后部，这里表示什么？",
+      "options": [
+        "过去的时间",
+        "比较的对象",
+        "目的",
+        "被动的动作"
+      ],
+      "answer": "C",
+      "analysis": "不定式可以说明为什么做这件事。",
+      "difficulty": 3,
+      "tags": [
+        "不定式表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-035"
+    },
+    {
+      "type": "single",
+      "stem": "他们筹款是为了帮助穷人。哪一句正确？",
+      "options": [
+        "They raise money help the poor.",
+        "They raise money to helping the poor.",
+        "They raise money for to help the poor.",
+        "They raise money to help the poor."
+      ],
+      "answer": "D",
+      "analysis": "to help 是目的。",
+      "difficulty": 3,
+      "tags": [
+        "不定式表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第1单元 Time to Relax",
+      "id": "english-g8-r04-八年级下册-036"
+    },
+    {
+      "type": "single",
+      "stem": "想说自己可以发食物，哪一句合适？",
+      "options": [
+        "I could to give out food.",
+        "I could give out food.",
+        "I could giving out food.",
+        "I could gave out food."
+      ],
+      "answer": "B",
+      "analysis": "could 后面用动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "主动提供帮助"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-037"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方想参加志愿活动吗，哪一句合适？",
+      "options": [
+        "Would you like helping out yesterday?",
+        "Do you would like to help?",
+        "Would you like to help?",
+        "Would you like help?"
+      ],
+      "answer": "C",
+      "analysis": "Would you like to help。",
+      "difficulty": 2,
+      "tags": [
+        "主动提供帮助"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-038"
+    },
+    {
+      "type": "single",
+      "stem": "孤独的老人需要什么，哪一句说得清楚？",
+      "options": [
+        "They need someone talk to.",
+        "They need someone to talking to.",
+        "They need someone for talk.",
+        "They need someone to talk to."
+      ],
+      "answer": "D",
+      "analysis": "someone to talk to。",
+      "difficulty": 3,
+      "tags": [
+        "主动提供帮助"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-039"
+    },
+    {
+      "type": "single",
+      "stem": "I'll help to clean up the park. 这句是在做什么？",
+      "options": [
+        "提出帮忙打扫公园",
+        "拒绝打扫",
+        "询问公园在哪里",
+        "比较两座公园"
+      ],
+      "answer": "A",
+      "analysis": "I'll help to 表示愿意帮忙。",
+      "difficulty": 3,
+      "tags": [
+        "主动提供帮助"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-040"
+    },
+    {
+      "type": "single",
+      "stem": "We need volunteers to clean up the city park on Saturday. Please call Mr. Li. 需要志愿者做什么？",
+      "options": [
+        "建造医院",
+        "卖票",
+        "打扫城市公园",
+        "开车"
+      ],
+      "answer": "C",
+      "analysis": "clean up the city park。",
+      "difficulty": 2,
+      "tags": [
+        "读志愿活动"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-041"
+    },
+    {
+      "type": "single",
+      "stem": "We need volunteers to clean up the city park on Saturday. 在星期几？",
+      "options": [
+        "星期日",
+        "星期一",
+        "星期五",
+        "星期六"
+      ],
+      "answer": "D",
+      "analysis": "on Saturday。",
+      "difficulty": 2,
+      "tags": [
+        "读志愿活动"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-042"
+    },
+    {
+      "type": "single",
+      "stem": "Anna wants to help. She will give out notices after school. 她放学后做什么？",
+      "options": [
+        "发通知",
+        "打扫自己的房间",
+        "去看病",
+        "待在家里"
+      ],
+      "answer": "A",
+      "analysis": "give out notices。",
+      "difficulty": 3,
+      "tags": [
+        "读志愿活动"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-043"
+    },
+    {
+      "type": "single",
+      "stem": "Anna wants to help. She will give out notices after school. 哪一句和短文一致？",
+      "options": [
+        "Anna will not help.",
+        "Anna will hand out notices after school.",
+        "The park clean-up is on Monday.",
+        "Mr. Li will give out food at the hospital."
+      ],
+      "answer": "B",
+      "analysis": "give out notices after school。",
+      "difficulty": 3,
+      "tags": [
+        "读志愿活动"
+      ],
+      "source": "教材同步 · 八年级下册 第8单元 Making a Difference",
+      "id": "english-g8-r04-八年级下册-044"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「压力」？",
+      "options": [
+        "argue",
+        "nervous",
+        "proper",
+        "pressure"
+      ],
+      "answer": "D",
+      "analysis": "pressure 的意思是压力。",
+      "difficulty": 2,
+      "tags": [
+        "情绪与压力"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-045"
+    },
+    {
+      "type": "single",
+      "stem": "「argue」的中文意思是哪一个？",
+      "options": [
+        "争吵",
+        "压力",
+        "紧张的",
+        "合适的"
+      ],
+      "answer": "A",
+      "analysis": "argue 的意思是争吵。",
+      "difficulty": 2,
+      "tags": [
+        "情绪与压力"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-046"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「紧张的」的单词。",
+      "options": [
+        "pressure",
+        "nervous",
+        "argue",
+        "proper"
+      ],
+      "answer": "B",
+      "analysis": "表示紧张的的单词是 nervous。",
+      "difficulty": 3,
+      "tags": [
+        "情绪与压力"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-047"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「合适的」？",
+      "options": [
+        "pressure",
+        "argue",
+        "proper",
+        "nervous"
+      ],
+      "answer": "C",
+      "analysis": "proper 的意思是合适的。",
+      "difficulty": 3,
+      "tags": [
+        "情绪与压力"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-048"
+    },
+    {
+      "type": "single",
+      "stem": "虽然他很累，但是他做完了作业。哪一句正确？",
+      "options": [
+        "Although he was tired, he finished his homework.",
+        "Although he was tired, but he finished his homework.",
+        "Although he was tired, so he finished his homework.",
+        "Although he is tired, he finished his homework yesterday without a tense."
+      ],
+      "answer": "A",
+      "analysis": "although 和 but 不同时用。",
+      "difficulty": 2,
+      "tags": [
+        "although 引导让步"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-049"
+    },
+    {
+      "type": "single",
+      "stem": "虽然她紧张，她还是上了台。哪一句正确？",
+      "options": [
+        "Although she was nervous, but she went on the stage.",
+        "Although she was nervous, she went on the stage.",
+        "Although she nervous, she went on the stage.",
+        "Although she was nervous, she goes on the stage yesterday."
+      ],
+      "answer": "B",
+      "analysis": "Although 后面直接接结果，不加 but。",
+      "difficulty": 2,
+      "tags": [
+        "although 引导让步"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-050"
+    },
+    {
+      "type": "single",
+      "stem": "although 的意思接近哪一个？",
+      "options": [
+        "因为",
+        "所以",
+        "虽然",
+        "除非"
+      ],
+      "answer": "C",
+      "analysis": "although 表示让步。",
+      "difficulty": 3,
+      "tags": [
+        "although 引导让步"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-051"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句使用正确？",
+      "options": [
+        "Although they argue, but they still love each other.",
+        "Although they argue, so they still love each other.",
+        "But although they argue, they still love.",
+        "Although they argue, they still love each other."
+      ],
+      "answer": "D",
+      "analysis": "保留 although，去掉 but。",
+      "difficulty": 3,
+      "tags": [
+        "although 引导让步"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-052"
+    },
+    {
+      "type": "single",
+      "stem": "建议对方和父母谈谈，哪一句合适？",
+      "options": [
+        "Why don't you to talk to your parents?",
+        "Why don't you talk to your parents?",
+        "Why not you talk to your parents?",
+        "Why don't you talking to your parents?"
+      ],
+      "answer": "B",
+      "analysis": "Why don't you 后面用动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "用 Why don't you 提建议"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-053"
+    },
+    {
+      "type": "single",
+      "stem": "Why not write him a letter? 这句是在做什么？",
+      "options": [
+        "询问信的价格",
+        "描述已经写完的信",
+        "建议写信",
+        "拒绝写信"
+      ],
+      "answer": "C",
+      "analysis": "Why not 加动词原形，用来提建议。",
+      "difficulty": 2,
+      "tags": [
+        "用 Why don't you 提建议"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-054"
+    },
+    {
+      "type": "single",
+      "stem": "你觉得对方该先冷静，哪一句合适？",
+      "options": [
+        "You should to calm down first.",
+        "You should calms down first.",
+        "You should calming down first.",
+        "You should calm down first."
+      ],
+      "answer": "D",
+      "analysis": "should calm。",
+      "difficulty": 3,
+      "tags": [
+        "用 Why don't you 提建议"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-055"
+    },
+    {
+      "type": "single",
+      "stem": "想说压力太大，哪一句合适？",
+      "options": [
+        "I have too much pressure.",
+        "I have too many pressure.",
+        "I have too much pressures.",
+        "I has too much pressure."
+      ],
+      "answer": "A",
+      "analysis": "pressure 这里不可数，用 too much。",
+      "difficulty": 3,
+      "tags": [
+        "用 Why don't you 提建议"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-056"
+    },
+    {
+      "type": "single",
+      "stem": "Dear Linda, I argued with my parents. I feel nervous. What should I do? 写信人怎么了？",
+      "options": [
+        "考试得了满分",
+        "去公园做志愿",
+        "和父母吵了架，感到紧张",
+        "身体发烧"
+      ],
+      "answer": "C",
+      "analysis": "argued with my parents，feel nervous。",
+      "difficulty": 2,
+      "tags": [
+        "读建议信"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-057"
+    },
+    {
+      "type": "single",
+      "stem": "Linda says: Why don't you talk to them? Although you are upset, they love you. Linda 建议什么？",
+      "options": [
+        "不要再说话",
+        "离开家",
+        "和他们继续吵",
+        "和他们谈谈"
+      ],
+      "answer": "D",
+      "analysis": "Why don't you talk to them。",
+      "difficulty": 2,
+      "tags": [
+        "读建议信"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-058"
+    },
+    {
+      "type": "single",
+      "stem": "Although you are upset, they love you. 这句还说明什么？",
+      "options": [
+        "虽然你不高兴，他们仍然爱你",
+        "他们不爱你",
+        "你并不心烦",
+        "Linda 很紧张"
+      ],
+      "answer": "A",
+      "analysis": "Although 表示让步，爱这个事实还在。",
+      "difficulty": 3,
+      "tags": [
+        "读建议信"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-059"
+    },
+    {
+      "type": "single",
+      "stem": "Linda says: Why don't you talk to them? 哪一句和回信一致？",
+      "options": [
+        "Linda tells the writer to argue again.",
+        "Linda advises a talk with the parents.",
+        "The writer is not nervous.",
+        "The parents do not love the writer."
+      ],
+      "answer": "B",
+      "analysis": "建议是 talk to them。",
+      "difficulty": 3,
+      "tags": [
+        "读建议信"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「暴风雨」？",
+      "options": [
+        "alarm",
+        "flashlight",
+        "wind",
+        "rainstorm"
+      ],
+      "answer": "D",
+      "analysis": "rainstorm 的意思是暴风雨。",
+      "difficulty": 2,
+      "tags": [
+        "暴风雨"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「alarm」的中文意思是哪一个？",
+      "options": [
+        "闹钟",
+        "暴风雨",
+        "手电筒",
+        "风"
+      ],
+      "answer": "A",
+      "analysis": "alarm 的意思是闹钟。",
+      "difficulty": 2,
+      "tags": [
+        "暴风雨"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「手电筒」的单词。",
+      "options": [
+        "rainstorm",
+        "flashlight",
+        "alarm",
+        "wind"
+      ],
+      "answer": "B",
+      "analysis": "表示手电筒的单词是 flashlight。",
+      "difficulty": 3,
+      "tags": [
+        "暴风雨"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「风」？",
+      "options": [
+        "rainstorm",
+        "alarm",
+        "wind",
+        "flashlight"
+      ],
+      "answer": "C",
+      "analysis": "wind 的意思是风。",
+      "difficulty": 3,
+      "tags": [
+        "暴风雨"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-064"
+    },
+    {
+      "type": "single",
+      "stem": "昨晚八点我正在读书。哪一句正确？",
+      "options": [
+        "I was reading at eight last night.",
+        "I was read at eight last night.",
+        "I were reading at eight last night.",
+        "I reading at eight last night."
+      ],
+      "answer": "A",
+      "analysis": "I 后面用 was reading。",
+      "difficulty": 2,
+      "tags": [
+        "过去进行时"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-065"
+    },
+    {
+      "type": "single",
+      "stem": "他们当时正在睡觉。哪一句正确？",
+      "options": [
+        "They was sleeping at that time.",
+        "They were sleeping at that time.",
+        "They were sleep at that time.",
+        "They sleeping at that time."
+      ],
+      "answer": "B",
+      "analysis": "They 后面用 were sleeping。",
+      "difficulty": 2,
+      "tags": [
+        "过去进行时"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-066"
+    },
+    {
+      "type": "single",
+      "stem": "过去进行时的结构是哪一个？",
+      "options": [
+        "did 加动词原形",
+        "have 加过去分词",
+        "was 或 were 加动词 ing",
+        "will 加动词原形"
+      ],
+      "answer": "C",
+      "analysis": "was 或 were 加 doing。",
+      "difficulty": 3,
+      "tags": [
+        "过去进行时"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-067"
+    },
+    {
+      "type": "single",
+      "stem": "她那时没在看电视。哪一句正确？",
+      "options": [
+        "She wasn't watch TV then.",
+        "She weren't watching TV then.",
+        "She not watching TV then.",
+        "She wasn't watching TV then."
+      ],
+      "answer": "D",
+      "analysis": "wasn't watching。",
+      "difficulty": 3,
+      "tags": [
+        "过去进行时"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-068"
+    },
+    {
+      "type": "single",
+      "stem": "暴风雨来的时候，我正在读。哪一句正确？",
+      "options": [
+        "I was reading when the rainstorm was come.",
+        "I was reading when the rainstorm came.",
+        "I read when the rainstorm was coming at that long time only.",
+        "I was read when the rainstorm came."
+      ],
+      "answer": "B",
+      "analysis": "came 是短动作，用 when；阅读用过去进行时。",
+      "difficulty": 2,
+      "tags": [
+        "when 与 while"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-069"
+    },
+    {
+      "type": "single",
+      "stem": "我睡觉的时候，弟弟在看电视。哪一句正确？",
+      "options": [
+        "While I slept a short knock, my brother was watching TV.",
+        "While I was sleep, my brother was watching TV.",
+        "While I was sleeping, my brother was watching TV.",
+        "While I was sleeping, my brother watched TV for a long time in the same pattern."
+      ],
+      "answer": "C",
+      "analysis": "两段同时持续的动作都可以用过去进行时，while 连接其中一段。",
+      "difficulty": 2,
+      "tags": [
+        "when 与 while"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-070"
+    },
+    {
+      "type": "single",
+      "stem": "when the rainstorm came 里的 came 表示什么？",
+      "options": [
+        "一段很长的习惯",
+        "将来的计划",
+        "现在的状态",
+        "突然发生的短动作"
+      ],
+      "answer": "D",
+      "analysis": "came 是暴风雨到来的那一下。",
+      "difficulty": 3,
+      "tags": [
+        "when 与 while"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-071"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句里 while 用得合适？",
+      "options": [
+        "While Mary was calling, the bell rang.",
+        "While the bell rang for one second, Mary was calling all night without while.",
+        "While Mary called once, the bell was ringing for hours in this beginner pattern.",
+        "While the bell rang, Mary was call."
+      ],
+      "answer": "A",
+      "analysis": "while 后面接 was calling 这段较长的动作。",
+      "difficulty": 3,
+      "tags": [
+        "when 与 while"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-072"
+    },
+    {
+      "type": "single",
+      "stem": "想问暴风雨来时对方在做什么，哪一句合适？",
+      "options": [
+        "What were you do when the rainstorm came?",
+        "What did you doing when the rainstorm came?",
+        "What were you doing when the rainstorm came?",
+        "What were you doing when the rainstorm comes?"
+      ],
+      "answer": "C",
+      "analysis": "were you doing，when 从句用 came。",
+      "difficulty": 2,
+      "tags": [
+        "描述当时的动作"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-073"
+    },
+    {
+      "type": "single",
+      "stem": "当时你正在洗澡，应怎么说？",
+      "options": [
+        "I was take a shower.",
+        "I were taking a shower.",
+        "I taking a shower.",
+        "I was taking a shower."
+      ],
+      "answer": "D",
+      "analysis": "was taking。",
+      "difficulty": 2,
+      "tags": [
+        "描述当时的动作"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-074"
+    },
+    {
+      "type": "single",
+      "stem": "While the wind was blowing, I felt scared. 这句说明什么？",
+      "options": [
+        "刮风的那段时间里我感到害怕",
+        "风还没开始",
+        "我明天会害怕",
+        "我没有感到害怕"
+      ],
+      "answer": "A",
+      "analysis": "while 说明害怕发生在刮风期间。",
+      "difficulty": 3,
+      "tags": [
+        "描述当时的动作"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-075"
+    },
+    {
+      "type": "single",
+      "stem": "闹钟没响，哪一句合适？",
+      "options": [
+        "My alarm did not went off.",
+        "My alarm did not go off.",
+        "My alarm was not go off.",
+        "My alarm not went off."
+      ],
+      "answer": "B",
+      "analysis": "did not go off。",
+      "difficulty": 3,
+      "tags": [
+        "描述当时的动作"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-076"
+    },
+    {
+      "type": "single",
+      "stem": "When the rainstorm came, Ben was reading. His sister was sleeping. 暴风雨来时 Ben 在做什么？",
+      "options": [
+        "在睡觉",
+        "在洗澡",
+        "在扫地",
+        "在读书"
+      ],
+      "answer": "D",
+      "analysis": "Ben was reading。",
+      "difficulty": 2,
+      "tags": [
+        "读暴风雨故事"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-077"
+    },
+    {
+      "type": "single",
+      "stem": "When the rainstorm came, Ben was reading. His sister was sleeping. 妹妹在做什么？",
+      "options": [
+        "在睡觉",
+        "在读书",
+        "在看新闻",
+        "在做饭"
+      ],
+      "answer": "A",
+      "analysis": "was sleeping。",
+      "difficulty": 2,
+      "tags": [
+        "读暴风雨故事"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-078"
+    },
+    {
+      "type": "single",
+      "stem": "While the wind was blowing, the lights went out. Mom was making dinner. 灯灭的时候妈妈在做什么？",
+      "options": [
+        "在睡觉",
+        "在做晚饭",
+        "在读报",
+        "在公园"
+      ],
+      "answer": "B",
+      "analysis": "Mom was making dinner。",
+      "difficulty": 3,
+      "tags": [
+        "读暴风雨故事"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-079"
+    },
+    {
+      "type": "single",
+      "stem": "While the wind was blowing, the lights went out. 哪一句和短文一致？",
+      "options": [
+        "The lights went out before there was any wind.",
+        "Ben was sleeping when the rainstorm came.",
+        "The lights went out while the wind was blowing.",
+        "Mom was reading in the park."
+      ],
+      "answer": "C",
+      "analysis": "刮风期间灯灭了。",
+      "difficulty": 3,
+      "tags": [
+        "读暴风雨故事"
+      ],
+      "source": "教材同步 · 八年级下册 第5单元 Nature's Temper",
+      "id": "english-g8-r04-八年级下册-080"
+    },
+    {
+      "type": "single",
+      "stem": "除非你赶快，否则会迟到。哪一句正确？",
+      "options": [
+        "You will be late unless you will hurry.",
+        "You will be late unless you hurry.",
+        "You will be late unless you hurried yesterday.",
+        "You are late unless you will hurry tomorrow."
+      ],
+      "answer": "B",
+      "analysis": "unless 从句用 hurry，主句用 will be。",
+      "difficulty": 2,
+      "tags": [
+        "unless 表示除非"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-081"
+    },
+    {
+      "type": "single",
+      "stem": "unless 的意思接近哪一个？",
+      "options": [
+        "因为",
+        "虽然",
+        "如果不",
+        "以便"
+      ],
+      "answer": "C",
+      "analysis": "unless 等于 if not。",
+      "difficulty": 2,
+      "tags": [
+        "unless 表示除非"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-082"
+    },
+    {
+      "type": "single",
+      "stem": "如果他不帮忙，我们就搬不动石头。哪一句正确？",
+      "options": [
+        "We cannot move the stone unless he will help.",
+        "We cannot move the stone unless he help.",
+        "We could not move the stone unless he helps tomorrow in the past.",
+        "We cannot move the stone unless he helps."
+      ],
+      "answer": "D",
+      "analysis": "unless he helps。",
+      "difficulty": 3,
+      "tags": [
+        "unless 表示除非"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-083"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句和 If you do not try, you will not win. 最接近？",
+      "options": [
+        "You will not win unless you try.",
+        "You will not win unless you will try.",
+        "You will win unless you try.",
+        "Unless you try, you will win."
+      ],
+      "answer": "A",
+      "analysis": "unless you try 就是 if you do not try。",
+      "difficulty": 3,
+      "tags": [
+        "unless 表示除非"
+      ],
+      "source": "教材同步 · 八年级下册 第6单元 Crossing Cultures",
+      "id": "english-g8-r04-八年级下册-084"
+    },
+    {
+      "type": "single",
+      "stem": "他早起是为了赶上公共汽车。哪一句正确？",
+      "options": [
+        "He got up early so that he catch the bus.",
+        "He got up early to that he could catch the bus.",
+        "He got up early so that he could catch the bus.",
+        "He got up early so that he can caught the bus."
+      ],
+      "answer": "C",
+      "analysis": "so that he could catch。",
+      "difficulty": 2,
+      "tags": [
+        "so that 表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-085"
+    },
+    {
+      "type": "single",
+      "stem": "so that 在这句里表示什么？",
+      "options": [
+        "让步",
+        "比较",
+        "被动",
+        "目的"
+      ],
+      "answer": "D",
+      "analysis": "so that 说明希望达到的结果。",
+      "difficulty": 2,
+      "tags": [
+        "so that 表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-086"
+    },
+    {
+      "type": "single",
+      "stem": "她留了便条，以便父母能看见。哪一句正确？",
+      "options": [
+        "She left a note so that her parents could see it.",
+        "She left a note so that her parents can saw it.",
+        "She left a note for that her parents could see it.",
+        "She left a note so that her parents see it yesterday."
+      ],
+      "answer": "A",
+      "analysis": "could see。",
+      "difficulty": 3,
+      "tags": [
+        "so that 表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-087"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个短语可以引导目的从句？",
+      "options": [
+        "as tall as",
+        "so that",
+        "more than",
+        "ever since"
+      ],
+      "answer": "B",
+      "analysis": "so that 后面接一个完整的目的从句。",
+      "difficulty": 3,
+      "tags": [
+        "so that 表示目的"
+      ],
+      "source": "教材同步 · 八年级下册 第3单元 Growing Up",
+      "id": "english-g8-r04-八年级下册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「沙漠」？",
+      "options": [
+        "ocean",
+        "desert",
+        "ancient",
+        "protect"
+      ],
+      "answer": "B",
+      "analysis": "desert 的意思是沙漠。",
+      "difficulty": 2,
+      "tags": [
+        "地理名称"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「ocean」的中文意思是哪一个？",
+      "options": [
+        "沙漠",
+        "古代的",
+        "海洋",
+        "保护"
+      ],
+      "answer": "C",
+      "analysis": "ocean 的意思是海洋。",
+      "difficulty": 2,
+      "tags": [
+        "地理名称"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「古代的」的单词。",
+      "options": [
+        "desert",
+        "ocean",
+        "protect",
+        "ancient"
+      ],
+      "answer": "D",
+      "analysis": "表示古代的的单词是 ancient。",
+      "difficulty": 3,
+      "tags": [
+        "地理名称"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「保护」？",
+      "options": [
+        "protect",
+        "desert",
+        "ocean",
+        "ancient"
+      ],
+      "answer": "A",
+      "analysis": "protect 的意思是保护。",
+      "difficulty": 3,
+      "tags": [
+        "地理名称"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-092"
+    },
+    {
+      "type": "single",
+      "stem": "珠穆朗玛峰是世界上最高的山。哪一句正确？",
+      "options": [
+        "Qomolangma is the higher mountain in the world.",
+        "Qomolangma is highest mountain in the world.",
+        "Qomolangma is the highest mountain in the world.",
+        "Qomolangma is the most high mountain in the world."
+      ],
+      "answer": "C",
+      "analysis": "在世界上所有山中用 the highest。",
+      "difficulty": 2,
+      "tags": [
+        "比较级与最高级的选用"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-093"
+    },
+    {
+      "type": "single",
+      "stem": "这条河比那条长。哪一句正确？",
+      "options": [
+        "This river is the longest than that one.",
+        "This river is more long than that one.",
+        "This river is longer that that one.",
+        "This river is longer than that one."
+      ],
+      "answer": "D",
+      "analysis": "两者用 longer than。",
+      "difficulty": 2,
+      "tags": [
+        "比较级与最高级的选用"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-094"
+    },
+    {
+      "type": "single",
+      "stem": "三者以上用哪一种形式？",
+      "options": [
+        "最高级",
+        "只用不加 the 的原级",
+        "只用比较级加 than",
+        "动词过去式"
+      ],
+      "answer": "A",
+      "analysis": "三者以上用最高级。",
+      "difficulty": 3,
+      "tags": [
+        "比较级与最高级的选用"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-095"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是两者比较？",
+      "options": [
+        "The Pacific Ocean is the largest ocean in the world.",
+        "The Pacific Ocean is larger than the Atlantic Ocean.",
+        "The Pacific Ocean is large.",
+        "Oceans are blue."
+      ],
+      "answer": "B",
+      "analysis": "larger than 比较两个大洋。",
+      "difficulty": 3,
+      "tags": [
+        "比较级与最高级的选用"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-096"
+    },
+    {
+      "type": "single",
+      "stem": "想说这片沙漠很大，哪一句合适？",
+      "options": [
+        "This desert is very larger.",
+        "This desert is the larger.",
+        "This desert are very large.",
+        "This desert is very large."
+      ],
+      "answer": "D",
+      "analysis": "陈述事实、不比较时用原级 large。",
+      "difficulty": 2,
+      "tags": [
+        "陈述地理事实"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-097"
+    },
+    {
+      "type": "single",
+      "stem": "想问世界上最高的山是哪座，哪一句合适？",
+      "options": [
+        "What is the highest mountain in the world?",
+        "What is the higher mountain in the world?",
+        "What is highest mountain in the world?",
+        "What is the most high mountain in the world?"
+      ],
+      "answer": "A",
+      "analysis": "the highest。",
+      "difficulty": 2,
+      "tags": [
+        "陈述地理事实"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-098"
+    },
+    {
+      "type": "single",
+      "stem": "想说我们应该保护海洋，哪一句合适？",
+      "options": [
+        "We should to protect the ocean.",
+        "We should protect the ocean.",
+        "We should protects the ocean.",
+        "We should protecting the ocean."
+      ],
+      "answer": "B",
+      "analysis": "should protect。",
+      "difficulty": 3,
+      "tags": [
+        "陈述地理事实"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-099"
+    },
+    {
+      "type": "single",
+      "stem": "It is 8,848.86 meters high. 这句在说什么？",
+      "options": [
+        "它的年龄",
+        "它的人口",
+        "它的高度",
+        "它的票价"
+      ],
+      "answer": "C",
+      "analysis": "meters high 表示高度。",
+      "difficulty": 3,
+      "tags": [
+        "陈述地理事实"
+      ],
+      "source": "教材同步 · 八年级下册 第4单元 The Wonders of Nature",
+      "id": "english-g8-r04-八年级下册-100"
+    }
+  ]
+}

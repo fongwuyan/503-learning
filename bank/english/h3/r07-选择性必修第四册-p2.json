@@ -1,0 +1,802 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r07-选择性必修第四册-p2",
+  "title": "选择性必修第四册（2）",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "想转告庇护所将开放这个消息，哪一句合适？",
+      "options": [
+        "The news which the shelter will open is true",
+        "The news what the shelter will open is true",
+        "The news that the shelter will open is true",
+        "That the news the shelter will open"
+      ],
+      "answer": "C",
+      "analysis": "news 后面用 that 同位语从句，不用 what 或 which。",
+      "difficulty": 2,
+      "tags": [
+        "安排公益活动"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "想说志愿者需要的是毯子，哪一句合适？",
+      "options": [
+        "That the volunteers need is blankets",
+        "What need the volunteers is blankets",
+        "The fact what they need is blankets",
+        "What the volunteers need is blankets"
+      ],
+      "answer": "D",
+      "analysis": "What the volunteers need 是主语从句，what 作 need 的宾语。",
+      "difficulty": 2,
+      "tags": [
+        "安排公益活动"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "想请邻居周六来帮忙，哪一句合适？",
+      "options": [
+        "Could you volunteer on Saturday",
+        "Could you volunteer in Saturday",
+        "Could you vollunteer on Saturday",
+        "Could you volunteering on Saturday"
+      ],
+      "answer": "A",
+      "analysis": "Could you volunteer 用来提出请求。",
+      "difficulty": 3,
+      "tags": [
+        "安排公益活动"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "想说明募捐这个事实让人惊讶，哪一句合适？",
+      "options": [
+        "The fact which the fundraising grew so fast surprised us",
+        "The fact that the fundraising grew so fast surprised us",
+        "The fact what grew surprised",
+        "Fact that the surprised fundraising"
+      ],
+      "answer": "B",
+      "analysis": "fact 后面用 that 说明事实内容。",
+      "difficulty": 3,
+      "tags": [
+        "安排公益活动"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "The news that the shelter will open on Saturday surprised the neighbours. What the volunteers need is blankets. The charity that organised the fundraising thanked every donor. 让邻居惊讶的消息是什么？",
+      "options": [
+        "志愿者不需要毯子",
+        "慈善机构没有募捐",
+        "短文没有消息",
+        "庇护所周六开放"
+      ],
+      "answer": "D",
+      "analysis": "The news that the shelter will open。",
+      "difficulty": 2,
+      "tags": [
+        "读公益短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "The news that the shelter will open on Saturday surprised the neighbours. What the volunteers need is blankets. The charity that organised the fundraising thanked every donor. 志愿者需要什么？",
+      "options": [
+        "毯子",
+        "一座新塔",
+        "罗盘",
+        "更多消息从句"
+      ],
+      "answer": "A",
+      "analysis": "What the volunteers need is blankets。",
+      "difficulty": 2,
+      "tags": [
+        "读公益短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "The news that the shelter will open on Saturday surprised the neighbours. What the volunteers need is blankets. The charity that organised the fundraising thanked every donor. The charity that organised the fundraising 里，that 是什么从句？",
+      "options": [
+        "同位语从句",
+        "定语从句",
+        "主语从句",
+        "地点状语从句"
+      ],
+      "answer": "B",
+      "analysis": "that 指 charity，并在从句中作 organised 的主语，是定语从句。",
+      "difficulty": 3,
+      "tags": [
+        "读公益短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "The news that the shelter will open on Saturday surprised the neighbours. What the volunteers need is blankets. The charity that organised the fundraising thanked every donor. news 后面的 that 从句做什么？",
+      "options": [
+        "修饰 Saturday 这个词",
+        "代替 blankets",
+        "说明消息的内容",
+        "表示让步"
+      ],
+      "answer": "C",
+      "analysis": "that the shelter will open 是 news 的同位语。",
+      "difficulty": 3,
+      "tags": [
+        "读公益短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "要点：庇护所周六开放、志愿者需要毯子、组织募捐的慈善机构表示感谢。哪一句三个要点都有？",
+      "options": [
+        "The news is that the shelter opens on Saturday, what the volunteers need is blankets, and the charity that organised the fundraising says thank you",
+        "The shelter opens",
+        "Blankets are useful",
+        "The charity is kind"
+      ],
+      "answer": "A",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写招募启事"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "启事里说明事实内容，哪一句正确？",
+      "options": [
+        "The fact which we still need coats should be shared",
+        "The fact that we still need coats should be shared",
+        "The fact what we need coats should",
+        "Fact that should coats"
+      ],
+      "answer": "B",
+      "analysis": "fact 后面用 that 同位语从句。",
+      "difficulty": 2,
+      "tags": [
+        "写招募启事"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为启事的第一句？",
+      "options": [
+        "We needs volunteers for the community shelter",
+        "We need vollunteers for the community shelter",
+        "We need volunteers for the community shelter",
+        "We need volunteer for the community shelter"
+      ],
+      "answer": "C",
+      "analysis": "启事可以先写出需要的人。",
+      "difficulty": 3,
+      "tags": [
+        "写招募启事"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "表示“他们分享的东西帮了庇护所”，哪一句正确？",
+      "options": [
+        "That they shared helped the shelter",
+        "What helped they shared the shelter",
+        "The news what they shared helped",
+        "What they shared helped the shelter"
+      ],
+      "answer": "D",
+      "analysis": "What they shared 作主语，what 是 shared 的宾语。",
+      "difficulty": 3,
+      "tags": [
+        "写招募启事"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第4单元 Sharing",
+      "id": "english-h3-r07-选择性必修第四册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「职业」？",
+      "options": [
+        "applicant",
+        "career",
+        "interview",
+        "qualification"
+      ],
+      "answer": "B",
+      "analysis": "career 的意思是职业。",
+      "difficulty": 2,
+      "tags": [
+        "职业规划"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "「applicant」的中文意思是哪一个？",
+      "options": [
+        "职业",
+        "面试",
+        "申请人",
+        "资格"
+      ],
+      "answer": "C",
+      "analysis": "applicant 的意思是申请人。",
+      "difficulty": 2,
+      "tags": [
+        "职业规划"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「面试」的单词。",
+      "options": [
+        "career",
+        "applicant",
+        "qualification",
+        "interview"
+      ],
+      "answer": "D",
+      "analysis": "表示面试的单词是 interview。",
+      "difficulty": 3,
+      "tags": [
+        "职业规划"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「资格」？",
+      "options": [
+        "qualification",
+        "career",
+        "applicant",
+        "interview"
+      ],
+      "answer": "A",
+      "analysis": "qualification 的意思是资格。",
+      "difficulty": 3,
+      "tags": [
+        "职业规划"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「简历」？",
+      "options": [
+        "reference",
+        "deadline",
+        "résumé",
+        "employ"
+      ],
+      "answer": "C",
+      "analysis": "résumé 的意思是简历。",
+      "difficulty": 2,
+      "tags": [
+        "申请材料"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "「reference」的中文意思是哪一个？",
+      "options": [
+        "简历",
+        "截止日期",
+        "雇用",
+        "推荐信"
+      ],
+      "answer": "D",
+      "analysis": "reference 的意思是推荐信。",
+      "difficulty": 2,
+      "tags": [
+        "申请材料"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「截止日期」的单词。",
+      "options": [
+        "deadline",
+        "résumé",
+        "reference",
+        "employ"
+      ],
+      "answer": "A",
+      "analysis": "表示截止日期的单词是 deadline。",
+      "difficulty": 3,
+      "tags": [
+        "申请材料"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「雇用」？",
+      "options": [
+        "résumé",
+        "employ",
+        "reference",
+        "deadline"
+      ],
+      "answer": "B",
+      "analysis": "employ 的意思是雇用。",
+      "difficulty": 3,
+      "tags": [
+        "申请材料"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "She ___ three interviews since Monday, and the next one is on Friday. 横线处填哪一个？",
+      "options": [
+        "had",
+        "will have",
+        "is having had",
+        "has had"
+      ],
+      "answer": "D",
+      "analysis": "since Monday 到现在，用现在完成时 has had。",
+      "difficulty": 2,
+      "tags": [
+        "语篇中的时态选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "By the time the deadline arrived, she ___ the résumé. 截止日期到来之前已经寄出，横线处填哪一个？",
+      "options": [
+        "had sent",
+        "has sent",
+        "sends",
+        "will send"
+      ],
+      "answer": "A",
+      "analysis": "arrived 是过去，寄出比它更早，用 had sent。",
+      "difficulty": 2,
+      "tags": [
+        "语篇中的时态选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的时态和时间状语一致？",
+      "options": [
+        "I have worked here in June 2019",
+        "I have worked here since June",
+        "I work here since June",
+        "I had worked here since June now"
+      ],
+      "answer": "B",
+      "analysis": "since June 持续到现在，用现在完成时。in June 2019 是过去的一点，不用 have worked。",
+      "difficulty": 3,
+      "tags": [
+        "语篇中的时态选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "面试在下周五。哪一句正确？",
+      "options": [
+        "The interview took place next Friday",
+        "The interview has taken place next Friday",
+        "The interview will take place next Friday",
+        "The interview takes place next Friday as a finished past event"
+      ],
+      "answer": "C",
+      "analysis": "next Friday 是将来，用 will take place。",
+      "difficulty": 3,
+      "tags": [
+        "语篇中的时态选择"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "只要你在截止日期前交简历，他们就会看。哪一句正确？",
+      "options": [
+        "They will read it provided that you send it before the deadline",
+        "They will read it provided that you sent it before the deadline next week",
+        "Provided that you will send it, they read it yesterday",
+        "They read it provided what you send"
+      ],
+      "answer": "A",
+      "analysis": "provided that 引导条件，主句是将来，从句用现在时 send。",
+      "difficulty": 2,
+      "tags": [
+        "provided that 条件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "You can get the job ___ you pass the interview. 表示只要通过面试，横线处填哪一个？",
+      "options": [
+        "so that",
+        "provided that",
+        "although",
+        "in case"
+      ],
+      "answer": "B",
+      "analysis": "provided that 表示只要。so that 是目的，although 是让步，in case 是以防。",
+      "difficulty": 2,
+      "tags": [
+        "provided that 条件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的条件是“有两封推荐信”？",
+      "options": [
+        "We employed her provided that she has two references next year",
+        "Provided that she had two references, we employ her yesterday",
+        "We will employ her provided that she has two references",
+        "We employ her so that she has two references"
+      ],
+      "answer": "C",
+      "analysis": "provided that she has two references 是雇用的条件。",
+      "difficulty": 3,
+      "tags": [
+        "provided that 条件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "provided that 更接近哪一个意思？",
+      "options": [
+        "although",
+        "so that",
+        "in case",
+        "as long as"
+      ],
+      "answer": "D",
+      "analysis": "provided that 表示只要，和 as long as 相近。",
+      "difficulty": 3,
+      "tags": [
+        "provided that 条件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "bread and butter 里，and 在正常语流中常常怎样？",
+      "options": [
+        "必须重读并且拖长",
+        "弱读，元音变得很轻",
+        "改成升调疑问",
+        "不能和前后的词连起来"
+      ],
+      "answer": "B",
+      "analysis": "and 是功能词，句中常弱读。",
+      "difficulty": 2,
+      "tags": [
+        "功能词弱读"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "哪一类词更常弱读？",
+      "options": [
+        "句中的名词实词一律弱读",
+        "人名必须弱读",
+        "冠词、介词、连词和助动词",
+        "句末的实义动词"
+      ],
+      "answer": "C",
+      "analysis": "功能词常常弱读，实词通常保留重音。",
+      "difficulty": 2,
+      "tags": [
+        "功能词弱读"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "I want to apply 里，to 在不强调时通常读成什么？",
+      "options": [
+        "和 two 一样的长元音",
+        "必须重读成 toe",
+        "省略后变成升调",
+        "轻读的 /tə/"
+      ],
+      "answer": "D",
+      "analysis": "to 不强调时元音常弱化成 /ə/。",
+      "difficulty": 3,
+      "tags": [
+        "功能词弱读"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "如果要强调就是这一份申请，可以重读哪一个词？",
+      "options": [
+        "this，而不是把 of 读重",
+        "只重读 of",
+        "只重读 a",
+        "把 and 读得最重"
+      ],
+      "answer": "A",
+      "analysis": "强调的信息落在实词 this 上，功能词 of 和 a 仍可弱读。",
+      "difficulty": 3,
+      "tags": [
+        "功能词弱读"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "想说周一以来已经参加了三次面试，哪一句合适？",
+      "options": [
+        "I had three interviews since Monday",
+        "I have three interviews since Monday as a past point",
+        "I have had three interviews since Monday",
+        "I will have three interviews since Monday"
+      ],
+      "answer": "C",
+      "analysis": "since Monday 到现在，用 have had。",
+      "difficulty": 2,
+      "tags": [
+        "谈论求职"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "想说只要在截止日期前交简历就会被看，哪一句合适？",
+      "options": [
+        "They read it yesterday provided that you will send it",
+        "Provided that send you, they will read",
+        "They will read it although you send it before the deadline",
+        "They will read it provided that you send it before the deadline"
+      ],
+      "answer": "D",
+      "analysis": "provided that you send 表示只要寄出。",
+      "difficulty": 2,
+      "tags": [
+        "谈论求职"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "想礼貌地问能否在周五前面试，哪一句合适？",
+      "options": [
+        "Could I come for an interview before Friday",
+        "Could I come for a interview before Friday",
+        "Could I come for an interviews before Friday",
+        "Could I came for an interview before Friday"
+      ],
+      "answer": "A",
+      "analysis": "Could I come 用来礼貌地询问安排。",
+      "difficulty": 3,
+      "tags": [
+        "谈论求职"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "想说截止日期到来之前简历已经寄出，哪一句合适？",
+      "options": [
+        "I have sent the résumé before the deadline arrived",
+        "I had sent the résumé before the deadline arrived",
+        "I send the résumé before the deadline arrived",
+        "I will send the résumé before the deadline arrived"
+      ],
+      "answer": "B",
+      "analysis": "寄出比 arrived 更早，用 had sent。",
+      "difficulty": 3,
+      "tags": [
+        "谈论求职"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "Lin has had two interviews since Monday. She had sent her résumé before the deadline arrived. The company will employ her provided that the references arrive this week. The next interview will take place on Friday. 自从周一起，Lin 参加了几次面试？",
+      "options": [
+        "三次并且都在将来",
+        "一次也没有",
+        "短文没有写面试次数",
+        "两次"
+      ],
+      "answer": "D",
+      "analysis": "has had two interviews since Monday。",
+      "difficulty": 2,
+      "tags": [
+        "读招聘短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "Lin has had two interviews since Monday. She had sent her résumé before the deadline arrived. The company will employ her provided that the references arrive this week. The next interview will take place on Friday. 截止日期到来时，简历是什么状态？",
+      "options": [
+        "已经寄出",
+        "还没写",
+        "周五才寄",
+        "公司拒绝接收"
+      ],
+      "answer": "A",
+      "analysis": "had sent her résumé before the deadline arrived。",
+      "difficulty": 2,
+      "tags": [
+        "读招聘短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "Lin has had two interviews since Monday. She had sent her résumé before the deadline arrived. The company will employ her provided that the references arrive this week. The next interview will take place on Friday. 公司雇用她的条件是什么？",
+      "options": [
+        "她再写一份简历",
+        "推荐信本周寄到",
+        "面试改到周一",
+        "没有条件"
+      ],
+      "answer": "B",
+      "analysis": "provided that the references arrive this week。",
+      "difficulty": 3,
+      "tags": [
+        "读招聘短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "Lin has had two interviews since Monday. She had sent her résumé before the deadline arrived. The company will employ her provided that the references arrive this week. The next interview will take place on Friday. 下一次面试在什么时候？",
+      "options": [
+        "周一以前",
+        "截止日期当天已经结束",
+        "周五",
+        "短文没写时间"
+      ],
+      "answer": "C",
+      "analysis": "will take place on Friday。",
+      "difficulty": 3,
+      "tags": [
+        "读招聘短文"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "要点：周一起已有两次面试、截止日期前寄出了简历、只要推荐信本周到就会被雇用。哪一句三个要点都有？",
+      "options": [
+        "She has had two interviews since Monday, she had sent the résumé before the deadline, and they will employ her provided that the references arrive this week",
+        "She had an interview",
+        "The résumé was sent",
+        "References matter"
+      ],
+      "answer": "A",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写申请邮件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "邮件里表示下一次面试在周五，哪一句正确？",
+      "options": [
+        "The next interview took place on Friday",
+        "The next interview will take place on Friday",
+        "The next interview has taken place on Friday",
+        "The next interview takes place on Friday last year"
+      ],
+      "answer": "B",
+      "analysis": "周五还未到，用 will take place。",
+      "difficulty": 2,
+      "tags": [
+        "写申请邮件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为邮件的第一句？",
+      "options": [
+        "I am write to apply for the post",
+        "I am writing to applying for the post",
+        "I am writing to apply for the post",
+        "I am writing to applys for the post"
+      ],
+      "answer": "C",
+      "analysis": "申请邮件可以先说明目的。",
+      "difficulty": 3,
+      "tags": [
+        "写申请邮件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "表示只要通过面试就可以开始，哪一句正确？",
+      "options": [
+        "You can start so that you pass the interview",
+        "You started yesterday provided that you pass",
+        "Provided that you passed, you can start next week as a past failure",
+        "You can start provided that you pass the interview"
+      ],
+      "answer": "D",
+      "analysis": "provided that you pass 是开始工作的条件。",
+      "difficulty": 3,
+      "tags": [
+        "写申请邮件"
+      ],
+      "source": "教材同步 · 选择性必修第四册 第5单元 Launching Your Career",
+      "id": "english-h3-r07-选择性必修第四册-p2-044"
+    }
+  ]
+}

@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "g9",
+  "id": "r06-九年级全册",
+  "title": "九年级全册",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「月饼」？",
+      "options": [
+        "mooncake",
+        "lantern",
+        "stranger",
+        "relative"
+      ],
+      "answer": "A",
+      "analysis": "mooncake 的意思是月饼。",
+      "difficulty": 2,
+      "tags": [
+        "节日食物"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「lantern」的中文意思是哪一个？",
+      "options": [
+        "月饼",
+        "灯笼",
+        "陌生人",
+        "亲属"
+      ],
+      "answer": "B",
+      "analysis": "lantern 的意思是灯笼。",
+      "difficulty": 2,
+      "tags": [
+        "节日食物"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「陌生人」的单词。",
+      "options": [
+        "mooncake",
+        "lantern",
+        "stranger",
+        "relative"
+      ],
+      "answer": "C",
+      "analysis": "表示陌生人的单词是 stranger。",
+      "difficulty": 3,
+      "tags": [
+        "节日食物"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「亲属」？",
+      "options": [
+        "mooncake",
+        "lantern",
+        "stranger",
+        "relative"
+      ],
+      "answer": "D",
+      "analysis": "relative 的意思是亲属。",
+      "difficulty": 3,
+      "tags": [
+        "节日食物"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-004"
+    },
+    {
+      "type": "single",
+      "stem": "想说中秋节人们赏月，哪一句合适？",
+      "options": [
+        "People admires the moon on Mid-Autumn Festival.",
+        "People admire the moon in Mid-Autumn Festival.",
+        "People admire moon the on festival.",
+        "People admire the moon on Mid-Autumn Festival."
+      ],
+      "answer": "D",
+      "analysis": "on Mid-Autumn Festival，谓语用 admire。",
+      "difficulty": 2,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-005"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方是否喜欢月饼，哪一句合适？",
+      "options": [
+        "Do you like mooncakes?",
+        "Do you like mooncake are?",
+        "Are you like mooncakes?",
+        "Do you likes mooncakes?"
+      ],
+      "answer": "A",
+      "analysis": "Do you like。",
+      "difficulty": 2,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-006"
+    },
+    {
+      "type": "single",
+      "stem": "I wonder if they will have a party. 这句在说什么？",
+      "options": [
+        "我确定他们昨天聚过",
+        "我想知道他们是否会聚会",
+        "如果聚会就一定取消",
+        "我不关心聚会"
+      ],
+      "answer": "B",
+      "analysis": "wonder if 表示想知道是否。",
+      "difficulty": 3,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-007"
+    },
+    {
+      "type": "single",
+      "stem": "亲属们聚在一起，哪一句合适？",
+      "options": [
+        "The relatives gets together.",
+        "The relative get together as a plural verb error.",
+        "The relatives get together.",
+        "The relatives are get together."
+      ],
+      "answer": "C",
+      "analysis": "relatives 用 get。",
+      "difficulty": 3,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-008"
+    },
+    {
+      "type": "single",
+      "stem": "Li Mei thinks that mooncakes are delicious. Her family admires the moon at night. 她觉得月饼怎么样？",
+      "options": [
+        "很好吃",
+        "很难吃",
+        "太咸",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "mooncakes are delicious。",
+      "difficulty": 2,
+      "tags": [
+        "读中秋短文"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-009"
+    },
+    {
+      "type": "single",
+      "stem": "Li Mei thinks that mooncakes are delicious. Her family admires the moon at night. 晚上做什么？",
+      "options": [
+        "赛龙舟",
+        "赏月",
+        "打扫卫生",
+        "去医院"
+      ],
+      "answer": "B",
+      "analysis": "admires the moon。",
+      "difficulty": 2,
+      "tags": [
+        "读中秋短文"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-010"
+    },
+    {
+      "type": "single",
+      "stem": "I don't know whether Tom will come. He is in another city. 确定 Tom 会来吗？",
+      "options": [
+        "确定会来",
+        "他已经到了",
+        "不确定",
+        "他不喜欢灯笼所以不来是写明的"
+      ],
+      "answer": "C",
+      "analysis": "don't know whether。",
+      "difficulty": 3,
+      "tags": [
+        "读中秋短文"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-011"
+    },
+    {
+      "type": "single",
+      "stem": "Her family admires the moon at night. 哪一句和短文一致？",
+      "options": [
+        "The family eats breakfast at night only.",
+        "Tom has already arrived.",
+        "Li Mei hates mooncakes.",
+        "The family watches the moon at night."
+      ],
+      "answer": "D",
+      "analysis": "晚上赏月。",
+      "difficulty": 3,
+      "tags": [
+        "读中秋短文"
+      ],
+      "source": "教材同步 · 九年级全册 第2单元 I think that mooncakes are delicious",
+      "id": "english-g9-r06-九年级全册-012"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「执照」？",
+      "options": [
+        "safety",
+        "license",
+        "society",
+        "choice"
+      ],
+      "answer": "B",
+      "analysis": "license 的意思是执照。",
+      "difficulty": 2,
+      "tags": [
+        "青少年规则"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-013"
+    },
+    {
+      "type": "single",
+      "stem": "「safety」的中文意思是哪一个？",
+      "options": [
+        "执照",
+        "社会",
+        "安全",
+        "选择"
+      ],
+      "answer": "C",
+      "analysis": "safety 的意思是安全。",
+      "difficulty": 2,
+      "tags": [
+        "青少年规则"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-014"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「社会」的单词。",
+      "options": [
+        "license",
+        "safety",
+        "choice",
+        "society"
+      ],
+      "answer": "D",
+      "analysis": "表示社会的单词是 society。",
+      "difficulty": 3,
+      "tags": [
+        "青少年规则"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「选择」？",
+      "options": [
+        "choice",
+        "license",
+        "safety",
+        "society"
+      ],
+      "answer": "A",
+      "analysis": "choice 的意思是选择。",
+      "difficulty": 3,
+      "tags": [
+        "青少年规则"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-016"
+    },
+    {
+      "type": "single",
+      "stem": "青少年应该被允许选择自己的衣服。哪一句正确？",
+      "options": [
+        "Teenagers should be allowed choose their own clothes.",
+        "Teenagers should be allowed to choosing their own clothes.",
+        "Teenagers should be allowed to choose their own clothes.",
+        "Teenagers should allowed to choose their own clothes."
+      ],
+      "answer": "C",
+      "analysis": "be allowed to choose。",
+      "difficulty": 2,
+      "tags": [
+        "be allowed to"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-017"
+    },
+    {
+      "type": "single",
+      "stem": "我不被允许熬夜。哪一句正确？",
+      "options": [
+        "I am not allowed stay up late.",
+        "I am not allowed to staying up late.",
+        "I not allowed to stay up late.",
+        "I am not allowed to stay up late."
+      ],
+      "answer": "D",
+      "analysis": "am not allowed to stay。",
+      "difficulty": 2,
+      "tags": [
+        "be allowed to"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-018"
+    },
+    {
+      "type": "single",
+      "stem": "be allowed to 的意思是哪一个？",
+      "options": [
+        "被允许",
+        "不得不拒绝",
+        "过去习惯",
+        "正在允许别人"
+      ],
+      "answer": "A",
+      "analysis": "allowed 是被动，to 后面接动作。",
+      "difficulty": 3,
+      "tags": [
+        "be allowed to"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-019"
+    },
+    {
+      "type": "single",
+      "stem": "十六岁的学生被允许开车吗？哪一句是正确问句？",
+      "options": [
+        "Do sixteen-year-olds allowed to drive?",
+        "Are sixteen-year-olds allowed to drive?",
+        "Are sixteen-year-olds allowed drive?",
+        "Are sixteen-year-olds allow to drive?"
+      ],
+      "answer": "B",
+      "analysis": "Are ... allowed to drive。",
+      "difficulty": 3,
+      "tags": [
+        "be allowed to"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-020"
+    },
+    {
+      "type": "single",
+      "stem": "你不同意十六岁开车，哪一句合适？",
+      "options": [
+        "I don't think sixteen-year-olds should be allowed drive.",
+        "I am not think they should be allowed to drive.",
+        "I don't think they should allowed to drive.",
+        "I don't think sixteen-year-olds should be allowed to drive."
+      ],
+      "answer": "D",
+      "analysis": "don't think ... should be allowed to drive。",
+      "difficulty": 2,
+      "tags": [
+        "讨论是否允许"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-021"
+    },
+    {
+      "type": "single",
+      "stem": "安全重要，哪一句合适？",
+      "options": [
+        "Safety is important.",
+        "Safety are important.",
+        "Safety is importance.",
+        "The safety is important than."
+      ],
+      "answer": "A",
+      "analysis": "Safety is important。",
+      "difficulty": 2,
+      "tags": [
+        "讨论是否允许"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-022"
+    },
+    {
+      "type": "single",
+      "stem": "想说这是他们自己的选择，哪一句合适？",
+      "options": [
+        "It is their own choices one.",
+        "It is their own choice.",
+        "It are their own choice.",
+        "It is they own choice."
+      ],
+      "answer": "B",
+      "analysis": "their own choice。",
+      "difficulty": 3,
+      "tags": [
+        "讨论是否允许"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-023"
+    },
+    {
+      "type": "single",
+      "stem": "I agree with the rule. 这句表示什么？",
+      "options": [
+        "这条规则不存在",
+        "我还没读规则",
+        "同意这条规则",
+        "我要求取消所有规则以外的同意"
+      ],
+      "answer": "C",
+      "analysis": "agree with 表示同意。",
+      "difficulty": 3,
+      "tags": [
+        "讨论是否允许"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-024"
+    },
+    {
+      "type": "single",
+      "stem": "Students are not allowed to use phones in class. They are allowed to use them after school. 课上可以用手机吗？",
+      "options": [
+        "不可以",
+        "可以",
+        "只可以听歌",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "are not allowed to use phones in class。",
+      "difficulty": 2,
+      "tags": [
+        "读规则意见"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-025"
+    },
+    {
+      "type": "single",
+      "stem": "Students are not allowed to use phones in class. They are allowed to use them after school. 放学后呢？",
+      "options": [
+        "不可以",
+        "可以",
+        "只能看不能碰",
+        "必须上交"
+      ],
+      "answer": "B",
+      "analysis": "allowed to use them after school。",
+      "difficulty": 2,
+      "tags": [
+        "读规则意见"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-026"
+    },
+    {
+      "type": "single",
+      "stem": "Anna thinks sixteen-year-olds should be allowed to choose their clothes. Her father disagrees. 谁不同意？",
+      "options": [
+        "Anna",
+        "老师已经同意开车",
+        "她的父亲",
+        "两个人都同意"
+      ],
+      "answer": "C",
+      "analysis": "Her father disagrees。",
+      "difficulty": 3,
+      "tags": [
+        "读规则意见"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-027"
+    },
+    {
+      "type": "single",
+      "stem": "Her father disagrees. 哪一句和短文一致？",
+      "options": [
+        "Both of them disagree with choice.",
+        "Students may use phones in class.",
+        "Anna's father agrees with her.",
+        "Anna and her father do not have the same opinion."
+      ],
+      "answer": "D",
+      "analysis": "父亲不同意 Anna。",
+      "difficulty": 3,
+      "tags": [
+        "读规则意见"
+      ],
+      "source": "教材同步 · 九年级全册 第7单元 Teenagers should be allowed to choose thei",
+      "id": "english-g9-r06-九年级全册-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「谁的」？",
+      "options": [
+        "attend",
+        "whose",
+        "valuable",
+        "picnic"
+      ],
+      "answer": "B",
+      "analysis": "whose 的意思是谁的。",
+      "difficulty": 2,
+      "tags": [
+        "物品主人"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-029"
+    },
+    {
+      "type": "single",
+      "stem": "「attend」的中文意思是哪一个？",
+      "options": [
+        "谁的",
+        "贵重的",
+        "参加",
+        "野餐"
+      ],
+      "answer": "C",
+      "analysis": "attend 的意思是参加。",
+      "difficulty": 2,
+      "tags": [
+        "物品主人"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「贵重的」的单词。",
+      "options": [
+        "whose",
+        "attend",
+        "picnic",
+        "valuable"
+      ],
+      "answer": "D",
+      "analysis": "表示贵重的的单词是 valuable。",
+      "difficulty": 3,
+      "tags": [
+        "物品主人"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「野餐」？",
+      "options": [
+        "picnic",
+        "whose",
+        "attend",
+        "valuable"
+      ],
+      "answer": "A",
+      "analysis": "picnic 的意思是野餐。",
+      "difficulty": 3,
+      "tags": [
+        "物品主人"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-032"
+    },
+    {
+      "type": "single",
+      "stem": "吉他上面有 Carla 的名字，一定是她的。哪一句正确？",
+      "options": [
+        "The guitar must is Carla's.",
+        "The guitar must be Carla.",
+        "The guitar must be Carla's.",
+        "The guitar can be Carla's as a weak guess in this sure case."
+      ],
+      "answer": "C",
+      "analysis": "把握大时用 must be。",
+      "difficulty": 2,
+      "tags": [
+        "must 表示推测"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-033"
+    },
+    {
+      "type": "single",
+      "stem": "他不可能在野餐，我看见他在图书馆。哪一句正确？",
+      "options": [
+        "He must be at the picnic although I see him in the library.",
+        "He can't is at the picnic.",
+        "He must not to be at the picnic.",
+        "He can't be at the picnic."
+      ],
+      "answer": "D",
+      "analysis": "有相反证据时用 can't be。",
+      "difficulty": 2,
+      "tags": [
+        "must 表示推测"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-034"
+    },
+    {
+      "type": "single",
+      "stem": "must 在这里表示什么？",
+      "options": [
+        "很有把握的推测",
+        "过去的义务已经完成",
+        "礼貌的请求",
+        "正在进行的被动"
+      ],
+      "answer": "A",
+      "analysis": "must be 表示一定是。",
+      "difficulty": 3,
+      "tags": [
+        "must 表示推测"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-035"
+    },
+    {
+      "type": "single",
+      "stem": "这本贵重的书是谁的？名字是 Tom。哪一句合适？",
+      "options": [
+        "It must belongs to Tom.",
+        "It must belong to Tom.",
+        "It must belong Tom.",
+        "It can't belong to Tom because the name is Tom."
+      ],
+      "answer": "B",
+      "analysis": "must belong to。",
+      "difficulty": 3,
+      "tags": [
+        "must 表示推测"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-036"
+    },
+    {
+      "type": "single",
+      "stem": "想问这是谁的书包，哪一句合适？",
+      "options": [
+        "Who's backpack is this owner?",
+        "Whose backpack this is?",
+        "Who backpack is this?",
+        "Whose backpack is this?"
+      ],
+      "answer": "D",
+      "analysis": "Whose backpack is this。",
+      "difficulty": 2,
+      "tags": [
+        "推测物品归属"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-037"
+    },
+    {
+      "type": "single",
+      "stem": "你很确定是 Mary 的，应怎么说？",
+      "options": [
+        "It must be Mary's.",
+        "It must Mary's.",
+        "It can be Mary's if we are completely sure.",
+        "It must is Mary's."
+      ],
+      "answer": "A",
+      "analysis": "must be Mary's。",
+      "difficulty": 2,
+      "tags": [
+        "推测物品归属"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-038"
+    },
+    {
+      "type": "single",
+      "stem": "CD 上是流行乐，Mary 喜欢流行乐。哪一句合适？",
+      "options": [
+        "It must belong Mary.",
+        "It must belong to Mary.",
+        "It must belongs to Mary.",
+        "It can't belong to Mary because she likes pop."
+      ],
+      "answer": "B",
+      "analysis": "must belong to Mary。",
+      "difficulty": 3,
+      "tags": [
+        "推测物品归属"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-039"
+    },
+    {
+      "type": "single",
+      "stem": "想说他在参加野餐，所以不在这里，哪一句合适？",
+      "options": [
+        "He must attending the picnic.",
+        "He must be attend the picnic.",
+        "He must be attending the picnic.",
+        "He can be attending the picnic as a certain fact."
+      ],
+      "answer": "C",
+      "analysis": "must be attending。",
+      "difficulty": 3,
+      "tags": [
+        "推测物品归属"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-040"
+    },
+    {
+      "type": "single",
+      "stem": "The notebook has Anna's name on it. It must be hers. 笔记本是谁的？",
+      "options": [
+        "Anna 的",
+        "Tom 的",
+        "老师的",
+        "无人认领"
+      ],
+      "answer": "A",
+      "analysis": "Anna's name，must be hers。",
+      "difficulty": 2,
+      "tags": [
+        "读推测短文"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-041"
+    },
+    {
+      "type": "single",
+      "stem": "The toy truck can't be Mary's. She does not like trucks. 玩具卡车是 Mary 的吗？",
+      "options": [
+        "一定是",
+        "不是",
+        "可能是因为她喜欢",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "can't be Mary's。",
+      "difficulty": 2,
+      "tags": [
+        "读推测短文"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-042"
+    },
+    {
+      "type": "single",
+      "stem": "Somebody is attending a picnic. The volleyball must belong to that person. 排球和谁有关？",
+      "options": [
+        "Anna 的笔记本",
+        "Mary 的卡车",
+        "正在参加野餐的那个人",
+        "图书馆"
+      ],
+      "answer": "C",
+      "analysis": "belong to that person。",
+      "difficulty": 3,
+      "tags": [
+        "读推测短文"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-043"
+    },
+    {
+      "type": "single",
+      "stem": "The notebook has Anna's name on it. 哪一句和短文一致？",
+      "options": [
+        "Mary owns the toy truck.",
+        "The volleyball is Anna's notebook.",
+        "The notebook has no name.",
+        "Anna owns the notebook."
+      ],
+      "answer": "D",
+      "analysis": "名字在笔记本上。",
+      "difficulty": 3,
+      "tags": [
+        "读推测短文"
+      ],
+      "source": "教材同步 · 九年级全册 第8单元 It must belong to Carla",
+      "id": "english-g9-r06-九年级全册-044"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「友谊」？",
+      "options": [
+        "king",
+        "friendship",
+        "pale",
+        "queen"
+      ],
+      "answer": "B",
+      "analysis": "friendship 的意思是友谊。",
+      "difficulty": 2,
+      "tags": [
+        "情绪反应"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-045"
+    },
+    {
+      "type": "single",
+      "stem": "「king」的中文意思是哪一个？",
+      "options": [
+        "友谊",
+        "苍白的",
+        "国王",
+        "王后"
+      ],
+      "answer": "C",
+      "analysis": "king 的意思是国王。",
+      "difficulty": 2,
+      "tags": [
+        "情绪反应"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-046"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「苍白的」的单词。",
+      "options": [
+        "friendship",
+        "king",
+        "queen",
+        "pale"
+      ],
+      "answer": "D",
+      "analysis": "表示苍白的的单词是 pale。",
+      "difficulty": 3,
+      "tags": [
+        "情绪反应"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-047"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「王后」？",
+      "options": [
+        "queen",
+        "friendship",
+        "king",
+        "pale"
+      ],
+      "answer": "A",
+      "analysis": "queen 的意思是王后。",
+      "difficulty": 3,
+      "tags": [
+        "情绪反应"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-048"
+    },
+    {
+      "type": "single",
+      "stem": "悲伤的电影让我哭。哪一句正确？",
+      "options": [
+        "Sad movies make me to cry.",
+        "Sad movies make me crying.",
+        "Sad movies make me cry.",
+        "Sad movies make me cried."
+      ],
+      "answer": "C",
+      "analysis": "make me cry，cry 用原形。",
+      "difficulty": 2,
+      "tags": [
+        "make 加宾语加动词原形"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-049"
+    },
+    {
+      "type": "single",
+      "stem": "这个消息让他高兴。哪一句正确？",
+      "options": [
+        "The news made him happily.",
+        "The news made him to happy.",
+        "The news made he happy.",
+        "The news made him happy."
+      ],
+      "answer": "D",
+      "analysis": "made him happy，happy 是形容词。",
+      "difficulty": 2,
+      "tags": [
+        "make 加宾语加动词原形"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-050"
+    },
+    {
+      "type": "single",
+      "stem": "make somebody do 里的 do 用什么形式？",
+      "options": [
+        "动词原形",
+        "to 加动词",
+        "动词 ing",
+        "过去式"
+      ],
+      "answer": "A",
+      "analysis": "make 后面的动词不带 to。",
+      "difficulty": 3,
+      "tags": [
+        "make 加宾语加动词原形"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-051"
+    },
+    {
+      "type": "single",
+      "stem": "国王的决定让王后很苍白。哪一句正确？",
+      "options": [
+        "The king's decision made the queen to pale.",
+        "The king's decision made the queen pale.",
+        "The king's decision made the queen palely.",
+        "The king's decision made the queen pales."
+      ],
+      "answer": "B",
+      "analysis": "made the queen pale。",
+      "difficulty": 3,
+      "tags": [
+        "make 加宾语加动词原形"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-052"
+    },
+    {
+      "type": "single",
+      "stem": "想说这部电影让你想哭，哪一句合适？",
+      "options": [
+        "The movie makes me to want to cry.",
+        "The movie makes me wanting to cry.",
+        "The movie makes me want cry.",
+        "The movie makes me want to cry."
+      ],
+      "answer": "D",
+      "analysis": "makes me want to cry。",
+      "difficulty": 2,
+      "tags": [
+        "表达电影感受"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-053"
+    },
+    {
+      "type": "single",
+      "stem": "想问这部电影怎么样，哪一句合适？",
+      "options": [
+        "What do you think of the movie?",
+        "What do you think the movie of?",
+        "How do you think of the movie is?",
+        "What are you think of the movie?"
+      ],
+      "answer": "A",
+      "analysis": "What do you think of。",
+      "difficulty": 2,
+      "tags": [
+        "表达电影感受"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-054"
+    },
+    {
+      "type": "single",
+      "stem": "友谊让她快乐，哪一句合适？",
+      "options": [
+        "Friendship makes her happily.",
+        "Friendship makes her happy.",
+        "Friendship make her happy.",
+        "Friendship makes she happy."
+      ],
+      "answer": "B",
+      "analysis": "makes her happy。",
+      "difficulty": 3,
+      "tags": [
+        "表达电影感受"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-055"
+    },
+    {
+      "type": "single",
+      "stem": "The king looks pale. 这句说明什么？",
+      "options": [
+        "国王很高兴",
+        "王后在笑",
+        "国王看上去脸色苍白",
+        "电影还没开始"
+      ],
+      "answer": "C",
+      "analysis": "looks pale。",
+      "difficulty": 3,
+      "tags": [
+        "表达电影感受"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-056"
+    },
+    {
+      "type": "single",
+      "stem": "The sad movie made Amy cry. It also made her think about friendship. 电影让 Amy 怎样了？",
+      "options": [
+        "哭了，并想到友谊",
+        "睡着了",
+        "离开了电影院而且没有哭",
+        "开始笑个不停"
+      ],
+      "answer": "A",
+      "analysis": "made Amy cry，think about friendship。",
+      "difficulty": 2,
+      "tags": [
+        "读观后感"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-057"
+    },
+    {
+      "type": "single",
+      "stem": "The sad movie made Amy cry. 她哭是因为什么？",
+      "options": [
+        "一个笑话",
+        "这部悲伤的电影",
+        "国王请她吃饭",
+        "短文没说原因"
+      ],
+      "answer": "B",
+      "analysis": "sad movie made Amy cry。",
+      "difficulty": 2,
+      "tags": [
+        "读观后感"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-058"
+    },
+    {
+      "type": "single",
+      "stem": "The story of the king and the queen made Ben sleepy. He did not cry. Ben 哭了吗？",
+      "options": [
+        "哭了",
+        "和 Amy 一起哭",
+        "没有",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "did not cry。",
+      "difficulty": 3,
+      "tags": [
+        "读观后感"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-059"
+    },
+    {
+      "type": "single",
+      "stem": "The story made Ben sleepy. 哪一句和观后感一致？",
+      "options": [
+        "Ben cried a lot.",
+        "Amy did not think about friendship.",
+        "The queen made Amy sleepy in the first text.",
+        "Ben felt sleepy because of the story."
+      ],
+      "answer": "D",
+      "analysis": "made Ben sleepy。",
+      "difficulty": 3,
+      "tags": [
+        "读观后感"
+      ],
+      "source": "教材同步 · 九年级全册 第11单元 Sad movies make me cry",
+      "id": "english-g9-r06-九年级全册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「出乎意料的」？",
+      "options": [
+        "backpack",
+        "unexpected",
+        "block",
+        "burn"
+      ],
+      "answer": "B",
+      "analysis": "unexpected 的意思是出乎意料的。",
+      "difficulty": 2,
+      "tags": [
+        "意外事件"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「backpack」的中文意思是哪一个？",
+      "options": [
+        "出乎意料的",
+        "街区",
+        "背包",
+        "燃烧"
+      ],
+      "answer": "C",
+      "analysis": "backpack 的意思是背包。",
+      "difficulty": 2,
+      "tags": [
+        "意外事件"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「街区」的单词。",
+      "options": [
+        "unexpected",
+        "backpack",
+        "burn",
+        "block"
+      ],
+      "answer": "D",
+      "analysis": "表示街区的单词是 block。",
+      "difficulty": 3,
+      "tags": [
+        "意外事件"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「燃烧」？",
+      "options": [
+        "burn",
+        "unexpected",
+        "backpack",
+        "block"
+      ],
+      "answer": "A",
+      "analysis": "burn 的意思是燃烧。",
+      "difficulty": 3,
+      "tags": [
+        "意外事件"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-064"
+    },
+    {
+      "type": "single",
+      "stem": "我到达之前，火车已经离开了。哪一句正确？",
+      "options": [
+        "The train has left when I arrived.",
+        "The train had left when I arrive.",
+        "The train had left when I arrived.",
+        "The train left when I had arrived as the earlier event."
+      ],
+      "answer": "C",
+      "analysis": "先离开用 had left，后到达用 arrived。",
+      "difficulty": 2,
+      "tags": [
+        "过去完成时"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-065"
+    },
+    {
+      "type": "single",
+      "stem": "到我起床时，哥哥已经走了。哪一句正确？",
+      "options": [
+        "By the time I got up, my brother has left.",
+        "By the time I got up, my brother had leave.",
+        "By the time I get up, my brother had left.",
+        "By the time I got up, my brother had left."
+      ],
+      "answer": "D",
+      "analysis": "had left 发生在 got up 之前。",
+      "difficulty": 2,
+      "tags": [
+        "过去完成时"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-066"
+    },
+    {
+      "type": "single",
+      "stem": "过去完成时的结构是哪一个？",
+      "options": [
+        "had 加过去分词",
+        "have 加动词 ing",
+        "was 加动词 ing",
+        "would 加动词原形"
+      ],
+      "answer": "A",
+      "analysis": "had done。",
+      "difficulty": 3,
+      "tags": [
+        "过去完成时"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-067"
+    },
+    {
+      "type": "single",
+      "stem": "她发现背包烧了，那是在她回来之前发生的。哪一句正确？",
+      "options": [
+        "She found that her backpack has burned.",
+        "She found that her backpack had burned.",
+        "She found that her backpack had burn.",
+        "She had found that her backpack burned first after she found it."
+      ],
+      "answer": "B",
+      "analysis": "burned 发生在 found 之前，用 had burned。",
+      "difficulty": 3,
+      "tags": [
+        "过去完成时"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-068"
+    },
+    {
+      "type": "single",
+      "stem": "想说你迟到是因为闹钟没响，哪一句合适？",
+      "options": [
+        "I was late because my alarm has not gone off.",
+        "I was late because my alarm had not went off.",
+        "I was late because my alarm did not had gone off.",
+        "I was late because my alarm had not gone off."
+      ],
+      "answer": "D",
+      "analysis": "had not gone off 在迟到之前。",
+      "difficulty": 2,
+      "tags": [
+        "叙述意外经过"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-069"
+    },
+    {
+      "type": "single",
+      "stem": "想说这完全出乎意料，哪一句合适？",
+      "options": [
+        "It was totally unexpected.",
+        "It was totally unexpectedness.",
+        "It were totally unexpected.",
+        "It was total unexpected."
+      ],
+      "answer": "A",
+      "analysis": "was totally unexpected。",
+      "difficulty": 2,
+      "tags": [
+        "叙述意外经过"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-070"
+    },
+    {
+      "type": "single",
+      "stem": "By the time I reached the airport, the plane had taken off. 飞机何时起飞？",
+      "options": [
+        "在我到达之后",
+        "在我到达机场之前",
+        "和我同时",
+        "第二天"
+      ],
+      "answer": "B",
+      "analysis": "had taken off 早于 reached。",
+      "difficulty": 3,
+      "tags": [
+        "叙述意外经过"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-071"
+    },
+    {
+      "type": "single",
+      "stem": "背包忘在家里了，哪一句合适？",
+      "options": [
+        "I have left my backpack at home before I noticed yesterday.",
+        "I had leave my backpack at home.",
+        "I had left my backpack at home.",
+        "I left my backpack at home after I found it missing first."
+      ],
+      "answer": "C",
+      "analysis": "had left 表示发现之前已经忘了。",
+      "difficulty": 3,
+      "tags": [
+        "叙述意外经过"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-072"
+    },
+    {
+      "type": "single",
+      "stem": "By the time Carl woke up, the bus had already left. He had forgotten to set the alarm. 哪件事更早？",
+      "options": [
+        "他忘记设闹钟，公共汽车也先离开了",
+        "他先醒来然后车才离开",
+        "车还在等他",
+        "闹钟先响了"
+      ],
+      "answer": "A",
+      "analysis": "had forgotten，had already left，然后才 woke up。",
+      "difficulty": 2,
+      "tags": [
+        "读意外故事"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-073"
+    },
+    {
+      "type": "single",
+      "stem": "By the time Carl woke up, the bus had already left. 他醒来时车还在吗？",
+      "options": [
+        "还在门口",
+        "已经离开了",
+        "还没来",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "had already left。",
+      "difficulty": 2,
+      "tags": [
+        "读意外故事"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-074"
+    },
+    {
+      "type": "single",
+      "stem": "When Nina got home, she found the kitchen had burned. The fire was unexpected. 她到家时发现什么？",
+      "options": [
+        "厨房正在新建",
+        "火还没开始",
+        "厨房已经烧过了",
+        "背包在燃烧但厨房没事"
+      ],
+      "answer": "C",
+      "analysis": "kitchen had burned。",
+      "difficulty": 3,
+      "tags": [
+        "读意外故事"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-075"
+    },
+    {
+      "type": "single",
+      "stem": "The fire was unexpected. 哪一句和故事一致？",
+      "options": [
+        "Carl caught the bus.",
+        "The kitchen burned after Nina arrived.",
+        "Carl had set the alarm.",
+        "Nina did not expect the fire."
+      ],
+      "answer": "D",
+      "analysis": "unexpected 说明她没有料到。",
+      "difficulty": 3,
+      "tags": [
+        "读意外故事"
+      ],
+      "source": "教材同步 · 九年级全册 第12单元 Life is full of the unexpected",
+      "id": "english-g9-r06-九年级全册-076"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「垃圾」？",
+      "options": [
+        "bottom",
+        "litter",
+        "coal",
+        "plastic"
+      ],
+      "answer": "B",
+      "analysis": "litter 的意思是垃圾。",
+      "difficulty": 2,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-077"
+    },
+    {
+      "type": "single",
+      "stem": "「bottom」的中文意思是哪一个？",
+      "options": [
+        "垃圾",
+        "煤",
+        "底部",
+        "塑料"
+      ],
+      "answer": "C",
+      "analysis": "bottom 的意思是底部。",
+      "difficulty": 2,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-078"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「煤」的单词。",
+      "options": [
+        "litter",
+        "bottom",
+        "plastic",
+        "coal"
+      ],
+      "answer": "D",
+      "analysis": "表示煤的单词是 coal。",
+      "difficulty": 3,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-079"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「塑料」？",
+      "options": [
+        "plastic",
+        "litter",
+        "bottom",
+        "coal"
+      ],
+      "answer": "A",
+      "analysis": "plastic 的意思是塑料。",
+      "difficulty": 3,
+      "tags": [
+        "环境保护"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-080"
+    },
+    {
+      "type": "single",
+      "stem": "我通常步行上学。哪一句正确？",
+      "options": [
+        "I usually walked to school every present day.",
+        "I am usually walk to school.",
+        "I usually walk to school.",
+        "I have walk to school every day."
+      ],
+      "answer": "C",
+      "analysis": "usually 说明习惯，用一般现在时 walk。",
+      "difficulty": 2,
+      "tags": [
+        "时态选择"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-081"
+    },
+    {
+      "type": "single",
+      "stem": "昨天我步行上学了。哪一句正确？",
+      "options": [
+        "I walk to school yesterday.",
+        "I have walked to school yesterday.",
+        "I was walk to school yesterday.",
+        "I walked to school yesterday."
+      ],
+      "answer": "D",
+      "analysis": "yesterday 用 walked。",
+      "difficulty": 2,
+      "tags": [
+        "时态选择"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-082"
+    },
+    {
+      "type": "single",
+      "stem": "现在我正在步行上学。哪一句正确？",
+      "options": [
+        "I am walking to school now.",
+        "I walk to school now as a finished past action.",
+        "I have walked to school now in this ongoing sentence.",
+        "I am walk to school now."
+      ],
+      "answer": "A",
+      "analysis": "now 而且动作正在进行，用 am walking。",
+      "difficulty": 3,
+      "tags": [
+        "时态选择"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-083"
+    },
+    {
+      "type": "single",
+      "stem": "到上月底，他们已经种了一千棵树。哪一句正确？",
+      "options": [
+        "They have planted one thousand trees by the end of last month.",
+        "They had planted one thousand trees by the end of last month.",
+        "They planted one thousand trees by the end of next month.",
+        "They had plant one thousand trees by the end of last month."
+      ],
+      "answer": "B",
+      "analysis": "by the end of last month 是过去的截止时间，用 had planted。",
+      "difficulty": 3,
+      "tags": [
+        "时态选择"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-084"
+    },
+    {
+      "type": "single",
+      "stem": "想说不该乱扔垃圾，哪一句合适？",
+      "options": [
+        "We should not to throw litter on the ground.",
+        "We should not throwing litter on the ground.",
+        "We not should throw litter on the ground.",
+        "We should not throw litter on the ground."
+      ],
+      "answer": "D",
+      "analysis": "should not throw。",
+      "difficulty": 2,
+      "tags": [
+        "谈论环保做法"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-085"
+    },
+    {
+      "type": "single",
+      "stem": "想说塑料对海洋有害，哪一句合适？",
+      "options": [
+        "Plastic is bad for the ocean.",
+        "Plastic are bad for the ocean.",
+        "Plastic is badly for the ocean.",
+        "Plastic is bad to the ocean bottom word."
+      ],
+      "answer": "A",
+      "analysis": "is bad for。",
+      "difficulty": 2,
+      "tags": [
+        "谈论环保做法"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-086"
+    },
+    {
+      "type": "single",
+      "stem": "我们可以少用煤。哪一句合适？",
+      "options": [
+        "We can use less coals as a countable pile.",
+        "We can use less coal.",
+        "We can to use less coal.",
+        "We can using less coal."
+      ],
+      "answer": "B",
+      "analysis": "can use less coal。",
+      "difficulty": 3,
+      "tags": [
+        "谈论环保做法"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-087"
+    },
+    {
+      "type": "single",
+      "stem": "The river was clean before. Now there is litter at the bottom. 这句在对比什么？",
+      "options": [
+        "河一直很干净",
+        "垃圾已经全部清除",
+        "以前干净，现在底部有垃圾",
+        "煤变成了塑料"
+      ],
+      "answer": "C",
+      "analysis": "was clean 和 now there is litter。",
+      "difficulty": 3,
+      "tags": [
+        "谈论环保做法"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-088"
+    },
+    {
+      "type": "single",
+      "stem": "Last year the river was clean. Now people throw plastic into it. 现在人们把什么扔进河里？",
+      "options": [
+        "塑料",
+        "煤块做成的船",
+        "树",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "throw plastic into it。",
+      "difficulty": 2,
+      "tags": [
+        "读环保倡议"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-089"
+    },
+    {
+      "type": "single",
+      "stem": "Last year the river was clean. Now people throw plastic into it. 去年河怎么样？",
+      "options": [
+        "充满垃圾",
+        "干净",
+        "干涸",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "was clean。",
+      "difficulty": 2,
+      "tags": [
+        "读环保倡议"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-090"
+    },
+    {
+      "type": "single",
+      "stem": "We should pick up litter and use less plastic. 倡议要我们做什么？",
+      "options": [
+        "多烧煤",
+        "把垃圾留在底部",
+        "捡垃圾并少用塑料",
+        "关闭所有河流"
+      ],
+      "answer": "C",
+      "analysis": "pick up litter and use less plastic。",
+      "difficulty": 3,
+      "tags": [
+        "读环保倡议"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-091"
+    },
+    {
+      "type": "single",
+      "stem": "We should pick up litter. 哪一句和倡议一致？",
+      "options": [
+        "People should throw more plastic.",
+        "The river was dirty last year.",
+        "Coal is the only topic.",
+        "People are asked to collect litter."
+      ],
+      "answer": "D",
+      "analysis": "pick up litter。",
+      "difficulty": 3,
+      "tags": [
+        "读环保倡议"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-092"
+    },
+    {
+      "type": "single",
+      "stem": "The city ___ dirty ten years ago. People have planted trees since then. 横线处选哪一个？",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "has"
+      ],
+      "answer": "B",
+      "analysis": "ten years ago 用 was。city 是单数。",
+      "difficulty": 2,
+      "tags": [
+        "完形填空"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-093"
+    },
+    {
+      "type": "single",
+      "stem": "We ___ not supposed to throw plastic into the river. 横线处选哪一个？",
+      "options": [
+        "is",
+        "be",
+        "are",
+        "were yesterday now"
+      ],
+      "answer": "C",
+      "analysis": "we 后面用 are supposed。",
+      "difficulty": 2,
+      "tags": [
+        "完形填空"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-094"
+    },
+    {
+      "type": "single",
+      "stem": "By the time the students arrived, the volunteers ___ already cleaned the park. 横线处选哪一个？",
+      "options": [
+        "have",
+        "has",
+        "did",
+        "had"
+      ],
+      "answer": "D",
+      "analysis": "arrived 之前已经打扫，用 had cleaned。",
+      "difficulty": 3,
+      "tags": [
+        "完形填空"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-095"
+    },
+    {
+      "type": "single",
+      "stem": "Music that we can dance ___ makes the trip fun. 横线处选哪一个？",
+      "options": [
+        "to",
+        "who",
+        "for to",
+        "which it"
+      ],
+      "answer": "A",
+      "analysis": "dance to music，关系词后保留 to。",
+      "difficulty": 3,
+      "tags": [
+        "完形填空"
+      ],
+      "source": "教材同步 · 九年级全册 第13单元 We're trying to save the earth",
+      "id": "english-g9-r06-九年级全册-096"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「调查」？",
+      "options": [
+        "standard",
+        "graduate",
+        "survey",
+        "ceremony"
+      ],
+      "answer": "C",
+      "analysis": "survey 的意思是调查。",
+      "difficulty": 2,
+      "tags": [
+        "毕业回忆"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-097"
+    },
+    {
+      "type": "single",
+      "stem": "「standard」的中文意思是哪一个？",
+      "options": [
+        "调查",
+        "毕业",
+        "典礼",
+        "标准"
+      ],
+      "answer": "D",
+      "analysis": "standard 的意思是标准。",
+      "difficulty": 2,
+      "tags": [
+        "毕业回忆"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-098"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「毕业」的单词。",
+      "options": [
+        "graduate",
+        "survey",
+        "standard",
+        "ceremony"
+      ],
+      "answer": "A",
+      "analysis": "表示毕业的单词是 graduate。",
+      "difficulty": 3,
+      "tags": [
+        "毕业回忆"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-099"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「典礼」？",
+      "options": [
+        "survey",
+        "ceremony",
+        "standard",
+        "graduate"
+      ],
+      "answer": "B",
+      "analysis": "ceremony 的意思是典礼。",
+      "difficulty": 3,
+      "tags": [
+        "毕业回忆"
+      ],
+      "source": "教材同步 · 九年级全册 第14单元 I remember meeting all of you in Grade 7",
+      "id": "english-g9-r06-九年级全册-100"
+    }
+  ]
+}

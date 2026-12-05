@@ -1,0 +1,730 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r04-选择性必修第一册-p2",
+  "title": "选择性必修第一册（2）",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "想说点头常常表示同意，哪一句合适？",
+      "options": [
+        "A nod often means agreement",
+        "A nod often mean agreement",
+        "An nod often means agreement",
+        "A nod often means agreemant"
+      ],
+      "answer": "A",
+      "analysis": "means agreement 用来解释手势。",
+      "difficulty": 2,
+      "tags": [
+        "描述肢体语言"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "想说我看见她皱了一下眉，强调全过程，哪一句合适？",
+      "options": [
+        "I saw her to frown",
+        "I saw her frown",
+        "I saw her frowned",
+        "Saw I her to frown"
+      ],
+      "answer": "B",
+      "analysis": "see her frown 省略 to。",
+      "difficulty": 2,
+      "tags": [
+        "描述肢体语言"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "想说客人被问候之后才坐下，哪一句合适？",
+      "options": [
+        "Having greeted, the guests were sat by the host",
+        "Greeted having been the guests sat",
+        "Having been greeted, the guests sat down",
+        "The guests sat, having greet"
+      ],
+      "answer": "C",
+      "analysis": "Having been greeted 表示先被问候。",
+      "difficulty": 3,
+      "tags": [
+        "描述肢体语言"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "想提醒对方距离太近，哪一句合适？",
+      "options": [
+        "Please keep an comfortable distance",
+        "Keep is an expression",
+        "Please keep a comfortible distance",
+        "Please keep a comfortable distance"
+      ],
+      "answer": "D",
+      "analysis": "祈使句 Please keep 用来提醒。",
+      "difficulty": 3,
+      "tags": [
+        "描述肢体语言"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "Having been greeted, the guests sat down. I saw the host nod, which I interpreted as agreement. A frown, however, made the speaker keep a greater distance. 客人坐下之前发生了什么？",
+      "options": [
+        "他们皱眉了",
+        "他们被问候了",
+        "他们离开了",
+        "他们点头拒绝了"
+      ],
+      "answer": "B",
+      "analysis": "Having been greeted 在 sat down 之前。",
+      "difficulty": 2,
+      "tags": [
+        "读肢体语言短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "Having been greeted, the guests sat down. I saw the host nod, which I interpreted as agreement. A frown, however, made the speaker keep a greater distance. 作者把点头理解成什么？",
+      "options": [
+        "拒绝",
+        "距离太远",
+        "同意",
+        "没有理解"
+      ],
+      "answer": "C",
+      "analysis": "短文写 interpreted as agreement。",
+      "difficulty": 2,
+      "tags": [
+        "读肢体语言短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "Having been greeted, the guests sat down. I saw the host nod, which I interpreted as agreement. A frown, however, made the speaker keep a greater distance. 皱眉让说话人做了什么？",
+      "options": [
+        "马上坐下",
+        "继续靠近",
+        "开始点头",
+        "保持更远的距离"
+      ],
+      "answer": "D",
+      "analysis": "短文写 keep a greater distance。",
+      "difficulty": 3,
+      "tags": [
+        "读肢体语言短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "Having been greeted, the guests sat down. I saw the host nod, which I interpreted as agreement. A frown, however, made the speaker keep a greater distance. 文中 which 更可能指什么？",
+      "options": [
+        "主人点头这件事",
+        "客人这个人",
+        "距离这个词",
+        "皱眉的人"
+      ],
+      "answer": "A",
+      "analysis": "which I interpreted 紧接 nod，指点头这个动作。",
+      "difficulty": 3,
+      "tags": [
+        "读肢体语言短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "要点：先被问候、点头表示同意、皱眉后拉开距离。哪一句三个要点都有？",
+      "options": [
+        "They sat down",
+        "A nod is a gesture",
+        "Having been greeted they sat down, a nod meant agreement, and a frown made the speaker keep a distance",
+        "Distance matters"
+      ],
+      "answer": "C",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写观察笔记"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "笔记里表示看见全过程，哪一句正确？",
+      "options": [
+        "I saw her to nod once",
+        "I saw her nodded once",
+        "Saw her I to nod",
+        "I saw her nod once"
+      ],
+      "answer": "D",
+      "analysis": "see her nod 不带 to。",
+      "difficulty": 2,
+      "tags": [
+        "写观察笔记"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为笔记的第一句？",
+      "options": [
+        "I watched how people used gestures",
+        "I watched how people used gesters",
+        "I watched how people used gesturres",
+        "I watched how did people use gestures"
+      ],
+      "answer": "A",
+      "analysis": "笔记可以先写 I watched how。",
+      "difficulty": 3,
+      "tags": [
+        "写观察笔记"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "被动句要还原 to，哪一句正确？",
+      "options": [
+        "He was noticed leave early",
+        "He was noticed to leave early",
+        "He was noticed to leaving early",
+        "Noticed was he leave"
+      ],
+      "answer": "B",
+      "analysis": "was noticed 后面用 to leave。",
+      "difficulty": 3,
+      "tags": [
+        "写观察笔记"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第4单元 Body Language",
+      "id": "english-h3-r04-选择性必修第一册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「农业」？",
+      "options": [
+        "crop",
+        "soil",
+        "harvest",
+        "agriculture"
+      ],
+      "answer": "D",
+      "analysis": "agriculture 的意思是农业。",
+      "difficulty": 2,
+      "tags": [
+        "农业"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "「crop」的中文意思是哪一个？",
+      "options": [
+        "作物",
+        "农业",
+        "土壤",
+        "收获"
+      ],
+      "answer": "A",
+      "analysis": "crop 的意思是作物。",
+      "difficulty": 2,
+      "tags": [
+        "农业"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「土壤」的单词。",
+      "options": [
+        "agriculture",
+        "soil",
+        "crop",
+        "harvest"
+      ],
+      "answer": "B",
+      "analysis": "表示土壤的单词是 soil。",
+      "difficulty": 3,
+      "tags": [
+        "农业"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「收获」？",
+      "options": [
+        "agriculture",
+        "crop",
+        "harvest",
+        "soil"
+      ],
+      "answer": "C",
+      "analysis": "harvest 的意思是收获。",
+      "difficulty": 3,
+      "tags": [
+        "农业"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「肥料」？",
+      "options": [
+        "fertilizer",
+        "irrigation",
+        "yield",
+        "organic"
+      ],
+      "answer": "A",
+      "analysis": "fertilizer 的意思是肥料。",
+      "difficulty": 2,
+      "tags": [
+        "耕作"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "「irrigation」的中文意思是哪一个？",
+      "options": [
+        "肥料",
+        "灌溉",
+        "产量",
+        "有机的"
+      ],
+      "answer": "B",
+      "analysis": "irrigation 的意思是灌溉。",
+      "difficulty": 2,
+      "tags": [
+        "耕作"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「产量」的单词。",
+      "options": [
+        "fertilizer",
+        "irrigation",
+        "yield",
+        "organic"
+      ],
+      "answer": "C",
+      "analysis": "表示产量的单词是 yield。",
+      "difficulty": 3,
+      "tags": [
+        "耕作"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「有机的」？",
+      "options": [
+        "fertilizer",
+        "irrigation",
+        "yield",
+        "organic"
+      ],
+      "answer": "D",
+      "analysis": "organic 的意思是有机的。",
+      "difficulty": 3,
+      "tags": [
+        "耕作"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "The crops are ___ tomorrow. 表示明天将被收割，横线处填哪一个？",
+      "options": [
+        "to harvest",
+        "to be harvested",
+        "harvesting",
+        "harvested be"
+      ],
+      "answer": "B",
+      "analysis": "作物是被收割的，用 to be harvested。",
+      "difficulty": 2,
+      "tags": [
+        "不定式的被动式"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "The soil needs to test",
+        "The soil needs to be test",
+        "The soil needs to be tested",
+        "The soil needs tested be"
+      ],
+      "answer": "C",
+      "analysis": "soil 是被检测的对象，用 to be tested。",
+      "difficulty": 2,
+      "tags": [
+        "不定式的被动式"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "There is a report ___ before Friday. 表示报告将被完成，横线处填哪一个？",
+      "options": [
+        "to finish",
+        "finishing",
+        "finished to",
+        "to be finished"
+      ],
+      "answer": "D",
+      "analysis": "report 是被完成的，定语用 to be finished。",
+      "difficulty": 3,
+      "tags": [
+        "不定式的被动式"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句把主动和被动用反了？",
+      "options": [
+        "The farmer is to be grown by the wheat",
+        "The wheat is to be grown by the farmer",
+        "The farmer hopes to grow wheat",
+        "The field is to be irrigated"
+      ],
+      "answer": "A",
+      "analysis": "被种植的是小麦，不是农民。",
+      "difficulty": 3,
+      "tags": [
+        "不定式的被动式"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "Weather ___, we will start the harvest. 表示如果天气允许，横线处填哪一个？",
+      "options": [
+        "permitted",
+        "permits",
+        "permitting",
+        "to permitting"
+      ],
+      "answer": "C",
+      "analysis": "weather 自己允许，用 permitting，这是独立主格。",
+      "difficulty": 2,
+      "tags": [
+        "独立主格"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "The work ___, the farmers went home. 表示工作已经被做完，横线处填哪一个？",
+      "options": [
+        "finishing",
+        "finish",
+        "to finish",
+        "finished"
+      ],
+      "answer": "D",
+      "analysis": "work 是被完成的，用 finished。",
+      "difficulty": 2,
+      "tags": [
+        "独立主格"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是独立主格而不是普通状语？",
+      "options": [
+        "The soil tested, they chose the fertilizer",
+        "Having tested the soil, they chose the fertilizer",
+        "Tested by them, the soil was poor",
+        "They tested the soil and chose the fertilizer"
+      ],
+      "answer": "A",
+      "analysis": "The soil tested 的逻辑主语 soil 和主句主语 they 不同。",
+      "difficulty": 3,
+      "tags": [
+        "独立主格"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "Time permitted, we will check if time allows us now as a person",
+        "Time permitting, we will check the irrigation",
+        "Permitting time, the clock left",
+        "Time permitting we will to check"
+      ],
+      "answer": "B",
+      "analysis": "Time permitting 表示如果时间允许。",
+      "difficulty": 3,
+      "tags": [
+        "独立主格"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "想说土壤需要被检测，哪一句合适？",
+      "options": [
+        "The soil needs to test the farmer",
+        "Tested to be needs the soil",
+        "Soil is testing the lab",
+        "The soil needs to be tested"
+      ],
+      "answer": "D",
+      "analysis": "needs to be tested 表示被检测。",
+      "difficulty": 2,
+      "tags": [
+        "说明农事过程"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "想说如果天气允许就开始收割，哪一句合适？",
+      "options": [
+        "Weather permitting, we will start the harvest",
+        "Weather permitted by us, the sky starts",
+        "Permitting weather we start to",
+        "Harvest permits the weather"
+      ],
+      "answer": "A",
+      "analysis": "Weather permitting 是独立主格。",
+      "difficulty": 2,
+      "tags": [
+        "说明农事过程"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "想说明有机肥可能提高产量，哪一句合适？",
+      "options": [
+        "Organic fertilizer may increased the yield",
+        "Organic fertilizer may increase the yield",
+        "Organic fertilizer may to increase the yield",
+        "Organic fertilizer may increases the yield"
+      ],
+      "answer": "B",
+      "analysis": "may increase 用来提出有依据的可能。",
+      "difficulty": 3,
+      "tags": [
+        "说明农事过程"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "想反驳过度施肥，哪一句合适？",
+      "options": [
+        "Damage can the soil fertilizer too",
+        "Fertilizer is always harmless",
+        "Too much fertilizer can damage the soil",
+        "Soil damages the sentence"
+      ],
+      "answer": "C",
+      "analysis": "can damage 说明反对的理由。",
+      "difficulty": 3,
+      "tags": [
+        "说明农事过程"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "The wheat is to be harvested next week. Soil samples need to be tested first. Weather permitting, the farmers will finish the work in three days. 小麦什么时候将被收割？",
+      "options": [
+        "下周",
+        "昨天",
+        "三年后",
+        "不会收割"
+      ],
+      "answer": "A",
+      "analysis": "短文写 next week。",
+      "difficulty": 2,
+      "tags": [
+        "读农业短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "The wheat is to be harvested next week. Soil samples need to be tested first. Weather permitting, the farmers will finish the work in three days. 什么需要先被检测？",
+      "options": [
+        "天气",
+        "土壤样本",
+        "农民",
+        "灌溉设备的价格"
+      ],
+      "answer": "B",
+      "analysis": "短文写 Soil samples need to be tested。",
+      "difficulty": 2,
+      "tags": [
+        "读农业短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "The wheat is to be harvested next week. Soil samples need to be tested first. Weather permitting, the farmers will finish the work in three days. 三天内做完取决于什么？",
+      "options": [
+        "检测已经失败",
+        "小麦自己决定",
+        "天气允许",
+        "没有条件"
+      ],
+      "answer": "C",
+      "analysis": "Weather permitting 表示取决于天气。",
+      "difficulty": 3,
+      "tags": [
+        "读农业短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "The wheat is to be harvested next week. Soil samples need to be tested first. Weather permitting, the farmers will finish the work in three days. 哪一件事是被做的而不是农民主动发出的动作？",
+      "options": [
+        "农民将完成工作",
+        "农民决定日期",
+        "短文没有被动",
+        "土壤样本被检测"
+      ],
+      "answer": "D",
+      "analysis": "samples need to be tested 是被动。farmers will finish 是主动。",
+      "difficulty": 3,
+      "tags": [
+        "读农业短文"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "要点：下周收割、先检测土壤、天气允许就三天做完。哪一句三个要点都有？",
+      "options": [
+        "The wheat is ripe",
+        "The wheat is to be harvested next week, the soil is to be tested first, and weather permitting they will finish in three days",
+        "Soil is important",
+        "Three days is short"
+      ],
+      "answer": "B",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写农事安排"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "安排里用不定式被动，哪一句正确？",
+      "options": [
+        "The field is to irrigate tonight",
+        "The field is to be irrigate tonight",
+        "The field is to be irrigated tonight",
+        "Irrigated is to the field be"
+      ],
+      "answer": "C",
+      "analysis": "is to be irrigated 表示将被灌溉。",
+      "difficulty": 2,
+      "tags": [
+        "写农事安排"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为安排的第一句？",
+      "options": [
+        "Here are the plan for the harvest",
+        "Here is the plans for the harvest",
+        "Here is plan for the harvest",
+        "Here is the plan for the harvest"
+      ],
+      "answer": "D",
+      "analysis": "安排可以先写 Here is the plan。",
+      "difficulty": 3,
+      "tags": [
+        "写农事安排"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是独立主格？",
+      "options": [
+        "Time permitting, we will test two more fields",
+        "Having time, we will test two more fields",
+        "We permit the time to test",
+        "Permitting, time tests us"
+      ],
+      "answer": "A",
+      "analysis": "Time permitting 的主语 time 和主句主语 we 不同。",
+      "difficulty": 3,
+      "tags": [
+        "写农事安排"
+      ],
+      "source": "教材同步 · 选择性必修第一册 第5单元 Working the Land",
+      "id": "english-h3-r04-选择性必修第一册-p2-040"
+    }
+  ]
+}

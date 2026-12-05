@@ -1,0 +1,1522 @@
+{
+  "subject": "english",
+  "grade": "g7",
+  "id": "r02-七年级下册-p2",
+  "title": "七年级下册（2）",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "Waiter: What would you like? Tom: I'd like a large bowl of mutton noodles. Tom 要什么面？",
+      "options": [
+        "牛肉面",
+        "白菜面",
+        "鸡蛋面",
+        "羊肉面"
+      ],
+      "answer": "D",
+      "analysis": "mutton noodles 是羊肉面。",
+      "difficulty": 2,
+      "tags": [
+        "读点餐对话"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "Waiter: What would you like? Tom: I'd like a large bowl of mutton noodles. 他要多大的碗？",
+      "options": [
+        "大碗",
+        "小碗",
+        "中碗",
+        "不要碗"
+      ],
+      "answer": "A",
+      "analysis": "a large bowl。",
+      "difficulty": 2,
+      "tags": [
+        "读点餐对话"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "Gina would like some cabbage dumplings. She would not like any meat. Gina 要肉吗？",
+      "options": [
+        "要羊肉",
+        "不要",
+        "要牛肉",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "would not like any meat。",
+      "difficulty": 3,
+      "tags": [
+        "读点餐对话"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "Gina would like some cabbage dumplings. 哪一句和短文一致？",
+      "options": [
+        "Gina wants mutton dumplings.",
+        "Gina wants a bowl of soup only.",
+        "Gina wants cabbage dumplings.",
+        "Gina does not want dumplings."
+      ],
+      "answer": "C",
+      "analysis": "cabbage dumplings 是白菜饺子。",
+      "difficulty": 3,
+      "tags": [
+        "读点餐对话"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「博物馆」？",
+      "options": [
+        "museum",
+        "farm",
+        "fire",
+        "flower"
+      ],
+      "answer": "A",
+      "analysis": "museum 的意思是博物馆。",
+      "difficulty": 2,
+      "tags": [
+        "旅行活动"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "「farm」的中文意思是哪一个？",
+      "options": [
+        "博物馆",
+        "农场",
+        "火；火灾",
+        "花"
+      ],
+      "answer": "B",
+      "analysis": "farm 的意思是农场。",
+      "difficulty": 2,
+      "tags": [
+        "旅行活动"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「火；火灾」的单词。",
+      "options": [
+        "museum",
+        "farm",
+        "fire",
+        "flower"
+      ],
+      "answer": "C",
+      "analysis": "表示火；火灾的单词是 fire。",
+      "difficulty": 3,
+      "tags": [
+        "旅行活动"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「花」？",
+      "options": [
+        "museum",
+        "farm",
+        "fire",
+        "flower"
+      ],
+      "answer": "D",
+      "analysis": "flower 的意思是花。",
+      "difficulty": 3,
+      "tags": [
+        "旅行活动"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "昨天的郊游很棒。哪一句正确？",
+      "options": [
+        "The school trip were great.",
+        "The school trip was great.",
+        "The school trip is great yesterday.",
+        "The school trip was greated."
+      ],
+      "answer": "B",
+      "analysis": "单数过去式用 was，不和 yesterday 一起用 is。",
+      "difficulty": 2,
+      "tags": [
+        "was 与 were"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "农民们当时很友好。哪一句正确？",
+      "options": [
+        "The farmers was friendly.",
+        "The farmers were friend.",
+        "The farmers were friendly.",
+        "The farmers are friendly yesterday."
+      ],
+      "answer": "C",
+      "analysis": "复数过去式用 were。",
+      "difficulty": 2,
+      "tags": [
+        "was 与 were"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "Was the weather good? 否定回答是哪一句？",
+      "options": [
+        "No, it weren't.",
+        "No, it didn't.",
+        "No, it isn't.",
+        "No, it wasn't."
+      ],
+      "answer": "D",
+      "analysis": "weather 用 it wasn't。",
+      "difficulty": 3,
+      "tags": [
+        "was 与 were"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "Were there any cows? 肯定回答是哪一句？",
+      "options": [
+        "Yes, there were.",
+        "Yes, there was.",
+        "Yes, there are.",
+        "Yes, they were cows yes."
+      ],
+      "answer": "A",
+      "analysis": "Were there 用 Yes, there were。",
+      "difficulty": 3,
+      "tags": [
+        "was 与 were"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "play 的过去式是哪一个？",
+      "options": [
+        "plaied",
+        "playd",
+        "played",
+        "playing"
+      ],
+      "answer": "C",
+      "analysis": "一般直接加 ed。",
+      "difficulty": 2,
+      "tags": [
+        "规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "stop 的过去式是哪一个？",
+      "options": [
+        "stoped",
+        "stopping",
+        "stops",
+        "stopped"
+      ],
+      "answer": "D",
+      "analysis": "重读闭音节末尾辅音双写再加 ed。",
+      "difficulty": 2,
+      "tags": [
+        "规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "study 的过去式是哪一个？",
+      "options": [
+        "studied",
+        "studyed",
+        "studed",
+        "studies"
+      ],
+      "answer": "A",
+      "analysis": "辅音加 y，变 i 再加 ed。",
+      "difficulty": 3,
+      "tags": [
+        "规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "昨天我们参观了博物馆。哪一句正确？",
+      "options": [
+        "We visit a museum yesterday.",
+        "We visited a museum yesterday.",
+        "We visited a museum tomorrow.",
+        "We visiting a museum yesterday."
+      ],
+      "answer": "B",
+      "analysis": "yesterday 和过去式 visited 一起用。",
+      "difficulty": 3,
+      "tags": [
+        "规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的 -ed 读 /ɪd/？",
+      "options": [
+        "played",
+        "stopped",
+        "cleaned",
+        "visited"
+      ],
+      "answer": "D",
+      "analysis": "visited 的 -ed 在 /t/ 后读 /ɪd/。",
+      "difficulty": 2,
+      "tags": [
+        "过去式 ed 的读音"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "stopped 的 -ed 和哪个词同类？",
+      "options": [
+        "watched",
+        "played",
+        "lived",
+        "needed"
+      ],
+      "answer": "A",
+      "analysis": "stopped 和 watched 的 -ed 都读 /t/。",
+      "difficulty": 2,
+      "tags": [
+        "过去式 ed 的读音"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "played 的 -ed 和哪个词同类？",
+      "options": [
+        "stopped",
+        "cleaned",
+        "watched",
+        "visited"
+      ],
+      "answer": "B",
+      "analysis": "played 和 cleaned 的 -ed 都读 /d/。",
+      "difficulty": 3,
+      "tags": [
+        "过去式 ed 的读音"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "needed 的词尾读什么？",
+      "options": [
+        "/t/",
+        "/d/",
+        "/ɪd/",
+        "不发音"
+      ],
+      "answer": "C",
+      "analysis": "needed 以 /d/ 结尾，-ed 读 /ɪd/。",
+      "difficulty": 3,
+      "tags": [
+        "过去式 ed 的读音"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方的郊游怎么样，哪一句合适？",
+      "options": [
+        "How was your school trip?",
+        "How is your school trip yesterday?",
+        "How were your school trip?",
+        "What was your school trip like did?"
+      ],
+      "answer": "A",
+      "analysis": "How was your school trip。",
+      "difficulty": 2,
+      "tags": [
+        "谈论一次旅行"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "郊游很有趣，应怎么说？",
+      "options": [
+        "It were interesting.",
+        "It was interesting.",
+        "It was interest.",
+        "It is interesting yesterday."
+      ],
+      "answer": "B",
+      "analysis": "It was interesting。",
+      "difficulty": 2,
+      "tags": [
+        "谈论一次旅行"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "Did you see any cows? 你看到了，应回答什么？",
+      "options": [
+        "Yes, I do.",
+        "Yes, I saw.",
+        "Yes, I did.",
+        "Yes, I was."
+      ],
+      "answer": "C",
+      "analysis": "Did 提问用 did 简答。",
+      "difficulty": 3,
+      "tags": [
+        "谈论一次旅行"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "想说我们给奶牛挤了奶，哪一句合适？",
+      "options": [
+        "We milk a cow yesterday.",
+        "We did milked a cow.",
+        "We milking a cow.",
+        "We milked a cow."
+      ],
+      "answer": "D",
+      "analysis": "milked 是过去式。",
+      "difficulty": 3,
+      "tags": [
+        "谈论一次旅行"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "June 5th. The trip was great. We visited a farm. We milked a cow and saw many flowers. 他们去了哪里？",
+      "options": [
+        "博物馆",
+        "农场",
+        "消防站",
+        "学校"
+      ],
+      "answer": "B",
+      "analysis": "visited a farm。",
+      "difficulty": 2,
+      "tags": [
+        "读旅行日记"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "June 5th. The trip was great. We visited a farm. We milked a cow and saw many flowers. 旅行感觉怎样？",
+      "options": [
+        "很糟糕",
+        "一般",
+        "很棒",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "was great。",
+      "difficulty": 2,
+      "tags": [
+        "读旅行日记"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "The weather was bad. It rained. We did not take any photos. 他们拍照了吗？",
+      "options": [
+        "拍了很多",
+        "只拍了花",
+        "短文没说",
+        "没有"
+      ],
+      "answer": "D",
+      "analysis": "did not take any photos。",
+      "difficulty": 3,
+      "tags": [
+        "读旅行日记"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "The weather was bad. It rained. 哪一句和日记一致？",
+      "options": [
+        "It rained and the weather was bad.",
+        "The weather was great.",
+        "They took many photos.",
+        "They milked a cow in this text."
+      ],
+      "answer": "A",
+      "analysis": "天气不好并且下了雨。这段没有写挤奶。",
+      "difficulty": 3,
+      "tags": [
+        "读旅行日记"
+      ],
+      "source": "教材同步 · 七年级下册 第7单元 A Day to Remember",
+      "id": "english-g7-r02-七年级下册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「湖」？",
+      "options": [
+        "beach",
+        "badminton",
+        "lake",
+        "visitor"
+      ],
+      "answer": "C",
+      "analysis": "lake 的意思是湖。",
+      "difficulty": 2,
+      "tags": [
+        "周末活动"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "「beach」的中文意思是哪一个？",
+      "options": [
+        "湖",
+        "羽毛球",
+        "游客",
+        "海滩"
+      ],
+      "answer": "D",
+      "analysis": "beach 的意思是海滩。",
+      "difficulty": 2,
+      "tags": [
+        "周末活动"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「羽毛球」的单词。",
+      "options": [
+        "badminton",
+        "lake",
+        "beach",
+        "visitor"
+      ],
+      "answer": "A",
+      "analysis": "表示羽毛球的单词是 badminton。",
+      "difficulty": 3,
+      "tags": [
+        "周末活动"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「游客」？",
+      "options": [
+        "lake",
+        "visitor",
+        "beach",
+        "badminton"
+      ],
+      "answer": "B",
+      "analysis": "visitor 的意思是游客。",
+      "difficulty": 3,
+      "tags": [
+        "周末活动"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "你上周打羽毛球了吗？哪一句正确？",
+      "options": [
+        "Did you played badminton last weekend?",
+        "Do you played badminton last weekend?",
+        "Did you played badminton last weekend now?",
+        "Did you play badminton last weekend?"
+      ],
+      "answer": "D",
+      "analysis": "Did 后面用动词原形 play。",
+      "difficulty": 2,
+      "tags": [
+        "Did 提问"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "Did he go to the beach? 否定回答是哪一句？",
+      "options": [
+        "No, he didn't.",
+        "No, he didn't went.",
+        "No, he doesn't.",
+        "No, he wasn't go."
+      ],
+      "answer": "A",
+      "analysis": "简答 No, he didn't，不再加动词。",
+      "difficulty": 2,
+      "tags": [
+        "Did 提问"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "她没有去湖边。哪一句正确？",
+      "options": [
+        "She didn't went to the lake.",
+        "She didn't go to the lake.",
+        "She doesn't went to the lake.",
+        "She didn't goes to the lake."
+      ],
+      "answer": "B",
+      "analysis": "didn't 后面用原形 go。",
+      "difficulty": 3,
+      "tags": [
+        "Did 提问"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "What did you do last weekend? 这句在问什么？",
+      "options": [
+        "上周末你将做什么",
+        "你周末通常做什么",
+        "上周末你做了什么",
+        "你正在做什么"
+      ],
+      "answer": "C",
+      "analysis": "did 加过去时间问已经做的事。",
+      "difficulty": 3,
+      "tags": [
+        "Did 提问"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "go 的过去式是哪一个？",
+      "options": [
+        "went",
+        "goed",
+        "goes",
+        "going"
+      ],
+      "answer": "A",
+      "analysis": "go 的过去式是 went。",
+      "difficulty": 2,
+      "tags": [
+        "不规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "see 的过去式是哪一个？",
+      "options": [
+        "seed",
+        "saw",
+        "seen",
+        "sawed"
+      ],
+      "answer": "B",
+      "analysis": "see 的过去式是 saw。",
+      "difficulty": 2,
+      "tags": [
+        "不规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "read 的过去式和原形拼写一样。哪一句正确？",
+      "options": [
+        "I readed an interesting book last night.",
+        "I reads an interesting book last night.",
+        "I read an interesting book last night.",
+        "I reading an interesting book last night."
+      ],
+      "answer": "C",
+      "analysis": "read 的过去式仍拼作 read，不写成 readed。",
+      "difficulty": 3,
+      "tags": [
+        "不规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "我们过得很愉快。哪一句正确？",
+      "options": [
+        "We haved a good time.",
+        "We has a good time yesterday.",
+        "We had have a good time.",
+        "We had a good time."
+      ],
+      "answer": "D",
+      "analysis": "have 的过去式是 had。",
+      "difficulty": 3,
+      "tags": [
+        "不规则动词过去式"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方上周末做了什么，哪一句合适？",
+      "options": [
+        "What did you did last weekend?",
+        "What did you do last weekend?",
+        "What do you do last weekend?",
+        "What did you last weekend?"
+      ],
+      "answer": "B",
+      "analysis": "What did you do。",
+      "difficulty": 2,
+      "tags": [
+        "谈论上周末"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "你去了海滩，应怎么说？",
+      "options": [
+        "I goed to the beach.",
+        "I go to the beach last weekend.",
+        "I went to the beach.",
+        "I went to the beach yesterday now."
+      ],
+      "answer": "C",
+      "analysis": "went 是 go 的过去式。",
+      "difficulty": 2,
+      "tags": [
+        "谈论上周末"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "Who did you go with? 这句在问什么？",
+      "options": [
+        "你去了哪里",
+        "你怎么去的",
+        "你星期几去的",
+        "你和谁一起去的"
+      ],
+      "answer": "D",
+      "analysis": "Who ... with 问同伴。",
+      "difficulty": 3,
+      "tags": [
+        "谈论上周末"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "想说访客们打了羽毛球，哪一句合适？",
+      "options": [
+        "The visitors played badminton.",
+        "The visitors play badminton last Sunday.",
+        "The visitors were played badminton.",
+        "The visitors plaied badminton."
+      ],
+      "answer": "A",
+      "analysis": "played 是 play 的过去式。",
+      "difficulty": 3,
+      "tags": [
+        "谈论上周末"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-044"
+    },
+    {
+      "type": "single",
+      "stem": "On Saturday morning I went to the lake with my father. We went fishing. 星期六上午他和谁去的？",
+      "options": [
+        "他的妈妈",
+        "同学",
+        "他的爸爸",
+        "游客"
+      ],
+      "answer": "C",
+      "analysis": "with my father。",
+      "difficulty": 2,
+      "tags": [
+        "读周末日记"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-045"
+    },
+    {
+      "type": "single",
+      "stem": "On Saturday morning I went to the lake with my father. We went fishing. 他们做了什么？",
+      "options": [
+        "打羽毛球",
+        "去海滩",
+        "参观农场",
+        "钓鱼"
+      ],
+      "answer": "D",
+      "analysis": "went fishing。",
+      "difficulty": 2,
+      "tags": [
+        "读周末日记"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-046"
+    },
+    {
+      "type": "single",
+      "stem": "On Sunday Lisa stayed at home and read a book. She did not play badminton. 她打羽毛球了吗？",
+      "options": [
+        "没有",
+        "打了",
+        "和爸爸打了",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "did not play badminton。",
+      "difficulty": 3,
+      "tags": [
+        "读周末日记"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-047"
+    },
+    {
+      "type": "single",
+      "stem": "On Sunday Lisa stayed at home and read a book. 哪一句和日记一致？",
+      "options": [
+        "Lisa went to the lake on Sunday.",
+        "Lisa read at home on Sunday.",
+        "Lisa played badminton.",
+        "Lisa did not read."
+      ],
+      "answer": "B",
+      "analysis": "stayed at home and read a book。",
+      "difficulty": 3,
+      "tags": [
+        "读周末日记"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-048"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「锻炼」？",
+      "options": [
+        "exercise",
+        "hardly",
+        "twice",
+        "Internet"
+      ],
+      "answer": "A",
+      "analysis": "exercise 的意思是锻炼。",
+      "difficulty": 2,
+      "tags": [
+        "运动习惯"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-049"
+    },
+    {
+      "type": "single",
+      "stem": "「hardly」的中文意思是哪一个？",
+      "options": [
+        "锻炼",
+        "几乎不",
+        "两次",
+        "互联网"
+      ],
+      "answer": "B",
+      "analysis": "hardly 的意思是几乎不。",
+      "difficulty": 2,
+      "tags": [
+        "运动习惯"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-050"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「两次」的单词。",
+      "options": [
+        "exercise",
+        "hardly",
+        "twice",
+        "Internet"
+      ],
+      "answer": "C",
+      "analysis": "表示两次的单词是 twice。",
+      "difficulty": 3,
+      "tags": [
+        "运动习惯"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-051"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「互联网」？",
+      "options": [
+        "exercise",
+        "hardly",
+        "twice",
+        "Internet"
+      ],
+      "answer": "D",
+      "analysis": "Internet 的意思是互联网。",
+      "difficulty": 3,
+      "tags": [
+        "运动习惯"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-052"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方多久锻炼一次，哪一句正确？",
+      "options": [
+        "How often you exercise?",
+        "How often do you exercise?",
+        "How long do you exercise once?",
+        "How far do you exercise?"
+      ],
+      "answer": "B",
+      "analysis": "How often 问频率，后面用助动词 do。",
+      "difficulty": 2,
+      "tags": [
+        "How often 问频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-053"
+    },
+    {
+      "type": "single",
+      "stem": "我一周两次。哪一句正确？",
+      "options": [
+        "I exercise two time a week.",
+        "I exercise twice week.",
+        "I exercise twice a week.",
+        "I exercise a twice week."
+      ],
+      "answer": "C",
+      "analysis": "twice a week 表示一周两次。",
+      "difficulty": 2,
+      "tags": [
+        "How often 问频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-054"
+    },
+    {
+      "type": "single",
+      "stem": "hardly ever 的意思是哪一个？",
+      "options": [
+        "每天",
+        "一周三次",
+        "只在昨天",
+        "几乎从不"
+      ],
+      "answer": "D",
+      "analysis": "hardly ever 表示频率非常低。",
+      "difficulty": 3,
+      "tags": [
+        "How often 问频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-055"
+    },
+    {
+      "type": "single",
+      "stem": "She uses the Internet every day. 这句说明什么？",
+      "options": [
+        "她每天上网",
+        "她几乎不上网",
+        "她一周上一次",
+        "她昨天没上网"
+      ],
+      "answer": "A",
+      "analysis": "every day 是每天。",
+      "difficulty": 3,
+      "tags": [
+        "How often 问频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-056"
+    },
+    {
+      "type": "single",
+      "stem": "医生问你多久运动一次，哪一句是这个问题？",
+      "options": [
+        "How old do you exercise?",
+        "What time is exercise yesterday?",
+        "How often do you exercise?",
+        "How many exercise are you?"
+      ],
+      "answer": "C",
+      "analysis": "How often 用来问习惯的频率。",
+      "difficulty": 2,
+      "tags": [
+        "谈论锻炼频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-057"
+    },
+    {
+      "type": "single",
+      "stem": "你几乎不喝牛奶，应怎么说？",
+      "options": [
+        "I hardly ever drank milk tomorrow.",
+        "I hard ever drink milk.",
+        "I hardly ever drinking milk.",
+        "I hardly ever drink milk."
+      ],
+      "answer": "D",
+      "analysis": "hardly ever 放在实义动词前面。",
+      "difficulty": 2,
+      "tags": [
+        "谈论锻炼频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-058"
+    },
+    {
+      "type": "single",
+      "stem": "对方回答 Three times a week. 这是在说什么？",
+      "options": [
+        "一周三次",
+        "三点钟",
+        "三公里",
+        "三个人"
+      ],
+      "answer": "A",
+      "analysis": "times a week 表示每周几次。",
+      "difficulty": 3,
+      "tags": [
+        "谈论锻炼频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-059"
+    },
+    {
+      "type": "single",
+      "stem": "想建议对方多运动，哪一句合适？",
+      "options": [
+        "You should exercises more.",
+        "You should exercise more.",
+        "You should to exercise more.",
+        "You should exercising more."
+      ],
+      "answer": "B",
+      "analysis": "should 后面用动词原形。",
+      "difficulty": 3,
+      "tags": [
+        "谈论锻炼频率"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-060"
+    },
+    {
+      "type": "single",
+      "stem": "Jack exercises every day. Mary exercises twice a week. Peter hardly ever exercises. 谁每天锻炼？",
+      "options": [
+        "Mary",
+        "Peter",
+        "没有人",
+        "Jack"
+      ],
+      "answer": "D",
+      "analysis": "Jack exercises every day。",
+      "difficulty": 2,
+      "tags": [
+        "读锻炼调查"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-061"
+    },
+    {
+      "type": "single",
+      "stem": "Jack exercises every day. Mary exercises twice a week. Peter hardly ever exercises. 谁几乎不锻炼？",
+      "options": [
+        "Peter",
+        "Jack",
+        "Mary",
+        "三个人一样"
+      ],
+      "answer": "A",
+      "analysis": "Peter hardly ever exercises。",
+      "difficulty": 2,
+      "tags": [
+        "读锻炼调查"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-062"
+    },
+    {
+      "type": "single",
+      "stem": "Mary uses the Internet once a week. She reads books every night. 她多久上一次网？",
+      "options": [
+        "每天",
+        "一周一次",
+        "几乎从不",
+        "一周两次"
+      ],
+      "answer": "B",
+      "analysis": "once a week。",
+      "difficulty": 3,
+      "tags": [
+        "读锻炼调查"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-063"
+    },
+    {
+      "type": "single",
+      "stem": "Mary uses the Internet once a week. She reads books every night. 哪一句和短文一致？",
+      "options": [
+        "Mary never reads.",
+        "Mary uses the Internet every day.",
+        "Mary reads every night.",
+        "Mary hardly ever reads."
+      ],
+      "answer": "C",
+      "analysis": "reads books every night。",
+      "difficulty": 3,
+      "tags": [
+        "读锻炼调查"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-064"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「皇帝」？",
+      "options": [
+        "emperor",
+        "stupid",
+        "stone",
+        "weak"
+      ],
+      "answer": "A",
+      "analysis": "emperor 的意思是皇帝。",
+      "difficulty": 2,
+      "tags": [
+        "故事用词"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-065"
+    },
+    {
+      "type": "single",
+      "stem": "「stupid」的中文意思是哪一个？",
+      "options": [
+        "皇帝",
+        "愚蠢的",
+        "石头",
+        "虚弱的"
+      ],
+      "answer": "B",
+      "analysis": "stupid 的意思是愚蠢的。",
+      "difficulty": 2,
+      "tags": [
+        "故事用词"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-066"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「石头」的单词。",
+      "options": [
+        "emperor",
+        "stupid",
+        "stone",
+        "weak"
+      ],
+      "answer": "C",
+      "analysis": "表示石头的单词是 stone。",
+      "difficulty": 3,
+      "tags": [
+        "故事用词"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-067"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「虚弱的」？",
+      "options": [
+        "emperor",
+        "stupid",
+        "stone",
+        "weak"
+      ],
+      "answer": "D",
+      "analysis": "weak 的意思是虚弱的。",
+      "difficulty": 3,
+      "tags": [
+        "故事用词"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-068"
+    },
+    {
+      "type": "single",
+      "stem": "故事开头，哪一句合适？",
+      "options": [
+        "Once upon a time, there is an old man yesterday.",
+        "Once upon a time, there were an old man.",
+        "Once upon a time, there was a old man.",
+        "Once upon a time, there was an old man."
+      ],
+      "answer": "D",
+      "analysis": "there was an old man。",
+      "difficulty": 2,
+      "tags": [
+        "复述故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-069"
+    },
+    {
+      "type": "single",
+      "stem": "老人一直试着移山。哪一句合适？",
+      "options": [
+        "The old man kept trying to move the mountain.",
+        "The old man kept try to move the mountain.",
+        "The old man kept to trying move the mountain.",
+        "The old man kept trying move the mountain."
+      ],
+      "answer": "A",
+      "analysis": "kept trying to move。",
+      "difficulty": 2,
+      "tags": [
+        "复述故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-070"
+    },
+    {
+      "type": "single",
+      "stem": "别人觉得这很愚蠢，应怎么说？",
+      "options": [
+        "Other people thought it is stupid yesterday.",
+        "Other people thought it was stupid.",
+        "Other people think it was stupid now past.",
+        "Other people thought it were stupid."
+      ],
+      "answer": "B",
+      "analysis": "thought it was stupid。",
+      "difficulty": 3,
+      "tags": [
+        "复述故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-071"
+    },
+    {
+      "type": "single",
+      "stem": "想说他没有放弃，哪一句合适？",
+      "options": [
+        "He did not gave up.",
+        "He did not giving up.",
+        "He did not give up.",
+        "He not gave up."
+      ],
+      "answer": "C",
+      "analysis": "did not give up。",
+      "difficulty": 3,
+      "tags": [
+        "复述故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-072"
+    },
+    {
+      "type": "single",
+      "stem": "An old man tried to move the mountains. His family kept working every day. 老人想做什么？",
+      "options": [
+        "移走大山",
+        "建造宫殿",
+        "寻找皇帝",
+        "离开村庄"
+      ],
+      "answer": "A",
+      "analysis": "move the mountains。",
+      "difficulty": 2,
+      "tags": [
+        "读神话故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-073"
+    },
+    {
+      "type": "single",
+      "stem": "An old man tried to move the mountains. His family kept working every day. 家人怎样？",
+      "options": [
+        "马上放弃",
+        "每天继续干活",
+        "只看不干",
+        "搬走了"
+      ],
+      "answer": "B",
+      "analysis": "kept working every day。",
+      "difficulty": 2,
+      "tags": [
+        "读神话故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-074"
+    },
+    {
+      "type": "single",
+      "stem": "A god thought the man was weak, but he sent two gods to help. 谁来帮忙？",
+      "options": [
+        "皇帝",
+        "邻居",
+        "两位神",
+        "没有人"
+      ],
+      "answer": "C",
+      "analysis": "two gods to help。",
+      "difficulty": 3,
+      "tags": [
+        "读神话故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-075"
+    },
+    {
+      "type": "single",
+      "stem": "A god thought the man was weak, but he sent two gods to help. 哪一句和故事一致？",
+      "options": [
+        "The man gave up at once.",
+        "The family never worked.",
+        "The god refused to help.",
+        "The gods came to help the man."
+      ],
+      "answer": "D",
+      "analysis": "sent two gods to help。",
+      "difficulty": 3,
+      "tags": [
+        "读神话故事"
+      ],
+      "source": "教材同步 · 七年级下册 第8单元 Once upon a Time",
+      "id": "english-g7-r02-七年级下册-p2-076"
+    },
+    {
+      "type": "single",
+      "stem": "— Is this your ball? — Yes, it's ____.",
+      "options": [
+        "my",
+        "me",
+        "I",
+        "mine"
+      ],
+      "answer": "D",
+      "analysis": "it's 后面单独用 mine。",
+      "difficulty": 2,
+      "tags": [
+        "名词性物主代词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-077"
+    },
+    {
+      "type": "single",
+      "stem": "His running shoes are new, but ____ are old. 我的鞋旧。",
+      "options": [
+        "I",
+        "mine",
+        "me",
+        "my"
+      ],
+      "answer": "B",
+      "analysis": "mine = my shoes。",
+      "difficulty": 2,
+      "tags": [
+        "名词性物主代词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-078"
+    },
+    {
+      "type": "single",
+      "stem": "The red bag is ____. 红包是她的。",
+      "options": [
+        "hers'",
+        "hers",
+        "her",
+        "she"
+      ],
+      "answer": "B",
+      "analysis": "句末单独用 hers。",
+      "difficulty": 3,
+      "tags": [
+        "名词性物主代词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-079"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句正确？",
+      "options": [
+        "Our club is bigger than their.",
+        "Our club is bigger than theirs.",
+        "Ours club is bigger than theirs.",
+        "Our club is bigger than them club."
+      ],
+      "answer": "B",
+      "analysis": "theirs = their club。",
+      "difficulty": 3,
+      "tags": [
+        "名词性物主代词"
+      ],
+      "source": "教材同步 · 七年级下册 第3单元 Keep Fit",
+      "id": "english-g7-r02-七年级下册-p2-080"
+    },
+    {
+      "type": "single",
+      "stem": "— Do you like apples or bananas? — ____",
+      "options": [
+        "Yes, I do.",
+        "No, I don't.",
+        "Yes, I like.",
+        "I like bananas."
+      ],
+      "answer": "D",
+      "analysis": "选择疑问句不用 yes 或 no 回答。",
+      "difficulty": 2,
+      "tags": [
+        "选择疑问句"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-081"
+    },
+    {
+      "type": "single",
+      "stem": "用 or 连接，选出正确的选择疑问句。",
+      "options": [
+        "Is it a carrot or a potato?",
+        "Is it a carrot and a potato?",
+        "It is a carrot or a potato?",
+        "Is it a carrot but a potato?"
+      ],
+      "answer": "A",
+      "analysis": "or 连接两个选项，句子用疑问语序。",
+      "difficulty": 2,
+      "tags": [
+        "选择疑问句"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-082"
+    },
+    {
+      "type": "single",
+      "stem": "Which is healthier, fruit ____ candy?",
+      "options": [
+        "but",
+        "and",
+        "so",
+        "or"
+      ],
+      "answer": "D",
+      "analysis": "Which ..., A or B 问哪一个。",
+      "difficulty": 3,
+      "tags": [
+        "选择疑问句"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-083"
+    },
+    {
+      "type": "single",
+      "stem": "Do you eat breakfast at home or at school? 这句问的是？",
+      "options": [
+        "几点吃早饭",
+        "早饭吃什么",
+        "吃不吃早饭",
+        "在哪里吃早饭"
+      ],
+      "answer": "D",
+      "analysis": "or 前后是两个地点。",
+      "difficulty": 3,
+      "tags": [
+        "选择疑问句"
+      ],
+      "source": "教材同步 · 七年级下册 第4单元 Eat Well",
+      "id": "english-g7-r02-七年级下册-p2-084"
+    }
+  ]
+}

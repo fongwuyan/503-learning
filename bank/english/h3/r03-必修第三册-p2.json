@@ -1,0 +1,802 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r03-必修第三册-p2",
+  "title": "必修第三册（2）",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "The teacher made us ___ the report. 横线处填哪一个？",
+      "options": [
+        "rewrite",
+        "to rewrite",
+        "rewriting",
+        "rewrote"
+      ],
+      "answer": "A",
+      "analysis": "make 加宾语后面的不定式省略 to。",
+      "difficulty": 2,
+      "tags": [
+        "省略 to 的不定式"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "We were made check the data",
+        "We were made to check the data",
+        "We were made checking the data",
+        "We made to were check"
+      ],
+      "answer": "B",
+      "analysis": "主动 make sb do，被动要还原 to：were made to check。",
+      "difficulty": 2,
+      "tags": [
+        "省略 to 的不定式"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "I saw the rocket ___. 表示看见火箭升空，且不带 to，横线处填哪一个？",
+      "options": [
+        "to rise",
+        "rose",
+        "rise",
+        "risen"
+      ],
+      "answer": "C",
+      "analysis": "see 后面作宾补的不定式省略 to，用 rise。",
+      "difficulty": 3,
+      "tags": [
+        "省略 to 的不定式"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句必须保留 to？",
+      "options": [
+        "Let me wear a helmet",
+        "I heard her sing",
+        "They made him wait",
+        "It is important to wear a helmet"
+      ],
+      "answer": "D",
+      "analysis": "important 后面的不定式不能省略 to。let、hear、make 后面可以省略。",
+      "difficulty": 3,
+      "tags": [
+        "省略 to 的不定式"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "想说成为宇航员很难，哪一句合适？",
+      "options": [
+        "Difficult to become is it an astronaut",
+        "It is difficult to become an astronaut",
+        "Become an astronaut difficult",
+        "It difficult become"
+      ],
+      "answer": "B",
+      "analysis": "It is difficult to become 用 it 作形式主语。",
+      "difficulty": 2,
+      "tags": [
+        "谈论航天计划"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "想说老师让我们查卫星资料，哪一句合适？",
+      "options": [
+        "The teacher made us to check the satellite data",
+        "The teacher made us checking data",
+        "The teacher made us check the satellite data",
+        "Made the teacher us to check"
+      ],
+      "answer": "C",
+      "analysis": "make us 后面用动词原形 check。",
+      "difficulty": 2,
+      "tags": [
+        "谈论航天计划"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "想说明这次任务是进入轨道，哪一句合适？",
+      "options": [
+        "The mission is enter to orbit",
+        "Orbit is to mission",
+        "To enter orbit the mission is it",
+        "The mission is to enter orbit"
+      ],
+      "answer": "D",
+      "analysis": "表语可以用 to enter orbit。",
+      "difficulty": 3,
+      "tags": [
+        "谈论航天计划"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "想邀请同学一起看火箭发射，哪一句合适？",
+      "options": [
+        "Shall we watch the rocket launch",
+        "Shall we watching the rocket launch",
+        "Shall we to watch the rocket launch",
+        "We watched tomorrow"
+      ],
+      "answer": "A",
+      "analysis": "邀请用 Shall we watch。",
+      "difficulty": 3,
+      "tags": [
+        "谈论航天计划"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "It is not easy to become an astronaut. The next mission is to test a new satellite. Our teacher made us read a short article about gravity. 成为宇航员容易吗？",
+      "options": [
+        "非常容易",
+        "短文没有说",
+        "不容易",
+        "只有儿童容易"
+      ],
+      "answer": "C",
+      "analysis": "短文写 It is not easy。",
+      "difficulty": 2,
+      "tags": [
+        "读航天短文"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "It is not easy to become an astronaut. The next mission is to test a new satellite. Our teacher made us read a short article about gravity. 下一次任务是什么？",
+      "options": [
+        "登陆太阳",
+        "取消重力",
+        "修理灯笼",
+        "测试一颗新卫星"
+      ],
+      "answer": "D",
+      "analysis": "短文写 to test a new satellite。",
+      "difficulty": 2,
+      "tags": [
+        "读航天短文"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "It is not easy to become an astronaut. The next mission is to test a new satellite. Our teacher made us read a short article about gravity. 老师让学生做什么？",
+      "options": [
+        "读一篇关于重力的短文",
+        "发射火箭",
+        "省略头盔",
+        "写密码"
+      ],
+      "answer": "A",
+      "analysis": "短文写 made us read a short article about gravity。",
+      "difficulty": 3,
+      "tags": [
+        "读航天短文"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "It is not easy to become an astronaut. The next mission is to test a new satellite. Our teacher made us read a short article about gravity. 哪一句和短文一致？",
+      "options": [
+        "The teacher made the students to read an article",
+        "The teacher made the students read an article",
+        "Becoming an astronaut is easy",
+        "The mission is to close the school"
+      ],
+      "answer": "B",
+      "analysis": "make us read 不带 to。",
+      "difficulty": 3,
+      "tags": [
+        "读航天短文"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "要点：成为宇航员不容易、任务是测试卫星、老师让我们阅读。哪一句三个要点都有？",
+      "options": [
+        "It is not easy",
+        "Satellites are useful",
+        "We like space",
+        "It is not easy to become an astronaut, the mission is to test a satellite, and the teacher made us read"
+      ],
+      "answer": "D",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写航天笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "笔记里用形式主语，哪一句正确？",
+      "options": [
+        "It takes courage to join a mission",
+        "It takes courage join a mission",
+        "Takes it courage to join",
+        "Courage takes to join it a mission"
+      ],
+      "answer": "A",
+      "analysis": "It takes courage to join 才完整。",
+      "difficulty": 2,
+      "tags": [
+        "写航天笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为笔记标题？",
+      "options": [
+        "What I learning about the mission",
+        "What I learned about the mission",
+        "What I leerned about the mission",
+        "What I have learn about the mission"
+      ],
+      "answer": "B",
+      "analysis": "标题可以是 What I learned about the mission。",
+      "difficulty": 3,
+      "tags": [
+        "写航天笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "被动句里要还原 to，哪一句正确？",
+      "options": [
+        "We were made rewrite the notes",
+        "We were made rewriting the notes",
+        "We were made to rewrite the notes",
+        "Were made we rewrite to"
+      ],
+      "answer": "C",
+      "analysis": "were made 后面用 to rewrite。",
+      "difficulty": 3,
+      "tags": [
+        "写航天笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「价值」？",
+      "options": [
+        "value",
+        "wealth",
+        "loan",
+        "bargain"
+      ],
+      "answer": "A",
+      "analysis": "value 的意思是价值。",
+      "difficulty": 2,
+      "tags": [
+        "金钱与价值"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "「wealth」的中文意思是哪一个？",
+      "options": [
+        "价值",
+        "财富",
+        "贷款",
+        "便宜货"
+      ],
+      "answer": "B",
+      "analysis": "wealth 的意思是财富。",
+      "difficulty": 2,
+      "tags": [
+        "金钱与价值"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「贷款」的单词。",
+      "options": [
+        "value",
+        "wealth",
+        "loan",
+        "bargain"
+      ],
+      "answer": "C",
+      "analysis": "表示贷款的单词是 loan。",
+      "difficulty": 3,
+      "tags": [
+        "金钱与价值"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「便宜货」？",
+      "options": [
+        "value",
+        "wealth",
+        "loan",
+        "bargain"
+      ],
+      "answer": "D",
+      "analysis": "bargain 的意思是便宜货。",
+      "difficulty": 3,
+      "tags": [
+        "金钱与价值"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「值得的」？",
+      "options": [
+        "budget",
+        "worth",
+        "debt",
+        "charity"
+      ],
+      "answer": "B",
+      "analysis": "worth 的意思是值得的。",
+      "difficulty": 2,
+      "tags": [
+        "消费选择"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "「budget」的中文意思是哪一个？",
+      "options": [
+        "值得的",
+        "债务",
+        "预算",
+        "慈善机构"
+      ],
+      "answer": "C",
+      "analysis": "budget 的意思是预算。",
+      "difficulty": 2,
+      "tags": [
+        "消费选择"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「债务」的单词。",
+      "options": [
+        "worth",
+        "budget",
+        "charity",
+        "debt"
+      ],
+      "answer": "D",
+      "analysis": "表示债务的单词是 debt。",
+      "difficulty": 3,
+      "tags": [
+        "消费选择"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「慈善机构」？",
+      "options": [
+        "charity",
+        "worth",
+        "budget",
+        "debt"
+      ],
+      "answer": "A",
+      "analysis": "charity 的意思是慈善机构。",
+      "difficulty": 3,
+      "tags": [
+        "消费选择"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "包已经不在桌上。她当时一定是带走了。哪一句合适？",
+      "options": [
+        "She must take it",
+        "She must has taken it",
+        "She must have taken it",
+        "She must had taken it"
+      ],
+      "answer": "C",
+      "analysis": "对过去的肯定推测用 must have taken。",
+      "difficulty": 2,
+      "tags": [
+        "情态动词加 have done"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "他当时本可以求助，却没有。哪一句合适？",
+      "options": [
+        "He could ask for help yesterday now",
+        "He could has asked for help",
+        "He can have asked tomorrow",
+        "He could have asked for help"
+      ],
+      "answer": "D",
+      "analysis": "本来可以做却没做，用 could have asked。",
+      "difficulty": 2,
+      "tags": [
+        "情态动词加 have done"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "你当时不该借那么多钱。哪一句合适？",
+      "options": [
+        "You should not have borrowed so much",
+        "You should not borrowed so much",
+        "You should not have borrow so much",
+        "You must not to have borrowed"
+      ],
+      "answer": "A",
+      "analysis": "本不该做用 should not have borrowed。",
+      "difficulty": 3,
+      "tags": [
+        "情态动词加 have done"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示对过去没有把握的推测？",
+      "options": [
+        "The wallet must be on the bus now",
+        "The wallet could have been lost on the bus",
+        "The wallet can lost",
+        "The wallet should loses"
+      ],
+      "answer": "B",
+      "analysis": "could have been lost 是对过去可能性的推测。",
+      "difficulty": 3,
+      "tags": [
+        "情态动词加 have done"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "我宁愿你现在把真相告诉我。哪一句正确？",
+      "options": [
+        "I would rather you tell me the truth now",
+        "I would rather you to tell me",
+        "I would rather you had tell me now",
+        "I would rather you told me the truth now"
+      ],
+      "answer": "D",
+      "analysis": "would rather 从句表示与现在相反时用过去式 told。",
+      "difficulty": 2,
+      "tags": [
+        "would rather 的虚拟"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示宁愿自己当时没买？",
+      "options": [
+        "I would rather I had not bought it",
+        "I would rather I did not bought it",
+        "I would rather not buying it yesterday",
+        "I would rather I buy it not"
+      ],
+      "answer": "A",
+      "analysis": "与过去事实相反用 had not bought。",
+      "difficulty": 2,
+      "tags": [
+        "would rather 的虚拟"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "She would rather ___ at home than go out. 横线处填哪一个？",
+      "options": [
+        "staying",
+        "stay",
+        "to stay",
+        "stayed"
+      ],
+      "answer": "B",
+      "analysis": "would rather 后面直接接原形时用 stay than go。",
+      "difficulty": 3,
+      "tags": [
+        "would rather 的虚拟"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句用了从句里的过去式？",
+      "options": [
+        "I would rather to come tomorrow",
+        "I would rather coming tomorrow",
+        "I would rather you came tomorrow",
+        "I rather would you to come"
+      ],
+      "answer": "C",
+      "analysis": "you came 是从句里的过去式，表示愿望。",
+      "difficulty": 3,
+      "tags": [
+        "would rather 的虚拟"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "想说这件便宜货不值得买，哪一句合适？",
+      "options": [
+        "This bargain is not worth buying",
+        "This bargain is not worth to buy",
+        "Worth buying is not this",
+        "This bargain are not worth buying"
+      ],
+      "answer": "A",
+      "analysis": "worth 后面接 buying。",
+      "difficulty": 2,
+      "tags": [
+        "谈论价值和消费"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "想推测钱包一定是落在公交车上了，哪一句合适？",
+      "options": [
+        "You must leave the wallet on the bus yesterday",
+        "You must have left the wallet on the bus",
+        "You must had left the wallet",
+        "Must have you left the wallet"
+      ],
+      "answer": "B",
+      "analysis": "对过去的推测用 must have left。",
+      "difficulty": 2,
+      "tags": [
+        "谈论价值和消费"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "想建议先做预算再借钱，哪一句合适？",
+      "options": [
+        "You should have make a budget tomorrow",
+        "You should maked a budget before you take a loan",
+        "You should make a budget before you take a loan",
+        "You should to make a budget before you take a loan"
+      ],
+      "answer": "C",
+      "analysis": "建议用 You should make a budget。",
+      "difficulty": 3,
+      "tags": [
+        "谈论价值和消费"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "想说明把一部分钱捐给慈善更有价值，哪一句合适？",
+      "options": [
+        "Giving some money to charity are of greater value",
+        "Give some money to charity is of greater value",
+        "Giving some money to charrity is of greater value",
+        "Giving some money to charity is of greater value"
+      ],
+      "answer": "D",
+      "analysis": "is of greater value 用来比较价值。",
+      "difficulty": 3,
+      "tags": [
+        "谈论价值和消费"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "Tom bought a coat because it looked like a bargain. Later he found a hole in it. His sister said he should have checked the pockets and kept to his budget. Tom 为什么买那件外套？",
+      "options": [
+        "它很贵",
+        "它看起来像便宜货",
+        "姐姐要求他买",
+        "衣服没有洞"
+      ],
+      "answer": "B",
+      "analysis": "短文写 it looked like a bargain。",
+      "difficulty": 2,
+      "tags": [
+        "读消费短文"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "Tom bought a coat because it looked like a bargain. Later he found a hole in it. His sister said he should have checked the pockets and kept to his budget. 后来他发现了什么？",
+      "options": [
+        "一笔贷款",
+        "一件奖牌",
+        "一个洞",
+        "一张车票"
+      ],
+      "answer": "C",
+      "analysis": "短文写 a hole。",
+      "difficulty": 2,
+      "tags": [
+        "读消费短文"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "Tom bought a coat because it looked like a bargain. Later he found a hole in it. His sister said he should have checked the pockets and kept to his budget. 姐姐认为他当时应该做什么？",
+      "options": [
+        "再买一件",
+        "把衣服捐掉",
+        "什么都不做",
+        "检查口袋并坚持预算"
+      ],
+      "answer": "D",
+      "analysis": "短文写 should have checked the pockets and kept to his budget。",
+      "difficulty": 3,
+      "tags": [
+        "读消费短文"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "Tom bought a coat because it looked like a bargain. Later he found a hole in it. His sister said he should have checked the pockets and kept to his budget. 哪一句和短文一致？",
+      "options": [
+        "He should have checked the coat",
+        "He must check the coat tomorrow in the past",
+        "The coat had no hole",
+        "His sister bought the coat"
+      ],
+      "answer": "A",
+      "analysis": "should have checked 表示当时该做却没做。",
+      "difficulty": 3,
+      "tags": [
+        "读消费短文"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "要点：看起来便宜、后来有洞、当时该检查。哪一句三个要点都有？",
+      "options": [
+        "It looked cheap",
+        "There was a hole",
+        "It looked like a bargain, but there was a hole, and I should have checked it",
+        "Budgets are useful"
+      ],
+      "answer": "C",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写消费反思"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "反思里表示当时不该借款，哪一句正确？",
+      "options": [
+        "I should not took the loan",
+        "I should not have take the loan",
+        "I must not to have take",
+        "I should not have taken the loan"
+      ],
+      "answer": "D",
+      "analysis": "should not have taken 表示本不该借。",
+      "difficulty": 2,
+      "tags": [
+        "写消费反思"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为反思的第一句？",
+      "options": [
+        "I learned a lesson about value",
+        "I learned an lesson about value",
+        "I learning a lesson about value",
+        "I leerned a lesson about value"
+      ],
+      "answer": "A",
+      "analysis": "反思开头可以写 I learned a lesson。",
+      "difficulty": 3,
+      "tags": [
+        "写消费反思"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "宁愿当时没买，哪一句正确？",
+      "options": [
+        "I would rather I did not bought the coat",
+        "I would rather I had not bought the coat",
+        "I would rather not buying the coat yesterday",
+        "Rather I would bought not"
+      ],
+      "answer": "B",
+      "analysis": "与过去事实相反用 had not bought。",
+      "difficulty": 3,
+      "tags": [
+        "写消费反思"
+      ],
+      "source": "教材同步 · 必修第三册 第5单元 The Value of Money",
+      "id": "english-h3-r03-必修第三册-p2-044"
+    }
+  ]
+}

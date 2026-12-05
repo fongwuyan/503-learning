@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "h2",
+  "id": "r02-必修第二册",
+  "title": "必修第二册",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「遗产」？",
+      "options": [
+        "preserve",
+        "relic",
+        "heritage",
+        "dynasty"
+      ],
+      "answer": "C",
+      "analysis": "heritage 的意思是遗产。",
+      "difficulty": 2,
+      "tags": [
+        "文化遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「preserve」的中文意思是哪一个？",
+      "options": [
+        "遗产",
+        "遗物",
+        "朝代",
+        "保护"
+      ],
+      "answer": "D",
+      "analysis": "preserve 的意思是保护。",
+      "difficulty": 2,
+      "tags": [
+        "文化遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「遗物」的单词。",
+      "options": [
+        "relic",
+        "heritage",
+        "preserve",
+        "dynasty"
+      ],
+      "answer": "A",
+      "analysis": "表示遗物的单词是 relic。",
+      "difficulty": 3,
+      "tags": [
+        "文化遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「朝代」？",
+      "options": [
+        "heritage",
+        "dynasty",
+        "preserve",
+        "relic"
+      ],
+      "answer": "B",
+      "analysis": "dynasty 的意思是朝代。",
+      "difficulty": 3,
+      "tags": [
+        "文化遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-004"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「修复」？",
+      "options": [
+        "damage",
+        "ancient",
+        "site",
+        "restore"
+      ],
+      "answer": "D",
+      "analysis": "restore 的意思是修复。",
+      "difficulty": 2,
+      "tags": [
+        "保护文物"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-005"
+    },
+    {
+      "type": "single",
+      "stem": "「damage」的中文意思是哪一个？",
+      "options": [
+        "损坏",
+        "修复",
+        "古代的",
+        "遗址"
+      ],
+      "answer": "A",
+      "analysis": "damage 的意思是损坏。",
+      "difficulty": 2,
+      "tags": [
+        "保护文物"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-006"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「古代的」的单词。",
+      "options": [
+        "restore",
+        "ancient",
+        "damage",
+        "site"
+      ],
+      "answer": "B",
+      "analysis": "表示古代的的单词是 ancient。",
+      "difficulty": 3,
+      "tags": [
+        "保护文物"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「遗址」？",
+      "options": [
+        "restore",
+        "damage",
+        "site",
+        "ancient"
+      ],
+      "answer": "C",
+      "analysis": "site 的意思是遗址。",
+      "difficulty": 3,
+      "tags": [
+        "保护文物"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-008"
+    },
+    {
+      "type": "single",
+      "stem": "My brother, ___ lives in Luoyang, is a guide. 横线处填哪一个？",
+      "options": [
+        "who",
+        "that",
+        "which",
+        "whom"
+      ],
+      "answer": "A",
+      "analysis": "非限制性定语从句里，指人作主语用 who，不用 that。",
+      "difficulty": 2,
+      "tags": [
+        "非限制性定语从句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-009"
+    },
+    {
+      "type": "single",
+      "stem": "The temple, ___ was built in the Tang Dynasty, is famous. 横线处填哪一个？",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "where"
+      ],
+      "answer": "B",
+      "analysis": "非限制性定语从句指物用 which，不用 that。",
+      "difficulty": 2,
+      "tags": [
+        "非限制性定语从句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-010"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "The site, that we visited, is ancient",
+        "The site which, we visited is ancient",
+        "The site, which we visited, is ancient",
+        "The site, who we visited, is ancient"
+      ],
+      "answer": "C",
+      "analysis": "逗号后面的非限制性从句用 which。",
+      "difficulty": 3,
+      "tags": [
+        "非限制性定语从句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-011"
+    },
+    {
+      "type": "single",
+      "stem": "非限制性定语从句去掉以后，主句还成立吗？",
+      "options": [
+        "主句不能成立",
+        "从句变成主语",
+        "逗号必须删掉才正确",
+        "主句仍然成立，从句只是补充"
+      ],
+      "answer": "D",
+      "analysis": "非限制性从句是附加说明，去掉后主句意思仍然完整。",
+      "difficulty": 3,
+      "tags": [
+        "非限制性定语从句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-012"
+    },
+    {
+      "type": "single",
+      "stem": "He missed the train, ___ made him late. 横线处填哪一个？",
+      "options": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": "B",
+      "analysis": "which 指代 missed the train 整件事。",
+      "difficulty": 2,
+      "tags": [
+        "which 指代整句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-013"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句里的 which 指代前面整句？",
+      "options": [
+        "The ticket which she forgot was blue",
+        "The boy who forgot it is Tom",
+        "She forgot the ticket, which was a pity",
+        "This is the train which was late"
+      ],
+      "answer": "C",
+      "analysis": "逗号后的 which 指忘记车票这件事。",
+      "difficulty": 2,
+      "tags": [
+        "which 指代整句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-014"
+    },
+    {
+      "type": "single",
+      "stem": "They restored the site, ___ took three years. 横线处填哪一个？",
+      "options": [
+        "who",
+        "that",
+        "where",
+        "which"
+      ],
+      "answer": "D",
+      "analysis": "which 指代修复遗址这件事。",
+      "difficulty": 3,
+      "tags": [
+        "which 指代整句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句不能把 that 换成指代整句的 which？",
+      "options": [
+        "The relic that we saw is small",
+        "Rain came, which stopped the work",
+        "He was late, which annoyed the guide",
+        "The bridge fell, which shocked everyone"
+      ],
+      "answer": "A",
+      "analysis": "The relic that we saw 里的 that 指 relic，不是整句。",
+      "difficulty": 3,
+      "tags": [
+        "which 指代整句"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-016"
+    },
+    {
+      "type": "single",
+      "stem": "想说古庙应该被保护，哪一句合适？",
+      "options": [
+        "I thinks the ancient temple should be preserved",
+        "I not think the ancient temple should be preserved",
+        "I think the ancient temple should be preserved",
+        "I think the ancient temple should be preserve"
+      ],
+      "answer": "C",
+      "analysis": "should be preserved 用来表达应该保护。",
+      "difficulty": 2,
+      "tags": [
+        "讨论保护遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-017"
+    },
+    {
+      "type": "single",
+      "stem": "想说明损坏来自游客乱刻，哪一句合适？",
+      "options": [
+        "Damage is a coach",
+        "The damage come from visitors cutting the walls",
+        "The damage comes from visitors cut the walls",
+        "The damage comes from visitors cutting the walls"
+      ],
+      "answer": "D",
+      "analysis": "comes from 用来说明原因。",
+      "difficulty": 2,
+      "tags": [
+        "讨论保护遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-018"
+    },
+    {
+      "type": "single",
+      "stem": "对方认为修复太贵，你部分同意，应回答什么？",
+      "options": [
+        "I see your point, but the site is worth it",
+        "I see your point, but the site are worth it",
+        "I see you point, but the site is worth it",
+        "I see your point, but the site is worthy it"
+      ],
+      "answer": "A",
+      "analysis": "部分同意可以说 I see your point, but。",
+      "difficulty": 3,
+      "tags": [
+        "讨论保护遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-019"
+    },
+    {
+      "type": "single",
+      "stem": "想建议设立参观规则，哪一句合适？",
+      "options": [
+        "We could maked rules for visitors",
+        "We could make rules for visitors",
+        "We could to make rules for visitors",
+        "We could makes rules for visitors"
+      ],
+      "answer": "B",
+      "analysis": "提建议用 We could make rules。",
+      "difficulty": 3,
+      "tags": [
+        "讨论保护遗产"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-020"
+    },
+    {
+      "type": "single",
+      "stem": "The old city wall is part of the local heritage. Workers are restoring a gate that was damaged by rain. Visitors may take photos but must not touch the relics. 城墙属于什么？",
+      "options": [
+        "一座体育场",
+        "一封邮件",
+        "一场马拉松",
+        "当地的遗产"
+      ],
+      "answer": "D",
+      "analysis": "短文写 local heritage。",
+      "difficulty": 2,
+      "tags": [
+        "读遗产说明"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-021"
+    },
+    {
+      "type": "single",
+      "stem": "The old city wall is part of the local heritage. Workers are restoring a gate that was damaged by rain. Visitors may take photos but must not touch the relics. 大门为什么在修复？",
+      "options": [
+        "被雨水损坏了",
+        "游客买下了它",
+        "它是新建的",
+        "没有大门"
+      ],
+      "answer": "A",
+      "analysis": "短文写 damaged by rain。",
+      "difficulty": 2,
+      "tags": [
+        "读遗产说明"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-022"
+    },
+    {
+      "type": "single",
+      "stem": "The old city wall is part of the local heritage. Workers are restoring a gate that was damaged by rain. Visitors may take photos but must not touch the relics. 游客不能做什么？",
+      "options": [
+        "拍照",
+        "触摸遗物",
+        "阅读说明",
+        "站在门外"
+      ],
+      "answer": "B",
+      "analysis": "短文写 must not touch the relics。",
+      "difficulty": 3,
+      "tags": [
+        "读遗产说明"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-023"
+    },
+    {
+      "type": "single",
+      "stem": "The old city wall is part of the local heritage. Workers are restoring a gate that was damaged by rain. Visitors may take photos but must not touch the relics. 这段文字主要在做什么？",
+      "options": [
+        "反对保护城墙",
+        "招聘教练",
+        "说明遗产现状和参观规则",
+        "报道一场洪水"
+      ],
+      "answer": "C",
+      "analysis": "短文在介绍修复和规则，没有反对保护。",
+      "difficulty": 3,
+      "tags": [
+        "读遗产说明"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-024"
+    },
+    {
+      "type": "single",
+      "stem": "要点：城墙是遗产、雨水造成损坏、游客不要触摸。哪一句三个要点都有？",
+      "options": [
+        "The wall is heritage, rain damaged it, and visitors must not touch the relics",
+        "The wall is heritage",
+        "Rain is wet",
+        "Visitors like photos"
+      ],
+      "answer": "A",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写保护建议"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-025"
+    },
+    {
+      "type": "single",
+      "stem": "想用非限制性定语从句补充城墙的年代，哪一句正确？",
+      "options": [
+        "The wall, that dates from the Ming Dynasty, needs care",
+        "The wall, which dates from the Ming Dynasty, needs care",
+        "The wall which, dates from the Ming Dynasty needs care",
+        "The wall, who dates from the Ming Dynasty, needs care"
+      ],
+      "answer": "B",
+      "analysis": "非限制性从句用 which，不用 that。",
+      "difficulty": 2,
+      "tags": [
+        "写保护建议"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-026"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为建议的第一句？",
+      "options": [
+        "I suggest we protecting the old city wall",
+        "I suggesting we protect the old city wall",
+        "I suggest we protect the old city wall",
+        "I sugest we protect the old city wall"
+      ],
+      "answer": "C",
+      "analysis": "建议开头可以用 I suggest。",
+      "difficulty": 3,
+      "tags": [
+        "写保护建议"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句正确使用了 which 指代整句？",
+      "options": [
+        "The stone which people carve is soft",
+        "People who carve names are few",
+        "This is the wall which is old",
+        "Some people carve names, which damages the stone"
+      ],
+      "answer": "D",
+      "analysis": "逗号后的 which 指刻字这件事。",
+      "difficulty": 3,
+      "tags": [
+        "写保护建议"
+      ],
+      "source": "教材同步 · 必修第二册 第1单元 Cultural Heritage",
+      "id": "english-h2-r02-必修第二册-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「野生动物」？",
+      "options": [
+        "species",
+        "wildlife",
+        "habitat",
+        "extinct"
+      ],
+      "answer": "B",
+      "analysis": "wildlife 的意思是野生动物。",
+      "difficulty": 2,
+      "tags": [
+        "野生动物"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-029"
+    },
+    {
+      "type": "single",
+      "stem": "「species」的中文意思是哪一个？",
+      "options": [
+        "野生动物",
+        "栖息地",
+        "物种",
+        "灭绝的"
+      ],
+      "answer": "C",
+      "analysis": "species 的意思是物种。",
+      "difficulty": 2,
+      "tags": [
+        "野生动物"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「栖息地」的单词。",
+      "options": [
+        "wildlife",
+        "species",
+        "extinct",
+        "habitat"
+      ],
+      "answer": "D",
+      "analysis": "表示栖息地的单词是 habitat。",
+      "difficulty": 3,
+      "tags": [
+        "野生动物"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「灭绝的」？",
+      "options": [
+        "extinct",
+        "wildlife",
+        "species",
+        "habitat"
+      ],
+      "answer": "A",
+      "analysis": "extinct 的意思是灭绝的。",
+      "difficulty": 3,
+      "tags": [
+        "野生动物"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-032"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「保护区」？",
+      "options": [
+        "hunter",
+        "endangered",
+        "reserve",
+        "plain"
+      ],
+      "answer": "C",
+      "analysis": "reserve 的意思是保护区。",
+      "difficulty": 2,
+      "tags": [
+        "保护栖息地"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-033"
+    },
+    {
+      "type": "single",
+      "stem": "「hunter」的中文意思是哪一个？",
+      "options": [
+        "保护区",
+        "濒危的",
+        "平原",
+        "捕猎者"
+      ],
+      "answer": "D",
+      "analysis": "hunter 的意思是捕猎者。",
+      "difficulty": 2,
+      "tags": [
+        "保护栖息地"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-034"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「濒危的」的单词。",
+      "options": [
+        "endangered",
+        "reserve",
+        "hunter",
+        "plain"
+      ],
+      "answer": "A",
+      "analysis": "表示濒危的的单词是 endangered。",
+      "difficulty": 3,
+      "tags": [
+        "保护栖息地"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-035"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「平原」？",
+      "options": [
+        "reserve",
+        "plain",
+        "hunter",
+        "endangered"
+      ],
+      "answer": "B",
+      "analysis": "plain 的意思是平原。",
+      "difficulty": 3,
+      "tags": [
+        "保护栖息地"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-036"
+    },
+    {
+      "type": "single",
+      "stem": "The reserve ___ now. 表示正在被清理，横线处填哪一个？",
+      "options": [
+        "is cleaning",
+        "is cleaned",
+        "was being cleaned",
+        "is being cleaned"
+      ],
+      "answer": "D",
+      "analysis": "现在进行时被动是 is being 加过去分词。",
+      "difficulty": 2,
+      "tags": [
+        "现在进行时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-037"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是现在进行时的被动？",
+      "options": [
+        "The antelopes are being protected",
+        "The antelopes are protecting",
+        "The antelopes were protected",
+        "The antelopes have protected"
+      ],
+      "answer": "A",
+      "analysis": "are being protected 是正在被保护。",
+      "difficulty": 2,
+      "tags": [
+        "现在进行时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-038"
+    },
+    {
+      "type": "single",
+      "stem": "A new plain ___ for the birds this week. 横线处填哪一个？",
+      "options": [
+        "is preparing",
+        "is being prepared",
+        "prepares",
+        "is been prepared"
+      ],
+      "answer": "B",
+      "analysis": "主语是物，正在被准备，用 is being prepared。",
+      "difficulty": 3,
+      "tags": [
+        "现在进行时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的语态用错了？",
+      "options": [
+        "The habitat is being destroyed",
+        "Workers are destroying the old fence",
+        "The habitat is being destroy",
+        "The fence is being repaired"
+      ],
+      "answer": "C",
+      "analysis": "being 后面要用过去分词 destroyed，不能用原形 destroy。",
+      "difficulty": 3,
+      "tags": [
+        "现在进行时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-040"
+    },
+    {
+      "type": "single",
+      "stem": "The story is ___ (interest). 表示故事令人感兴趣，填哪一个？",
+      "options": [
+        "interesting",
+        "interested",
+        "interest",
+        "interests"
+      ],
+      "answer": "A",
+      "analysis": "物作主语、说明性质用 interesting。",
+      "difficulty": 2,
+      "tags": [
+        "过去分词和动词 -ing"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-041"
+    },
+    {
+      "type": "single",
+      "stem": "The children are ___ in whales. 横线处填哪一个？",
+      "options": [
+        "interesting",
+        "interested",
+        "interest",
+        "interests"
+      ],
+      "answer": "B",
+      "analysis": "人感到有兴趣用 interested。",
+      "difficulty": 2,
+      "tags": [
+        "过去分词和动词 -ing"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-042"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "We are worrying species about the endangered",
+        "The species is worried to us",
+        "We are worried about the endangered species",
+        "The news is worried"
+      ],
+      "answer": "C",
+      "analysis": "人作主语用 worried。消息令人担心要用 worrying。",
+      "difficulty": 3,
+      "tags": [
+        "过去分词和动词 -ing"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-043"
+    },
+    {
+      "type": "single",
+      "stem": "a ___ species 表示令人担心的物种，横线处填哪一个？",
+      "options": [
+        "worried",
+        "worry",
+        "worries",
+        "worrying"
+      ],
+      "answer": "D",
+      "analysis": "修饰物种、说明它让人担心，用 worrying。",
+      "difficulty": 3,
+      "tags": [
+        "过去分词和动词 -ing"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-044"
+    },
+    {
+      "type": "single",
+      "stem": "想说藏羚羊正在被保护，哪一句合适？",
+      "options": [
+        "The antelopes are protecting the reserve",
+        "The antelopes are being protected in the reserve",
+        "The antelopes is being protected in the reserve",
+        "The antellopes are being protected in the reserve"
+      ],
+      "answer": "B",
+      "analysis": "正在被保护用 are being protected。",
+      "difficulty": 2,
+      "tags": [
+        "讨论动物保护"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-045"
+    },
+    {
+      "type": "single",
+      "stem": "想说明猎人才是危险的来源，哪一句合适？",
+      "options": [
+        "Hunters is the main danger to this species",
+        "Hunter are the main danger to this species",
+        "Hunters are the main danger to this species",
+        "Hunter is the main danger to this species"
+      ],
+      "answer": "C",
+      "analysis": "are the main danger 用来说明原因。",
+      "difficulty": 2,
+      "tags": [
+        "讨论动物保护"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-046"
+    },
+    {
+      "type": "single",
+      "stem": "对方说保护区没有用，你不同意，应回答什么？",
+      "options": [
+        "I don't agree, because the numbers are rise",
+        "I don't agree, because the numbers is rising",
+        "I don't agree, because the number are rising",
+        "I don't agree, because the numbers are rising"
+      ],
+      "answer": "D",
+      "analysis": "不同意要加上 because 说明理由。",
+      "difficulty": 3,
+      "tags": [
+        "讨论动物保护"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-047"
+    },
+    {
+      "type": "single",
+      "stem": "想建议人们不要购买野生动物制品，哪一句合适？",
+      "options": [
+        "Please do not buy products made from wild animals",
+        "Please not buy products made from wild animals",
+        "Please do not buying products made from wild animals",
+        "Please do not buy products make from wild animals"
+      ],
+      "answer": "A",
+      "analysis": "祈使句 Please do not buy 用来建议。",
+      "difficulty": 3,
+      "tags": [
+        "讨论动物保护"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-048"
+    },
+    {
+      "type": "single",
+      "stem": "The Tibetan antelope was once endangered. Now the animals are being protected on the plain. Visitors are interested in the reserve but must not feed the wildlife. 藏羚羊曾经处于什么状态？",
+      "options": [
+        "已经灭绝",
+        "数量过多",
+        "濒危",
+        "生活在城市"
+      ],
+      "answer": "C",
+      "analysis": "短文写 was once endangered。",
+      "difficulty": 2,
+      "tags": [
+        "读动物保护短文"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-049"
+    },
+    {
+      "type": "single",
+      "stem": "The Tibetan antelope was once endangered. Now the animals are being protected on the plain. Visitors are interested in the reserve but must not feed the wildlife. 它们现在怎么样？",
+      "options": [
+        "正在被猎杀",
+        "已经离开保护区",
+        "在喂食游客",
+        "正在平原上被保护"
+      ],
+      "answer": "D",
+      "analysis": "短文写 are being protected on the plain。",
+      "difficulty": 2,
+      "tags": [
+        "读动物保护短文"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-050"
+    },
+    {
+      "type": "single",
+      "stem": "The Tibetan antelope was once endangered. Now the animals are being protected on the plain. Visitors are interested in the reserve but must not feed the wildlife. 游客不能做什么？",
+      "options": [
+        "给野生动物喂食",
+        "对保护区感兴趣",
+        "阅读说明",
+        "站在外面"
+      ],
+      "answer": "A",
+      "analysis": "短文写 must not feed the wildlife。",
+      "difficulty": 3,
+      "tags": [
+        "读动物保护短文"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-051"
+    },
+    {
+      "type": "single",
+      "stem": "The Tibetan antelope was once endangered. Now the animals are being protected on the plain. Visitors are interested in the reserve but must not feed the wildlife. 哪一句和短文一致？",
+      "options": [
+        "The antelope is extinct",
+        "Visitors must not feed the wildlife",
+        "The animals are protecting the visitors",
+        "The plain has no reserve"
+      ],
+      "answer": "B",
+      "analysis": "短文说的是游客不能喂食。",
+      "difficulty": 3,
+      "tags": [
+        "读动物保护短文"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-052"
+    },
+    {
+      "type": "single",
+      "stem": "要点：物种曾经濒危、现在正在被保护、不要喂食。哪一句三个要点都有？",
+      "options": [
+        "This species was endangered",
+        "Please do not feed it",
+        "The plain is wide",
+        "This species was endangered, it is being protected now, and please do not feed it"
+      ],
+      "answer": "D",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写保护海报句"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-053"
+    },
+    {
+      "type": "single",
+      "stem": "海报要用进行时被动说明正在进行的工作，哪一句符合？",
+      "options": [
+        "A new fence is being built",
+        "A new fence is building",
+        "A new fence built being",
+        "A new fence is been built"
+      ],
+      "answer": "A",
+      "analysis": "is being built 才是进行时被动。",
+      "difficulty": 2,
+      "tags": [
+        "写保护海报句"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-054"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为海报标题？",
+      "options": [
+        "Protect the endangerred antelope",
+        "Protect the endangered antelope",
+        "Protect the endangering antelope",
+        "Protect the danger antelope"
+      ],
+      "answer": "B",
+      "analysis": "标题可以用祈使句 Protect。",
+      "difficulty": 3,
+      "tags": [
+        "写保护海报句"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-055"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句正确区分了 interested 和 interesting？",
+      "options": [
+        "Children are interesting in the interested film",
+        "The film is interested in children",
+        "Children are interested in the interesting film",
+        "Children are interest in the film"
+      ],
+      "answer": "C",
+      "analysis": "人用 interested，影片用 interesting。",
+      "difficulty": 3,
+      "tags": [
+        "写保护海报句"
+      ],
+      "source": "教材同步 · 必修第二册 第2单元 Wildlife Protection",
+      "id": "english-h2-r02-必修第二册-056"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「互联网」？",
+      "options": [
+        "Internet",
+        "blog",
+        "comment",
+        "identity"
+      ],
+      "answer": "A",
+      "analysis": "Internet 的意思是互联网。",
+      "difficulty": 2,
+      "tags": [
+        "互联网"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-057"
+    },
+    {
+      "type": "single",
+      "stem": "「blog」的中文意思是哪一个？",
+      "options": [
+        "互联网",
+        "博客",
+        "评论",
+        "身份"
+      ],
+      "answer": "B",
+      "analysis": "blog 的意思是博客。",
+      "difficulty": 2,
+      "tags": [
+        "互联网"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-058"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「评论」的单词。",
+      "options": [
+        "Internet",
+        "blog",
+        "comment",
+        "identity"
+      ],
+      "answer": "C",
+      "analysis": "表示评论的单词是 comment。",
+      "difficulty": 3,
+      "tags": [
+        "互联网"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-059"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「身份」？",
+      "options": [
+        "Internet",
+        "blog",
+        "comment",
+        "identity"
+      ],
+      "answer": "D",
+      "analysis": "identity 的意思是身份。",
+      "difficulty": 3,
+      "tags": [
+        "互联网"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「在线的」？",
+      "options": [
+        "privacy",
+        "online",
+        "password",
+        "post"
+      ],
+      "answer": "B",
+      "analysis": "online 的意思是在线的。",
+      "difficulty": 2,
+      "tags": [
+        "在线行为"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「privacy」的中文意思是哪一个？",
+      "options": [
+        "在线的",
+        "密码",
+        "隐私",
+        "发布"
+      ],
+      "answer": "C",
+      "analysis": "privacy 的意思是隐私。",
+      "difficulty": 2,
+      "tags": [
+        "在线行为"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「密码」的单词。",
+      "options": [
+        "online",
+        "privacy",
+        "post",
+        "password"
+      ],
+      "answer": "D",
+      "analysis": "表示密码的单词是 password。",
+      "difficulty": 3,
+      "tags": [
+        "在线行为"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「发布」？",
+      "options": [
+        "post",
+        "online",
+        "privacy",
+        "password"
+      ],
+      "answer": "A",
+      "analysis": "post 的意思是发布。",
+      "difficulty": 3,
+      "tags": [
+        "在线行为"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-064"
+    },
+    {
+      "type": "single",
+      "stem": "The password ___ . 表示已经被更改，横线处填哪一个？",
+      "options": [
+        "has changed",
+        "has being changed",
+        "has been changed",
+        "was being changed"
+      ],
+      "answer": "C",
+      "analysis": "现在完成时被动是 has been 加过去分词。",
+      "difficulty": 2,
+      "tags": [
+        "现在完成时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-065"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是现在完成时的被动？",
+      "options": [
+        "Two comments have deleted",
+        "Two comments are deleting",
+        "Two comments deleted been",
+        "Two comments have been deleted"
+      ],
+      "answer": "D",
+      "analysis": "have been deleted 表示已经被删除。",
+      "difficulty": 2,
+      "tags": [
+        "现在完成时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-066"
+    },
+    {
+      "type": "single",
+      "stem": "My blog ___ by many students since Monday. 横线处填哪一个？",
+      "options": [
+        "has been read",
+        "has read",
+        "is being read",
+        "have been read"
+      ],
+      "answer": "A",
+      "analysis": "blog 是单数，完成时被动用 has been read。",
+      "difficulty": 3,
+      "tags": [
+        "现在完成时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-067"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "The post has been share online",
+        "The post has been shared online",
+        "The post has being shared online",
+        "The post have been shared online"
+      ],
+      "answer": "B",
+      "analysis": "been 后面用过去分词 shared，单数主语用 has。",
+      "difficulty": 3,
+      "tags": [
+        "现在完成时的被动语态"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-068"
+    },
+    {
+      "type": "single",
+      "stem": "I ___ this blog since 2020. 横线处填哪一个？",
+      "options": [
+        "kept",
+        "keep",
+        "am keeping",
+        "have kept"
+      ],
+      "answer": "D",
+      "analysis": "since 2020 要和现在完成时 have kept 搭配。",
+      "difficulty": 2,
+      "tags": [
+        "since 与现在完成时"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-069"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "She has used the same password since May",
+        "She used the same password since May",
+        "She uses the same password since May",
+        "She has used the same password since three days"
+      ],
+      "answer": "A",
+      "analysis": "since 加时间点用现在完成时。since three days 缺少 ago，不作为正确项。",
+      "difficulty": 2,
+      "tags": [
+        "since 与现在完成时"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-070"
+    },
+    {
+      "type": "single",
+      "stem": "The app ___ many times since it was posted. 横线处填哪一个？",
+      "options": [
+        "was updated",
+        "has been updated",
+        "is updated",
+        "updated"
+      ],
+      "answer": "B",
+      "analysis": "since 从句说明起点，主句用完成时被动。",
+      "difficulty": 3,
+      "tags": [
+        "since 与现在完成时"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-071"
+    },
+    {
+      "type": "single",
+      "stem": "since Monday 更适合和哪一种时态一起用？",
+      "options": [
+        "一般过去时单独使用",
+        "现在进行时表安排",
+        "现在完成时",
+        "一般现在时表习惯"
+      ],
+      "answer": "C",
+      "analysis": "since 表示从过去持续到现在，用现在完成时。",
+      "difficulty": 3,
+      "tags": [
+        "since 与现在完成时"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-072"
+    },
+    {
+      "type": "single",
+      "stem": "想提醒同学不要公开密码，哪一句合适？",
+      "options": [
+        "Never post your password online",
+        "Post your password to everyone",
+        "Never post your pasword online",
+        "Never post you password online"
+      ],
+      "answer": "A",
+      "analysis": "提醒用 Never post your password。",
+      "difficulty": 2,
+      "tags": [
+        "谈论网络安全"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-073"
+    },
+    {
+      "type": "single",
+      "stem": "想说评论已经被删除，哪一句合适？",
+      "options": [
+        "The rude comment has deleted the blog",
+        "The rude comment has been deleted",
+        "The rude comment have been deleted",
+        "The rude comment has been delete"
+      ],
+      "answer": "B",
+      "analysis": "已经被删除用 has been deleted。",
+      "difficulty": 2,
+      "tags": [
+        "谈论网络安全"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-074"
+    },
+    {
+      "type": "single",
+      "stem": "对方问为什么要用昵称，你说明理由，哪一句合适？",
+      "options": [
+        "I use a nickname to protecting my privacy",
+        "I use a nickname to protects my privacy",
+        "I use a nickname to protect my privacy",
+        "I use an nickname to protect my privacy"
+      ],
+      "answer": "C",
+      "analysis": "to protect my privacy 说明目的。",
+      "difficulty": 3,
+      "tags": [
+        "谈论网络安全"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-075"
+    },
+    {
+      "type": "single",
+      "stem": "想建议对方先核对身份再加好友，哪一句合适？",
+      "options": [
+        "Check the person's idantity before you add them",
+        "Check the persons identity before you add them",
+        "Check the person's identify before you add them",
+        "Check the person's identity before you add them"
+      ],
+      "answer": "D",
+      "analysis": "提建议用祈使句 Check。",
+      "difficulty": 3,
+      "tags": [
+        "谈论网络安全"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-076"
+    },
+    {
+      "type": "single",
+      "stem": "Since March, Lin's class blog has been read by students in three schools. One unkind comment has been deleted. Lin never posts his real name or password. 博客从什么时候开始被阅读？",
+      "options": [
+        "昨天",
+        "三月以来",
+        "三年前的一天",
+        "没有时间"
+      ],
+      "answer": "B",
+      "analysis": "短文写 Since March。",
+      "difficulty": 2,
+      "tags": [
+        "读网络短文"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-077"
+    },
+    {
+      "type": "single",
+      "stem": "Since March, Lin's class blog has been read by students in three schools. One unkind comment has been deleted. Lin never posts his real name or password. 不友善的评论怎么样了？",
+      "options": [
+        "被置顶",
+        "还在增加",
+        "已经被删除",
+        "变成了密码"
+      ],
+      "answer": "C",
+      "analysis": "短文写 has been deleted。",
+      "difficulty": 2,
+      "tags": [
+        "读网络短文"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-078"
+    },
+    {
+      "type": "single",
+      "stem": "Since March, Lin's class blog has been read by students in three schools. One unkind comment has been deleted. Lin never posts his real name or password. Lin 不发布什么？",
+      "options": [
+        "班级博客",
+        "学校名称",
+        "所有图片",
+        "真名和密码"
+      ],
+      "answer": "D",
+      "analysis": "短文写 never posts his real name or password。",
+      "difficulty": 3,
+      "tags": [
+        "读网络短文"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-079"
+    },
+    {
+      "type": "single",
+      "stem": "Since March, Lin's class blog has been read by students in three schools. One unkind comment has been deleted. Lin never posts his real name or password. 作者对那条不友善评论的态度是哪一种？",
+      "options": [
+        "把它删掉，而不是赞成它",
+        "认为它很有趣所以保留",
+        "没有提到评论",
+        "鼓励更多这样的评论"
+      ],
+      "answer": "A",
+      "analysis": "评论被删除，说明作者不赞成它。",
+      "difficulty": 3,
+      "tags": [
+        "读网络短文"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-080"
+    },
+    {
+      "type": "single",
+      "stem": "要点：不发密码、保护隐私、粗鲁评论已删除。哪一句三个要点都有？",
+      "options": [
+        "Do not post your password",
+        "Privacy matters",
+        "Do not post your password, protect your privacy, and the rude comment has been deleted",
+        "The blog is new"
+      ],
+      "answer": "C",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写网络提醒"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-081"
+    },
+    {
+      "type": "single",
+      "stem": "提醒要从三月写到现在，哪一句时态合适？",
+      "options": [
+        "The rule was used since March",
+        "The rule is used since March",
+        "The rule has used since March",
+        "The rule has been used since March"
+      ],
+      "answer": "D",
+      "analysis": "since March 用现在完成时，规则是被使用，用 has been used。",
+      "difficulty": 2,
+      "tags": [
+        "写网络提醒"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-082"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为提醒的标题？",
+      "options": [
+        "Keep your identity safe online",
+        "Keep your idantity safe online",
+        "Keep your identify safe online",
+        "Keep you identity safe online"
+      ],
+      "answer": "A",
+      "analysis": "标题可以是 Keep your identity safe online。",
+      "difficulty": 3,
+      "tags": [
+        "写网络提醒"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-083"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的完成时被动？",
+      "options": [
+        "The photo has been remove",
+        "The photo has been removed",
+        "The photo has being removed",
+        "The photo have been removed"
+      ],
+      "answer": "B",
+      "analysis": "has been 加过去分词 removed。",
+      "difficulty": 3,
+      "tags": [
+        "写网络提醒"
+      ],
+      "source": "教材同步 · 必修第二册 第3单元 The Internet",
+      "id": "english-h2-r02-必修第二册-084"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「传统」？",
+      "options": [
+        "battle",
+        "kingdom",
+        "custom",
+        "tradition"
+      ],
+      "answer": "D",
+      "analysis": "tradition 的意思是传统。",
+      "difficulty": 2,
+      "tags": [
+        "历史传统"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-085"
+    },
+    {
+      "type": "single",
+      "stem": "「battle」的中文意思是哪一个？",
+      "options": [
+        "战役",
+        "传统",
+        "王国",
+        "习俗"
+      ],
+      "answer": "A",
+      "analysis": "battle 的意思是战役。",
+      "difficulty": 2,
+      "tags": [
+        "历史传统"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-086"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「王国」的单词。",
+      "options": [
+        "tradition",
+        "kingdom",
+        "battle",
+        "custom"
+      ],
+      "answer": "B",
+      "analysis": "表示王国的单词是 kingdom。",
+      "difficulty": 3,
+      "tags": [
+        "历史传统"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-087"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「习俗」？",
+      "options": [
+        "tradition",
+        "battle",
+        "custom",
+        "kingdom"
+      ],
+      "answer": "C",
+      "analysis": "custom 的意思是习俗。",
+      "difficulty": 3,
+      "tags": [
+        "历史传统"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「祖先」？",
+      "options": [
+        "ancestor",
+        "honour",
+        "gathering",
+        "poem"
+      ],
+      "answer": "A",
+      "analysis": "ancestor 的意思是祖先。",
+      "difficulty": 2,
+      "tags": [
+        "节日习俗"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「honour」的中文意思是哪一个？",
+      "options": [
+        "祖先",
+        "纪念",
+        "聚会",
+        "诗"
+      ],
+      "answer": "B",
+      "analysis": "honour 的意思是纪念。",
+      "difficulty": 2,
+      "tags": [
+        "节日习俗"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「聚会」的单词。",
+      "options": [
+        "ancestor",
+        "honour",
+        "gathering",
+        "poem"
+      ],
+      "answer": "C",
+      "analysis": "表示聚会的单词是 gathering。",
+      "difficulty": 3,
+      "tags": [
+        "节日习俗"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「诗」？",
+      "options": [
+        "ancestor",
+        "honour",
+        "gathering",
+        "poem"
+      ],
+      "answer": "D",
+      "analysis": "poem 的意思是诗。",
+      "difficulty": 3,
+      "tags": [
+        "节日习俗"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-092"
+    },
+    {
+      "type": "single",
+      "stem": "a ___ castle 表示被毁坏的城堡，横线处填哪一个？",
+      "options": [
+        "ruining",
+        "ruined",
+        "ruin",
+        "ruins"
+      ],
+      "answer": "B",
+      "analysis": "被毁坏的城堡用过去分词 ruined 作定语。",
+      "difficulty": 2,
+      "tags": [
+        "过去分词作定语和表语"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-093"
+    },
+    {
+      "type": "single",
+      "stem": "The gate is ___. 表示大门关着，横线处填哪一个？",
+      "options": [
+        "closing",
+        "close",
+        "closed",
+        "closes"
+      ],
+      "answer": "C",
+      "analysis": "状态用过去分词 closed 作表语。",
+      "difficulty": 2,
+      "tags": [
+        "过去分词作定语和表语"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-094"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "The poem writing by Li Bai is famous",
+        "The poem wrote by Li Bai is famous",
+        "The poem write by Li Bai is famous",
+        "The poem written by Li Bai is famous"
+      ],
+      "answer": "D",
+      "analysis": "written by Li Bai 作定语，修饰 poem。",
+      "difficulty": 3,
+      "tags": [
+        "过去分词作定语和表语"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-095"
+    },
+    {
+      "type": "single",
+      "stem": "The visitors were ___ by the old custom. 横线处填哪一个？",
+      "options": [
+        "surprised",
+        "surprising",
+        "surprise",
+        "surprises"
+      ],
+      "answer": "A",
+      "analysis": "人感到惊讶用 surprised 作表语。",
+      "difficulty": 3,
+      "tags": [
+        "过去分词作定语和表语"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-096"
+    },
+    {
+      "type": "single",
+      "stem": "I heard my name ___. 表示名字被叫到，横线处填哪一个？",
+      "options": [
+        "calling",
+        "call",
+        "called",
+        "to calling"
+      ],
+      "answer": "C",
+      "analysis": "name 是被叫的，宾补用 called。",
+      "difficulty": 2,
+      "tags": [
+        "过去分词作宾补"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-097"
+    },
+    {
+      "type": "single",
+      "stem": "She found the window ___. 表示窗户被打破了，横线处填哪一个？",
+      "options": [
+        "breaking",
+        "broke",
+        "break",
+        "broken"
+      ],
+      "answer": "D",
+      "analysis": "window 是被打破的，用 broken。",
+      "difficulty": 2,
+      "tags": [
+        "过去分词作宾补"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-098"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "We saw the hall decorated with poems",
+        "We saw the hall decorating with poems",
+        "We saw the hall decorate with poems",
+        "We saw the hall to decorated with poems"
+      ],
+      "answer": "A",
+      "analysis": "hall 是被装饰的，宾补用 decorated。",
+      "difficulty": 3,
+      "tags": [
+        "过去分词作宾补"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-099"
+    },
+    {
+      "type": "single",
+      "stem": "They kept the tradition ___. 表示传统被保存，横线处填哪一个？",
+      "options": [
+        "preserving",
+        "preserved",
+        "preserve",
+        "to preserving"
+      ],
+      "answer": "B",
+      "analysis": "tradition 是被保存的对象，用 preserved。",
+      "difficulty": 3,
+      "tags": [
+        "过去分词作宾补"
+      ],
+      "source": "教材同步 · 必修第二册 第4单元 History and Traditions",
+      "id": "english-h2-r02-必修第二册-100"
+    }
+  ]
+}

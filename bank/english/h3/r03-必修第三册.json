@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "h3",
+  "id": "r03-必修第三册",
+  "title": "必修第三册",
+  "origin": "taxonomy-senior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「节日」？",
+      "options": [
+        "lantern",
+        "firework",
+        "feast",
+        "festival"
+      ],
+      "answer": "D",
+      "analysis": "festival 的意思是节日。",
+      "difficulty": 2,
+      "tags": [
+        "节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「lantern」的中文意思是哪一个？",
+      "options": [
+        "灯笼",
+        "节日",
+        "烟花",
+        "宴席"
+      ],
+      "answer": "A",
+      "analysis": "lantern 的意思是灯笼。",
+      "difficulty": 2,
+      "tags": [
+        "节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「烟花」的单词。",
+      "options": [
+        "festival",
+        "firework",
+        "lantern",
+        "feast"
+      ],
+      "answer": "B",
+      "analysis": "表示烟花的单词是 firework。",
+      "difficulty": 3,
+      "tags": [
+        "节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「宴席」？",
+      "options": [
+        "festival",
+        "lantern",
+        "feast",
+        "firework"
+      ],
+      "answer": "C",
+      "analysis": "feast 的意思是宴席。",
+      "difficulty": 3,
+      "tags": [
+        "节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-004"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「庆祝」？",
+      "options": [
+        "celebrate",
+        "origin",
+        "lunar",
+        "decorate"
+      ],
+      "answer": "A",
+      "analysis": "celebrate 的意思是庆祝。",
+      "difficulty": 2,
+      "tags": [
+        "庆祝方式"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-005"
+    },
+    {
+      "type": "single",
+      "stem": "「origin」的中文意思是哪一个？",
+      "options": [
+        "庆祝",
+        "起源",
+        "农历的",
+        "装饰"
+      ],
+      "answer": "B",
+      "analysis": "origin 的意思是起源。",
+      "difficulty": 2,
+      "tags": [
+        "庆祝方式"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-006"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「农历的」的单词。",
+      "options": [
+        "celebrate",
+        "origin",
+        "lunar",
+        "decorate"
+      ],
+      "answer": "C",
+      "analysis": "表示农历的的单词是 lunar。",
+      "difficulty": 3,
+      "tags": [
+        "庆祝方式"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「装饰」？",
+      "options": [
+        "celebrate",
+        "origin",
+        "lunar",
+        "decorate"
+      ],
+      "answer": "D",
+      "analysis": "decorate 的意思是装饰。",
+      "difficulty": 3,
+      "tags": [
+        "庆祝方式"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-008"
+    },
+    {
+      "type": "single",
+      "stem": "They meet on Lunar New Year's Eve. on Lunar New Year's Eve 是什么？",
+      "options": [
+        "主语",
+        "介词短语作时间状语",
+        "谓语",
+        "宾语补足语"
+      ],
+      "answer": "B",
+      "analysis": "on 引出时间，整个介词短语作状语。",
+      "difficulty": 2,
+      "tags": [
+        "介词短语作状语"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-009"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个是介词短语？",
+      "options": [
+        "the town square",
+        "celebrate happily",
+        "in the town square",
+        "very bright"
+      ],
+      "answer": "C",
+      "analysis": "in 是介词，后面接名词短语。",
+      "difficulty": 2,
+      "tags": [
+        "介词短语作状语"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-010"
+    },
+    {
+      "type": "single",
+      "stem": "She wrote the cards with great care. with great care 表示什么？",
+      "options": [
+        "主语",
+        "节日的名称",
+        "宾语从句",
+        "方式"
+      ],
+      "answer": "D",
+      "analysis": "with 短语说明书写的方式。",
+      "difficulty": 3,
+      "tags": [
+        "介词短语作状语"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句里的介词短语作地点状语？",
+      "options": [
+        "The feast is held in the hall",
+        "The feast is delicious",
+        "Held the feast they",
+        "Delicious is the feast very"
+      ],
+      "answer": "A",
+      "analysis": "in the hall 说明举办地点。",
+      "difficulty": 3,
+      "tags": [
+        "介词短语作状语"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-012"
+    },
+    {
+      "type": "single",
+      "stem": "我过去常放烟花，现在不放了。哪一句正确？",
+      "options": [
+        "I am used to set off fireworks",
+        "I use to set off fireworks",
+        "I used to set off fireworks",
+        "I am used setting fireworks"
+      ],
+      "answer": "C",
+      "analysis": "过去习惯用 used to 加动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "used to 和 be used to"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-013"
+    },
+    {
+      "type": "single",
+      "stem": "她已经习惯早起看灯会。哪一句正确？",
+      "options": [
+        "She is used to get up early for the lantern show",
+        "She used to getting up early",
+        "She uses to getting up early",
+        "She is used to getting up early for the lantern show"
+      ],
+      "answer": "D",
+      "analysis": "习惯于用 be used to 加动词 -ing。",
+      "difficulty": 2,
+      "tags": [
+        "used to 和 be used to"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-014"
+    },
+    {
+      "type": "single",
+      "stem": "There used to ___ a temple here. 横线处填哪一个？",
+      "options": [
+        "be",
+        "being",
+        "been",
+        "was"
+      ],
+      "answer": "A",
+      "analysis": "used to 后面接动词原形 be。",
+      "difficulty": 3,
+      "tags": [
+        "used to 和 be used to"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示过去常常、现在不再如此？",
+      "options": [
+        "People are used to making lanterns at home",
+        "People used to make lanterns at home",
+        "Lanterns are used to light the street",
+        "The street is used to lanterns"
+      ],
+      "answer": "B",
+      "analysis": "used to make 表示过去的习惯。be used to making 是现在习惯于。",
+      "difficulty": 3,
+      "tags": [
+        "used to 和 be used to"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-016"
+    },
+    {
+      "type": "single",
+      "stem": "On New Year's Eve, families share a feast. 斜线停顿放在哪里更自然？",
+      "options": [
+        "On 后面",
+        "share 后面",
+        "每个词后面",
+        "Eve 后面"
+      ],
+      "answer": "D",
+      "analysis": "时间状语 On New Year's Eve 是一个意群，后面可以停。",
+      "difficulty": 2,
+      "tags": [
+        "按意群停顿"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-017"
+    },
+    {
+      "type": "single",
+      "stem": "哪一种读法是按意群停顿？",
+      "options": [
+        "the long festival / in our town",
+        "the / long / festival / in / our / town",
+        "festival in 中间必须爆破",
+        "只在冠词后停"
+      ],
+      "answer": "A",
+      "analysis": "名词短语 the long festival 可以连在一起，再在短语之间停。",
+      "difficulty": 2,
+      "tags": [
+        "按意群停顿"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-018"
+    },
+    {
+      "type": "single",
+      "stem": "意群停顿的作用是哪一个？",
+      "options": [
+        "让每个辅音都消失",
+        "把意思相关的词读成一组",
+        "取消句末语调",
+        "把句子读成一个单词"
+      ],
+      "answer": "B",
+      "analysis": "停顿用来分开意群，而不是拆开每一个词。",
+      "difficulty": 3,
+      "tags": [
+        "按意群停顿"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-019"
+    },
+    {
+      "type": "single",
+      "stem": "After the fireworks, we went home. 第一处停顿更适合在哪一个词后？",
+      "options": [
+        "After",
+        "we",
+        "fireworks",
+        "went"
+      ],
+      "answer": "C",
+      "analysis": "After the fireworks 是时间状语，读完可以停一下。",
+      "difficulty": 3,
+      "tags": [
+        "按意群停顿"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-020"
+    },
+    {
+      "type": "single",
+      "stem": "想介绍元宵节看灯笼，哪一句合适？",
+      "options": [
+        "During the Lantern Festival people watch lanterns",
+        "During the Lantern Festival people watches lanterns",
+        "During the Lantern Festival people watch lantern",
+        "In the Lantern Festival people watching lanterns"
+      ],
+      "answer": "A",
+      "analysis": "During the Lantern Festival 用来介绍时间。",
+      "difficulty": 2,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-021"
+    },
+    {
+      "type": "single",
+      "stem": "想说自己过去常和祖父母过节，哪一句合适？",
+      "options": [
+        "I am used to spend the festival",
+        "I used to spend the festival with my grandparents",
+        "Used to spending I the festival",
+        "Spend used I am"
+      ],
+      "answer": "B",
+      "analysis": "过去常常用 used to spend。",
+      "difficulty": 2,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-022"
+    },
+    {
+      "type": "single",
+      "stem": "想说明这个节日的起源和月亮有关，哪一句合适？",
+      "options": [
+        "The origin of the festival are connected with the moon",
+        "The origin of the festival connected with the moon",
+        "The origin of the festival is connected with the moon",
+        "The origin of the festival is connect with the moon"
+      ],
+      "answer": "C",
+      "analysis": "The origin is connected with 用来说明起源。",
+      "difficulty": 3,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-023"
+    },
+    {
+      "type": "single",
+      "stem": "想建议用灯笼装饰教室，哪一句合适？",
+      "options": [
+        "Let's to decorate the classroom with lanterns",
+        "Let's used to decorating",
+        "Let's decorate the clasroom with lanterns",
+        "Let's decorate the classroom with lanterns"
+      ],
+      "answer": "D",
+      "analysis": "提建议用 Let's decorate。",
+      "difficulty": 3,
+      "tags": [
+        "谈论节日"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-024"
+    },
+    {
+      "type": "single",
+      "stem": "The Lantern Festival comes after the Lunar New Year. Families used to make lanterns at home. Now many people watch fireworks in the square and then share a small feast. 元宵节在什么时候？",
+      "options": [
+        "农历新年之前",
+        "农历新年之后",
+        "中秋当天",
+        "没有写时间"
+      ],
+      "answer": "B",
+      "analysis": "短文写 after the Lunar New Year。",
+      "difficulty": 2,
+      "tags": [
+        "读节日短文"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-025"
+    },
+    {
+      "type": "single",
+      "stem": "The Lantern Festival comes after the Lunar New Year. Families used to make lanterns at home. Now many people watch fireworks in the square and then share a small feast. 人们过去常做什么？",
+      "options": [
+        "在广场放烟花",
+        "去跑步",
+        "在家做灯笼",
+        "写博客"
+      ],
+      "answer": "C",
+      "analysis": "短文写 used to make lanterns at home。",
+      "difficulty": 2,
+      "tags": [
+        "读节日短文"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-026"
+    },
+    {
+      "type": "single",
+      "stem": "The Lantern Festival comes after the Lunar New Year. Families used to make lanterns at home. Now many people watch fireworks in the square and then share a small feast. 现在许多人在广场做什么？",
+      "options": [
+        "做灯笼",
+        "修复城墙",
+        "保护羚羊",
+        "看烟花"
+      ],
+      "answer": "D",
+      "analysis": "短文写 watch fireworks in the square。",
+      "difficulty": 3,
+      "tags": [
+        "读节日短文"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-027"
+    },
+    {
+      "type": "single",
+      "stem": "The Lantern Festival comes after the Lunar New Year. Families used to make lanterns at home. Now many people watch fireworks in the square and then share a small feast. 哪一句和短文一致？",
+      "options": [
+        "Families used to make lanterns at home",
+        "Families are used to make lanterns",
+        "The festival comes before the Lunar New Year",
+        "Nobody shares a feast"
+      ],
+      "answer": "A",
+      "analysis": "过去常常做灯笼，用 used to make。",
+      "difficulty": 3,
+      "tags": [
+        "读节日短文"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-028"
+    },
+    {
+      "type": "single",
+      "stem": "要点：元宵节在新年后、过去做灯笼、现在看烟花。哪一句三个要点都有？",
+      "options": [
+        "The Lantern Festival is old",
+        "People watch fireworks",
+        "The Lantern Festival comes after the New Year, people used to make lanterns, and now they watch fireworks",
+        "Lanterns are red"
+      ],
+      "answer": "C",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写节日介绍"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-029"
+    },
+    {
+      "type": "single",
+      "stem": "介绍里要写过去习惯，哪一句正确？",
+      "options": [
+        "Children are used to guess lantern riddles",
+        "Children use to guess lantern riddles",
+        "Children used to guessing lantern riddles",
+        "Children used to guess lantern riddles"
+      ],
+      "answer": "D",
+      "analysis": "过去习惯是 used to 加原形 guess。",
+      "difficulty": 2,
+      "tags": [
+        "写节日介绍"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-030"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为介绍的第一句？",
+      "options": [
+        "Let me introduce a festival in my hometown",
+        "Let me introduce an festival in my hometown",
+        "Let me to introduce a festival in my hometown",
+        "Let me introduces a festival in my hometown"
+      ],
+      "answer": "A",
+      "analysis": "介绍开头可以用 Let me introduce。",
+      "difficulty": 3,
+      "tags": [
+        "写节日介绍"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的介词短语表示地点？",
+      "options": [
+        "We have the feast happily",
+        "We have the feast in the town square",
+        "The feast is delicious",
+        "Have we the feast"
+      ],
+      "answer": "B",
+      "analysis": "in the town square 是地点状语。",
+      "difficulty": 3,
+      "tags": [
+        "写节日介绍"
+      ],
+      "source": "教材同步 · 必修第三册 第1单元 Festivals and Celebrations",
+      "id": "english-h3-r03-必修第三册-032"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「美德」？",
+      "options": [
+        "honest",
+        "generous",
+        "responsible",
+        "virtue"
+      ],
+      "answer": "D",
+      "analysis": "virtue 的意思是美德。",
+      "difficulty": 2,
+      "tags": [
+        "道德品质"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-033"
+    },
+    {
+      "type": "single",
+      "stem": "「honest」的中文意思是哪一个？",
+      "options": [
+        "诚实的",
+        "美德",
+        "慷慨的",
+        "有责任心的"
+      ],
+      "answer": "A",
+      "analysis": "honest 的意思是诚实的。",
+      "difficulty": 2,
+      "tags": [
+        "道德品质"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-034"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「慷慨的」的单词。",
+      "options": [
+        "virtue",
+        "generous",
+        "honest",
+        "responsible"
+      ],
+      "answer": "B",
+      "analysis": "表示慷慨的的单词是 generous。",
+      "difficulty": 3,
+      "tags": [
+        "道德品质"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-035"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「有责任心的」？",
+      "options": [
+        "virtue",
+        "honest",
+        "responsible",
+        "generous"
+      ],
+      "answer": "C",
+      "analysis": "responsible 的意思是有责任心的。",
+      "difficulty": 3,
+      "tags": [
+        "道德品质"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-036"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「善意」？",
+      "options": [
+        "kindness",
+        "respect",
+        "duty",
+        "courage"
+      ],
+      "answer": "A",
+      "analysis": "kindness 的意思是善意。",
+      "difficulty": 2,
+      "tags": [
+        "善行"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-037"
+    },
+    {
+      "type": "single",
+      "stem": "「respect」的中文意思是哪一个？",
+      "options": [
+        "善意",
+        "尊重",
+        "责任",
+        "勇气"
+      ],
+      "answer": "B",
+      "analysis": "respect 的意思是尊重。",
+      "difficulty": 2,
+      "tags": [
+        "善行"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-038"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「责任」的单词。",
+      "options": [
+        "kindness",
+        "respect",
+        "duty",
+        "courage"
+      ],
+      "answer": "C",
+      "analysis": "表示责任的单词是 duty。",
+      "difficulty": 3,
+      "tags": [
+        "善行"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-039"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「勇气」？",
+      "options": [
+        "kindness",
+        "respect",
+        "duty",
+        "courage"
+      ],
+      "answer": "D",
+      "analysis": "courage 的意思是勇气。",
+      "difficulty": 3,
+      "tags": [
+        "善行"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-040"
+    },
+    {
+      "type": "single",
+      "stem": "I have a duty ___ the guests. 表示有责任去帮助，横线处填哪一个？",
+      "options": [
+        "helping",
+        "to help",
+        "help",
+        "helped"
+      ],
+      "answer": "B",
+      "analysis": "duty 后面用 to help 作定语。",
+      "difficulty": 2,
+      "tags": [
+        "不定式作定语和宾语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-041"
+    },
+    {
+      "type": "single",
+      "stem": "She decided ___ the truth. 横线处填哪一个？",
+      "options": [
+        "telling",
+        "tell",
+        "to tell",
+        "told"
+      ],
+      "answer": "C",
+      "analysis": "decide 后面接 to tell 作宾语。",
+      "difficulty": 2,
+      "tags": [
+        "不定式作定语和宾语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-042"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "He is a person respecting to",
+        "He is a person respect",
+        "He is a person to respected",
+        "He is a person to respect"
+      ],
+      "answer": "D",
+      "analysis": "to respect 作定语修饰 person。",
+      "difficulty": 3,
+      "tags": [
+        "不定式作定语和宾语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-043"
+    },
+    {
+      "type": "single",
+      "stem": "We hope ___ more kindness. 横线处填哪一个？",
+      "options": [
+        "to see",
+        "seeing",
+        "see",
+        "seen"
+      ],
+      "answer": "A",
+      "analysis": "hope 后面接 to see 作宾语。",
+      "difficulty": 3,
+      "tags": [
+        "不定式作定语和宾语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-044"
+    },
+    {
+      "type": "single",
+      "stem": "She stayed ___ the old man. 表示为了帮助，横线处填哪一个？",
+      "options": [
+        "helping",
+        "help",
+        "to help",
+        "helped"
+      ],
+      "answer": "C",
+      "analysis": "to help 作目的状语。",
+      "difficulty": 2,
+      "tags": [
+        "不定式作目的状语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-045"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句表示目的？",
+      "options": [
+        "He got up early catching the bus yesterday",
+        "In order to catch, the bus got up",
+        "He got up early to caught the bus",
+        "He got up early in order to catch the first bus"
+      ],
+      "answer": "D",
+      "analysis": "in order to catch 说明早起的目的。",
+      "difficulty": 2,
+      "tags": [
+        "不定式作目的状语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-046"
+    },
+    {
+      "type": "single",
+      "stem": "___ honest, she told the teacher. 横线处用哪一个开头？",
+      "options": [
+        "To be",
+        "Being to",
+        "Be",
+        "Been"
+      ],
+      "answer": "A",
+      "analysis": "To be honest 是目的状语，说明她为什么告诉老师。",
+      "difficulty": 3,
+      "tags": [
+        "不定式作目的状语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-047"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的不定式不是目的？",
+      "options": [
+        "I came to leave a message",
+        "I want to leave",
+        "I opened the door to let her in",
+        "She studied hard to pass"
+      ],
+      "answer": "B",
+      "analysis": "want to leave 里的不定式是宾语。其余三句的不定式表示目的。",
+      "difficulty": 3,
+      "tags": [
+        "不定式作目的状语"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-048"
+    },
+    {
+      "type": "single",
+      "stem": "想表扬同学诚实地交还钱包，哪一句合适？",
+      "options": [
+        "It not was honest of you to return the wallet",
+        "It were honest of you to return the wallet",
+        "It was honest for you to return the wallet",
+        "It was honest of you to return the wallet"
+      ],
+      "answer": "D",
+      "analysis": "It was honest of you to 用来表扬。",
+      "difficulty": 2,
+      "tags": [
+        "评价行为"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-049"
+    },
+    {
+      "type": "single",
+      "stem": "想说自己留下来是为了帮忙，哪一句合适？",
+      "options": [
+        "I stayed in order to help",
+        "I stayed in order to helping",
+        "I stayed helping to in order",
+        "Help stayed I"
+      ],
+      "answer": "A",
+      "analysis": "in order to help 表示目的。",
+      "difficulty": 2,
+      "tags": [
+        "评价行为"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-050"
+    },
+    {
+      "type": "single",
+      "stem": "想说明尊重别人是一种美德，哪一句合适？",
+      "options": [
+        "Respect for others is an virtue",
+        "Respect for others is a virtue",
+        "Respect for others are a virtue",
+        "Respect for other is a virtue"
+      ],
+      "answer": "B",
+      "analysis": "is a virtue 用来下判断。",
+      "difficulty": 3,
+      "tags": [
+        "评价行为"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-051"
+    },
+    {
+      "type": "single",
+      "stem": "同学承认错误，你认为这很有责任心，应回答什么？",
+      "options": [
+        "That were responsible of you",
+        "That was responsibly of you",
+        "That was responsible of you",
+        "That was responsibility of you"
+      ],
+      "answer": "C",
+      "analysis": "That was responsible of you 用来肯定。",
+      "difficulty": 3,
+      "tags": [
+        "评价行为"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-052"
+    },
+    {
+      "type": "single",
+      "stem": "After the trip, Mei found a wallet on the bus. She stayed there to wait for the owner. Her teacher said it was responsible of her to return it. Mei 在公交车上发现了什么？",
+      "options": [
+        "一个钱包",
+        "一只灯笼",
+        "一枚奖牌",
+        "一本诗集"
+      ],
+      "answer": "A",
+      "analysis": "短文写 found a wallet。",
+      "difficulty": 2,
+      "tags": [
+        "读善行短文"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-053"
+    },
+    {
+      "type": "single",
+      "stem": "After the trip, Mei found a wallet on the bus. She stayed there to wait for the owner. Her teacher said it was responsible of her to return it. 她为什么留下？",
+      "options": [
+        "为了坐到终点",
+        "为了等失主",
+        "为了放烟花",
+        "短文没有写原因"
+      ],
+      "answer": "B",
+      "analysis": "短文写 to wait for the owner。",
+      "difficulty": 2,
+      "tags": [
+        "读善行短文"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-054"
+    },
+    {
+      "type": "single",
+      "stem": "After the trip, Mei found a wallet on the bus. She stayed there to wait for the owner. Her teacher said it was responsible of her to return it. 老师怎样评价她？",
+      "options": [
+        "她不该多管闲事",
+        "她应该留下钱包",
+        "归还钱包很有责任心",
+        "老师没有评价"
+      ],
+      "answer": "C",
+      "analysis": "短文写 responsible of her to return it。",
+      "difficulty": 3,
+      "tags": [
+        "读善行短文"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-055"
+    },
+    {
+      "type": "single",
+      "stem": "After the trip, Mei found a wallet on the bus. She stayed there to wait for the owner. Her teacher said it was responsible of her to return it. 作者的态度更接近哪一种？",
+      "options": [
+        "批评 Mei 多管闲事",
+        "只在介绍公交车",
+        "为失主担心钱包被花掉但没有评价 Mei",
+        "肯定 Mei 的做法"
+      ],
+      "answer": "D",
+      "analysis": "老师的评价是肯定的，叙述没有批评她。",
+      "difficulty": 3,
+      "tags": [
+        "读善行短文"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-056"
+    },
+    {
+      "type": "single",
+      "stem": "要点：捡到钱包、等失主、老师认为有责任心。哪一句三个要点都有？",
+      "options": [
+        "Mei found a wallet",
+        "Mei found a wallet, waited for the owner, and her teacher said she was responsible",
+        "The bus was crowded",
+        "Teachers are busy"
+      ],
+      "answer": "B",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写评论句"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-057"
+    },
+    {
+      "type": "single",
+      "stem": "评论里用不定式表示目的，哪一句正确？",
+      "options": [
+        "She went back to returned the wallet",
+        "She went back returning the wallet yesterday's purpose",
+        "She went back to return the wallet",
+        "To returned the wallet she went"
+      ],
+      "answer": "C",
+      "analysis": "to return 用原形。",
+      "difficulty": 2,
+      "tags": [
+        "写评论句"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-058"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为评论的第一句？",
+      "options": [
+        "Mei made a choice that show kindness",
+        "Mei made an choice that shows kindness",
+        "Mei made a choice that shows kind",
+        "Mei made a choice that shows kindness"
+      ],
+      "answer": "D",
+      "analysis": "评论可以先点出 Mei made a choice。",
+      "difficulty": 3,
+      "tags": [
+        "写评论句"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-059"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的不定式作定语？",
+      "options": [
+        "She had a chance to help",
+        "She had a chance helping to",
+        "To help she chance had",
+        "Help to chance a she"
+      ],
+      "answer": "A",
+      "analysis": "to help 修饰 chance。",
+      "difficulty": 3,
+      "tags": [
+        "写评论句"
+      ],
+      "source": "教材同步 · 必修第三册 第2单元 Morals and Virtues",
+      "id": "english-h3-r03-必修第三册-060"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「多样性」？",
+      "options": [
+        "ethnic",
+        "region",
+        "diversity",
+        "minority"
+      ],
+      "answer": "C",
+      "analysis": "diversity 的意思是多样性。",
+      "difficulty": 2,
+      "tags": [
+        "多元文化"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-061"
+    },
+    {
+      "type": "single",
+      "stem": "「ethnic」的中文意思是哪一个？",
+      "options": [
+        "多样性",
+        "地区",
+        "少数民族",
+        "民族的"
+      ],
+      "answer": "D",
+      "analysis": "ethnic 的意思是民族的。",
+      "difficulty": 2,
+      "tags": [
+        "多元文化"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-062"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「地区」的单词。",
+      "options": [
+        "region",
+        "diversity",
+        "ethnic",
+        "minority"
+      ],
+      "answer": "A",
+      "analysis": "表示地区的单词是 region。",
+      "difficulty": 3,
+      "tags": [
+        "多元文化"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-063"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「少数民族」？",
+      "options": [
+        "diversity",
+        "minority",
+        "ethnic",
+        "region"
+      ],
+      "answer": "B",
+      "analysis": "minority 的意思是少数民族。",
+      "difficulty": 3,
+      "tags": [
+        "多元文化"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-064"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「服饰」？",
+      "options": [
+        "cuisine",
+        "belief",
+        "greeting",
+        "costume"
+      ],
+      "answer": "D",
+      "analysis": "costume 的意思是服饰。",
+      "difficulty": 2,
+      "tags": [
+        "文化习俗"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-065"
+    },
+    {
+      "type": "single",
+      "stem": "「cuisine」的中文意思是哪一个？",
+      "options": [
+        "菜肴",
+        "服饰",
+        "信仰",
+        "问候语"
+      ],
+      "answer": "A",
+      "analysis": "cuisine 的意思是菜肴。",
+      "difficulty": 2,
+      "tags": [
+        "文化习俗"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-066"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「信仰」的单词。",
+      "options": [
+        "costume",
+        "belief",
+        "cuisine",
+        "greeting"
+      ],
+      "answer": "B",
+      "analysis": "表示信仰的单词是 belief。",
+      "difficulty": 3,
+      "tags": [
+        "文化习俗"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-067"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「问候语」？",
+      "options": [
+        "costume",
+        "cuisine",
+        "greeting",
+        "belief"
+      ],
+      "answer": "C",
+      "analysis": "greeting 的意思是问候语。",
+      "difficulty": 3,
+      "tags": [
+        "文化习俗"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-068"
+    },
+    {
+      "type": "single",
+      "stem": "He said, I am tired. 改成间接引语，哪一句正确？",
+      "options": [
+        "He said that he was tired",
+        "He said that I am tired",
+        "He said that he is tired now yesterday",
+        "He said me tired"
+      ],
+      "answer": "A",
+      "analysis": "said 是过去式，间接引语里 I am 改成 he was。",
+      "difficulty": 2,
+      "tags": [
+        "间接引语"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-069"
+    },
+    {
+      "type": "single",
+      "stem": "She said, I will visit you tomorrow. 哪一句是合适的间接引语？",
+      "options": [
+        "She said that she will visit you tomorrow",
+        "She said that she would visit me the next day",
+        "She said that I would visit you tomorrow",
+        "She said that she visits me tomorrow"
+      ],
+      "answer": "B",
+      "analysis": "will 改为 would，tomorrow 改为 the next day，you 按听话人改成 me。",
+      "difficulty": 2,
+      "tags": [
+        "间接引语"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-070"
+    },
+    {
+      "type": "single",
+      "stem": "Tom said, We saw a festival yesterday. 哪一句正确？",
+      "options": [
+        "Tom said that we saw a festival yesterday",
+        "Tom said that they saw a festival tomorrow",
+        "Tom said that they had seen a festival the day before",
+        "Tom said that they have seen a festival yesterday"
+      ],
+      "answer": "C",
+      "analysis": "saw 往前推一步用 had seen，yesterday 改为 the day before。",
+      "difficulty": 3,
+      "tags": [
+        "间接引语"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-071"
+    },
+    {
+      "type": "single",
+      "stem": "把 May I use your pen? 转述给别人，哪一句合适？",
+      "options": [
+        "She asked if she can use your pen",
+        "She asked that use your pen",
+        "She said me to pen",
+        "She asked if she could use my pen"
+      ],
+      "answer": "D",
+      "analysis": "请求用 asked if，may 改为 could。",
+      "difficulty": 3,
+      "tags": [
+        "间接引语"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-072"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句省略 that 后仍然正确？",
+      "options": [
+        "He said was he ready",
+        "He said he was ready",
+        "He said that was he ready",
+        "He said he is ready yesterday"
+      ],
+      "answer": "B",
+      "analysis": "said 后面可以省 that，但语序仍是 he was ready。",
+      "difficulty": 2,
+      "tags": [
+        "间接引语中的 that"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-073"
+    },
+    {
+      "type": "single",
+      "stem": "She told me ___ she liked the costume. 横线可以填哪一个？",
+      "options": [
+        "what",
+        "which",
+        "that",
+        "who"
+      ],
+      "answer": "C",
+      "analysis": "told me 后面用 that 引导宾语从句，that 也可以省略。",
+      "difficulty": 2,
+      "tags": [
+        "间接引语中的 that"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-074"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句语序错了？",
+      "options": [
+        "He said the food was delicious",
+        "He said that the food was delicious",
+        "He told me the food was delicious",
+        "He said that was the food delicious"
+      ],
+      "answer": "D",
+      "analysis": "间接引语要用陈述语序 the food was delicious。",
+      "difficulty": 3,
+      "tags": [
+        "间接引语中的 that"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-075"
+    },
+    {
+      "type": "single",
+      "stem": "They said they ___ the greeting the day before. 横线处填哪一个？",
+      "options": [
+        "had learned",
+        "have learned",
+        "learn",
+        "are learning"
+      ],
+      "answer": "A",
+      "analysis": "said 之后，原来说的 learned 要改成 had learned。",
+      "difficulty": 3,
+      "tags": [
+        "间接引语中的 that"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-076"
+    },
+    {
+      "type": "single",
+      "stem": "想说这个地区的服饰和自己家乡不同，哪一句合适？",
+      "options": [
+        "The costumes in this region are different of those in my hometown",
+        "The costumes in this region is different from those in my hometown",
+        "The costumes in this region are different from those in my hometown",
+        "The costumes in this region are difference from those in my hometown"
+      ],
+      "answer": "C",
+      "analysis": "different from 用来比较。",
+      "difficulty": 2,
+      "tags": [
+        "比较文化差异"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-077"
+    },
+    {
+      "type": "single",
+      "stem": "想转述导游的话 I like this cuisine，哪一句正确？",
+      "options": [
+        "The guide said that I like this cuisine",
+        "The guide said that he likes this cuisine tomorrow",
+        "The guide told that like he cuisine",
+        "The guide said that he liked that cuisine"
+      ],
+      "answer": "D",
+      "analysis": "转述时 I like 改成 he liked。",
+      "difficulty": 2,
+      "tags": [
+        "比较文化差异"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-078"
+    },
+    {
+      "type": "single",
+      "stem": "想礼貌地询问一项信仰是否可以拍照，哪一句合适？",
+      "options": [
+        "Could you tell me if I may take photos",
+        "Could you tell me if I may taked photos",
+        "Could you tell me if I may to take photos",
+        "Could you tell me if may I take photos"
+      ],
+      "answer": "A",
+      "analysis": "礼貌询问用 Could you tell me if。",
+      "difficulty": 3,
+      "tags": [
+        "比较文化差异"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-079"
+    },
+    {
+      "type": "single",
+      "stem": "想说明问候语不一样并不代表不尊重，哪一句合适？",
+      "options": [
+        "A different greeting doe not mean less respect",
+        "A different greeting does not mean less respect",
+        "An different greeting does not mean less respect",
+        "A different greeting do not mean less respect"
+      ],
+      "answer": "B",
+      "analysis": "does not mean 用来澄清看法。",
+      "difficulty": 3,
+      "tags": [
+        "比较文化差异"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-080"
+    },
+    {
+      "type": "single",
+      "stem": "The guide said that the costumes were made by a local minority group. He also said they had learned the dance the year before. Visitors may watch, but they should ask before taking photos. 服饰是谁做的？",
+      "options": [
+        "导游本人",
+        "游客",
+        "短文没有说",
+        "当地的一个少数民族群体"
+      ],
+      "answer": "D",
+      "analysis": "短文写 a local minority group。",
+      "difficulty": 2,
+      "tags": [
+        "读文化短文"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-081"
+    },
+    {
+      "type": "single",
+      "stem": "The guide said that the costumes were made by a local minority group. He also said they had learned the dance the year before. Visitors may watch, but they should ask before taking photos. 舞蹈是什么时候学的？",
+      "options": [
+        "前一年",
+        "当天",
+        "下一年",
+        "十年后"
+      ],
+      "answer": "A",
+      "analysis": "短文写 the year before。",
+      "difficulty": 2,
+      "tags": [
+        "读文化短文"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-082"
+    },
+    {
+      "type": "single",
+      "stem": "The guide said that the costumes were made by a local minority group. He also said they had learned the dance the year before. Visitors may watch, but they should ask before taking photos. 游客拍照前应该做什么？",
+      "options": [
+        "直接拍摄",
+        "先询问",
+        "穿上服饰",
+        "离开"
+      ],
+      "answer": "B",
+      "analysis": "短文写 ask before taking photos。",
+      "difficulty": 3,
+      "tags": [
+        "读文化短文"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-083"
+    },
+    {
+      "type": "single",
+      "stem": "The guide said that the costumes were made by a local minority group. He also said they had learned the dance the year before. Visitors may watch, but they should ask before taking photos. 哪一句和短文一致？",
+      "options": [
+        "Visitors must take photos",
+        "The guide made the costumes",
+        "Visitors should ask before taking photos",
+        "The dance will be learned next year"
+      ],
+      "answer": "C",
+      "analysis": "规则是先问再拍。",
+      "difficulty": 3,
+      "tags": [
+        "读文化短文"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-084"
+    },
+    {
+      "type": "single",
+      "stem": "要点：服饰由当地群体制作、舞蹈前一年学会、拍照前要问。哪一句三个要点都有？",
+      "options": [
+        "The costumes were made by a local group, they had learned the dance the year before, and visitors should ask before taking photos",
+        "The costumes are colourful",
+        "The dance is long",
+        "Visitors like photos"
+      ],
+      "answer": "A",
+      "analysis": "三个要点都要出现。",
+      "difficulty": 2,
+      "tags": [
+        "写文化笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-085"
+    },
+    {
+      "type": "single",
+      "stem": "把导游的话 We made these costumes 写进笔记，哪一句正确？",
+      "options": [
+        "The guide said that we made these costumes",
+        "The guide said that they had made those costumes",
+        "The guide said that they make these costumes tomorrow",
+        "The guide said that made they costumes"
+      ],
+      "answer": "B",
+      "analysis": "we made 在 said 之后改成 they had made。",
+      "difficulty": 2,
+      "tags": [
+        "写文化笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-086"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句适合作为笔记的第一句？",
+      "options": [
+        "Today I learned about an local ethnic group",
+        "Today I learning about a local ethnic group",
+        "Today I learned about a local ethnic group",
+        "Today I leerned about a local ethnic group"
+      ],
+      "answer": "C",
+      "analysis": "笔记开头可以写 Today I learned about。",
+      "difficulty": 3,
+      "tags": [
+        "写文化笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-087"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句省略 that 后仍然正确？",
+      "options": [
+        "He said was the food special",
+        "He said that was the food special",
+        "He said the food is special yesterday",
+        "He said the food was special"
+      ],
+      "answer": "D",
+      "analysis": "省掉 that 以后仍用陈述语序 the food was special。",
+      "difficulty": 3,
+      "tags": [
+        "写文化笔记"
+      ],
+      "source": "教材同步 · 必修第三册 第3单元 Diverse Cultures",
+      "id": "english-h3-r03-必修第三册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「宇航员」？",
+      "options": [
+        "orbit",
+        "astronaut",
+        "rocket",
+        "universe"
+      ],
+      "answer": "B",
+      "analysis": "astronaut 的意思是宇航员。",
+      "difficulty": 2,
+      "tags": [
+        "太空探索"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「orbit」的中文意思是哪一个？",
+      "options": [
+        "宇航员",
+        "火箭",
+        "轨道",
+        "宇宙"
+      ],
+      "answer": "C",
+      "analysis": "orbit 的意思是轨道。",
+      "difficulty": 2,
+      "tags": [
+        "太空探索"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「火箭」的单词。",
+      "options": [
+        "astronaut",
+        "orbit",
+        "universe",
+        "rocket"
+      ],
+      "answer": "D",
+      "analysis": "表示火箭的单词是 rocket。",
+      "difficulty": 3,
+      "tags": [
+        "太空探索"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「宇宙」？",
+      "options": [
+        "universe",
+        "astronaut",
+        "orbit",
+        "rocket"
+      ],
+      "answer": "A",
+      "analysis": "universe 的意思是宇宙。",
+      "difficulty": 3,
+      "tags": [
+        "太空探索"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-092"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「行星」？",
+      "options": [
+        "satellite",
+        "gravity",
+        "planet",
+        "mission"
+      ],
+      "answer": "C",
+      "analysis": "planet 的意思是行星。",
+      "difficulty": 2,
+      "tags": [
+        "航天"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-093"
+    },
+    {
+      "type": "single",
+      "stem": "「satellite」的中文意思是哪一个？",
+      "options": [
+        "行星",
+        "重力",
+        "任务",
+        "卫星"
+      ],
+      "answer": "D",
+      "analysis": "satellite 的意思是卫星。",
+      "difficulty": 2,
+      "tags": [
+        "航天"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-094"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「重力」的单词。",
+      "options": [
+        "gravity",
+        "planet",
+        "satellite",
+        "mission"
+      ],
+      "answer": "A",
+      "analysis": "表示重力的单词是 gravity。",
+      "difficulty": 3,
+      "tags": [
+        "航天"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-095"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「任务」？",
+      "options": [
+        "planet",
+        "mission",
+        "satellite",
+        "gravity"
+      ],
+      "answer": "B",
+      "analysis": "mission 的意思是任务。",
+      "difficulty": 3,
+      "tags": [
+        "航天"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-096"
+    },
+    {
+      "type": "single",
+      "stem": "___ a rocket is difficult. 用不定式作主语，横线处填哪一个？",
+      "options": [
+        "Launch",
+        "Launching to",
+        "Launched",
+        "To launch"
+      ],
+      "answer": "D",
+      "analysis": "句首用 To launch 作主语。",
+      "difficulty": 2,
+      "tags": [
+        "不定式作主语和表语"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-097"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句用 it 作形式主语？",
+      "options": [
+        "It is hard to leave the planet",
+        "To leave the planet is hard it",
+        "Hard is to leave it the planet",
+        "It hard to leave"
+      ],
+      "answer": "A",
+      "analysis": "It 是形式主语，真正的主语是 to leave the planet。",
+      "difficulty": 2,
+      "tags": [
+        "不定式作主语和表语"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-098"
+    },
+    {
+      "type": "single",
+      "stem": "Her dream is ___ an astronaut. 横线处填哪一个？",
+      "options": [
+        "becoming to",
+        "to become",
+        "become",
+        "became"
+      ],
+      "answer": "B",
+      "analysis": "dream 的表语可以用 to become。",
+      "difficulty": 3,
+      "tags": [
+        "不定式作主语和表语"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-099"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "It takes years train for a mission",
+        "It takes years to trained for a mission",
+        "It takes years to train for a mission",
+        "Takes it years to train for a mission"
+      ],
+      "answer": "C",
+      "analysis": "It takes years to train 里的 to train 是真正的主语。",
+      "difficulty": 3,
+      "tags": [
+        "不定式作主语和表语"
+      ],
+      "source": "教材同步 · 必修第三册 第4单元 Space Exploration",
+      "id": "english-h3-r03-必修第三册-100"
+    }
+  ]
+}

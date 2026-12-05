@@ -1,0 +1,1484 @@
+{
+  "subject": "math",
+  "grade": "g8",
+  "id": "r03-八上",
+  "title": "八上",
+  "origin": "taxonomy-junior-high-math",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "fill",
+      "stem": "下面五个三角形的三边长分别为：(1) 3、3、3；(2) 3、3、4；(3) 5、5、5；(4) 2、3、4；(5) 6、6、6。其中等边三角形有几个？",
+      "answer": "3",
+      "analysis": "三边都相等的是等边三角形，即 (1)、(3)、(5)，共 3 个。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的概念与分类"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.1",
+      "id": "math-g8-r03-八上-001"
+    },
+    {
+      "type": "single",
+      "stem": "一个三角形三个内角的度数之比为 1:2:3，按角分类它是什么三角形？",
+      "options": [
+        "锐角三角形",
+        "钝角三角形",
+        "直角三角形",
+        "等边三角形"
+      ],
+      "answer": "C",
+      "analysis": "三个角分别是 30°、60°、90°（180°÷6=30°），有一个直角，所以是直角三角形。",
+      "difficulty": 3,
+      "tags": [
+        "三角形的概念与分类"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.1",
+      "id": "math-g8-r03-八上-002"
+    },
+    {
+      "type": "single",
+      "stem": "等腰三角形的一个内角是 100°，按角分类它是什么三角形？",
+      "options": [
+        "直角三角形",
+        "锐角三角形",
+        "等边三角形",
+        "钝角三角形"
+      ],
+      "answer": "D",
+      "analysis": "100° 是钝角，只能是顶角（两个底角相等，若 100° 为底角则两底角和为 200°>180°），另两角各为 40°，有一个钝角，是钝角三角形。",
+      "difficulty": 5,
+      "tags": [
+        "三角形的概念与分类"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.1",
+      "id": "math-g8-r03-八上-003"
+    },
+    {
+      "type": "single",
+      "stem": "三边为 3、4、x，x 的取值范围？",
+      "options": [
+        "x>1",
+        "x<7",
+        "3<x<4",
+        "1<x<7"
+      ],
+      "answer": "D",
+      "analysis": "由 4-3<x<4+3 得 1<x<7。",
+      "difficulty": 3,
+      "tags": [
+        "三角形三边关系"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-004"
+    },
+    {
+      "type": "single",
+      "stem": "下列各组线段中，能构成三角形的是哪一组？",
+      "options": [
+        "3、4、5",
+        "2、3、5",
+        "1、2、4",
+        "4、4、9"
+      ],
+      "answer": "A",
+      "analysis": "A 中 3+4>5 且最大边 5 小于另两边之和；B 中 2+3=5，C 中 1+2<4，D 中 4+4<9，都不能构成三角形。",
+      "difficulty": 2,
+      "tags": [
+        "三角形三边关系"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-005"
+    },
+    {
+      "type": "fill",
+      "stem": "三角形的两边长分别为 5 和 9，第三边长为整数，则第三边最大是多少？",
+      "answer": "13",
+      "analysis": "第三边 x 满足 9-5<x<9+5，即 4<x<14，整数最大为 13。",
+      "difficulty": 3,
+      "tags": [
+        "三角形三边关系"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-006"
+    },
+    {
+      "type": "fill",
+      "stem": "等腰三角形的两边长分别为 4 和 9，求它的周长。",
+      "answer": "22",
+      "analysis": "若腰为 4，则三边 4、4、9，4+4<9 不能构成三角形；若腰为 9，则三边 9、9、4，可以构成，周长 9+9+4=22。",
+      "difficulty": 5,
+      "tags": [
+        "三角形三边关系"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-007"
+    },
+    {
+      "type": "single",
+      "stem": "钝角三角形的高在三角形外部吗？下列说法哪一个正确？",
+      "options": [
+        "三条高都在三角形内部",
+        "钝角所对边上的高在三角形内部，另外两条在外部",
+        "三条高都在三角形外部",
+        "只有一条高在三角形外部"
+      ],
+      "answer": "B",
+      "analysis": "钝角所对的边上的高落在三角形内部，从两个锐角顶点向对边（的延长线）作的高落在三角形外部。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的高"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-008"
+    },
+    {
+      "type": "fill",
+      "stem": "直角三角形的三条高中，有几条高恰好落在三角形的边上？",
+      "answer": "2",
+      "analysis": "两条直角边互相垂直，各自是对方上的高，所以有 2 条高与直角边重合，斜边上的高在三角形内部。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的高"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-009"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 的面积为 24 cm²，BC=8 cm，AD 是 BC 边上的高，求 AD 的长（单位：cm）。",
+      "answer": "6",
+      "analysis": "面积=BC×AD÷2，所以 AD=2×24÷8=6。",
+      "difficulty": 3,
+      "tags": [
+        "三角形的高"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-010"
+    },
+    {
+      "type": "single",
+      "stem": "钝角三角形三条高所在直线的交点在什么位置？",
+      "options": [
+        "三角形内部",
+        "某一边的中点",
+        "三角形外部",
+        "某一个顶点"
+      ],
+      "answer": "C",
+      "analysis": "三角形三条高所在直线交于一点；锐角三角形交点在内部，直角三角形在直角顶点，钝角三角形在外部。",
+      "difficulty": 3,
+      "tags": [
+        "三角形的高"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-011"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 中 AD 是 BC 边中线，△ABD 与 △ACD 面积关系？",
+      "options": [
+        "△ABD 的面积较大",
+        "相等",
+        "△ACD 的面积较大",
+        "无法确定"
+      ],
+      "answer": "B",
+      "analysis": "两个三角形等底（BD=CD）且高相同（都是 A 到 BC 的距离），所以面积相等。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的中线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-012"
+    },
+    {
+      "type": "fill",
+      "stem": "AD 是 △ABC 中 BC 边上的中线，BC=10 cm，求 BD 的长（单位：cm）。",
+      "answer": "5",
+      "analysis": "中线把对边分成相等的两段，BD=BC÷2=5。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的中线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-013"
+    },
+    {
+      "type": "fill",
+      "stem": "AD 是 △ABC 中 BC 边上的中线，△ABC 的面积为 30 cm²，求 △ABD 的面积（单位：cm²）。",
+      "answer": "15",
+      "analysis": "中线把三角形分成面积相等的两部分，△ABD 的面积=30÷2=15。",
+      "difficulty": 3,
+      "tags": [
+        "三角形的中线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-014"
+    },
+    {
+      "type": "fill",
+      "stem": "AD 是 △ABC 中 BC 边上的中线，AB=7 cm，AC=5 cm，则 △ABD 的周长比 △ACD 的周长大多少（单位：cm）？",
+      "answer": "2",
+      "analysis": "两三角形周长之差=(AB+BD+AD)-(AC+CD+AD)，BD=CD，AD 公共，故差为 AB-AC=2。",
+      "difficulty": 5,
+      "tags": [
+        "三角形的中线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-015"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中 AD 平分 ∠A=60°，∠BAD 多大？（单位：度）",
+      "answer": "30",
+      "analysis": "角平分线把角分成相等的两部分，∠BAD=60°÷2=30°。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的角平分线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-016"
+    },
+    {
+      "type": "fill",
+      "stem": "AD 是 △ABC 的角平分线，∠BAD=25°，则 ∠BAC 是多少度？",
+      "answer": "50",
+      "analysis": "AD 平分 ∠BAC，所以 ∠BAC=2∠BAD=50°。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的角平分线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-017"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中，∠B=50°，∠C=70°，AD 平分 ∠BAC 交 BC 于 D，求 ∠ADB 的度数。",
+      "answer": "100",
+      "analysis": "∠BAC=180°-50°-70°=60°，∠BAD=30°；在 △ABD 中 ∠ADB=180°-50°-30°=100°。",
+      "difficulty": 3,
+      "tags": [
+        "三角形的角平分线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-018"
+    },
+    {
+      "type": "single",
+      "stem": "三角形三条角平分线交于一点，这个点位于哪里？",
+      "options": [
+        "三角形内部",
+        "三角形外部",
+        "三角形的一条边上",
+        "三角形的一个顶点"
+      ],
+      "answer": "A",
+      "analysis": "三角形三条内角平分线都在三角形内部，它们的交点（内心）也在三角形内部。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的角平分线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-019"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中，∠A=80°，BD 平分 ∠ABC，CE 平分 ∠ACB，BD、CE 相交于点 O，求 ∠BOC 的度数。",
+      "answer": "130",
+      "analysis": "∠ABC+∠ACB=100°，∠OBC+∠OCB=50°，所以 ∠BOC=180°-50°=130°。",
+      "difficulty": 5,
+      "tags": [
+        "三角形的角平分线"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.2",
+      "id": "math-g8-r03-八上-020"
+    },
+    {
+      "type": "fill",
+      "stem": "三角形两个角分别为 50°、60°，第三个角？（单位：度）",
+      "answer": "70",
+      "analysis": "三角形内角和为 180°，第三个角为 180°-50°-60°=70°。",
+      "difficulty": 2,
+      "tags": [
+        "三角形内角和定理"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-021"
+    },
+    {
+      "type": "fill",
+      "stem": "三角形的三个内角中，一个是 100°，一个是 30°，第三个内角是多少度？",
+      "answer": "50",
+      "analysis": "180°-100°-30°=50°。",
+      "difficulty": 2,
+      "tags": [
+        "三角形内角和定理"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-022"
+    },
+    {
+      "type": "fill",
+      "stem": "三角形三个内角的度数之比为 2:3:4，求最大内角的度数。",
+      "answer": "80",
+      "analysis": "最大角=180°×4÷(2+3+4)=80°。",
+      "difficulty": 3,
+      "tags": [
+        "三角形内角和定理"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-023"
+    },
+    {
+      "type": "single",
+      "stem": "证明三角形内角和为 180° 时，过顶点 A 作 BC 的平行线，主要用到的依据是什么？",
+      "options": [
+        "两直线平行，内错角相等",
+        "两直线平行，同旁内角互补",
+        "对顶角相等",
+        "三角形的外角等于不相邻两内角之和"
+      ],
+      "answer": "A",
+      "analysis": "过 A 作 DE∥BC，则 ∠B=∠BAD，∠C=∠CAE（内错角相等），再与 ∠BAC 合起来构成平角 180°。",
+      "difficulty": 3,
+      "tags": [
+        "三角形内角和定理"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-024"
+    },
+    {
+      "type": "fill",
+      "stem": "等腰三角形的一个内角为 80°，它的顶角可能是多少度？（把所有可能值按从小到大依次写出，用逗号隔开）",
+      "answer": "20|80",
+      "analysis": "若 80° 是顶角，顶角为 80°；若 80° 是底角，顶角为 180°-2×80°=20°。所以顶角为 20° 或 80°。",
+      "difficulty": 5,
+      "tags": [
+        "三角形内角和定理"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-025"
+    },
+    {
+      "type": "fill",
+      "stem": "直角三角形一个锐角是 35°，另一个是多少？（单位：度）",
+      "answer": "55",
+      "analysis": "直角三角形两个锐角互余，另一个锐角为 90°-35°=55°。",
+      "difficulty": 2,
+      "tags": [
+        "直角三角形的两个锐角互余"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-026"
+    },
+    {
+      "type": "fill",
+      "stem": "直角三角形的一个锐角为 62°，另一个锐角是多少度？",
+      "answer": "28",
+      "analysis": "两锐角互余，90°-62°=28°。",
+      "difficulty": 2,
+      "tags": [
+        "直角三角形的两个锐角互余"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-027"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 中，∠A=40°，∠B=50°，则 △ABC 是什么三角形？",
+      "options": [
+        "锐角三角形",
+        "钝角三角形",
+        "直角三角形",
+        "等腰三角形"
+      ],
+      "answer": "C",
+      "analysis": "∠A+∠B=90°，所以 ∠C=180°-90°=90°，△ABC 是直角三角形。",
+      "difficulty": 3,
+      "tags": [
+        "直角三角形的两个锐角互余"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-028"
+    },
+    {
+      "type": "fill",
+      "stem": "直角三角形的两个锐角相差 20°，较大的锐角是多少度？",
+      "answer": "55",
+      "analysis": "设两锐角为 x、x+20，则 2x+20=90，x=35，较大的锐角为 55°。",
+      "difficulty": 3,
+      "tags": [
+        "直角三角形的两个锐角互余"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-029"
+    },
+    {
+      "type": "fill",
+      "stem": "Rt△ABC 中，∠ACB=90°，CD⊥AB 于 D，∠A=35°，求 ∠BCD 的度数。",
+      "answer": "35",
+      "analysis": "在 Rt△ABC 中 ∠B=90°-35°=55°；在 Rt△BCD 中 ∠BCD=90°-∠B=35°。",
+      "difficulty": 5,
+      "tags": [
+        "直角三角形的两个锐角互余"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-030"
+    },
+    {
+      "type": "fill",
+      "stem": "三角形两个内角 40°、70°，与第三个角相邻的外角？（单位：度）",
+      "answer": "110",
+      "analysis": "外角等于与它不相邻的两个内角之和：40°+70°=110°。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的外角及其性质"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-031"
+    },
+    {
+      "type": "single",
+      "stem": "三角形的一个外角等于：",
+      "options": [
+        "与它相邻的内角",
+        "与它不相邻的两个内角之和",
+        "三个内角之和",
+        "与它相邻的两个内角之和"
+      ],
+      "answer": "B",
+      "analysis": "三角形的外角等于与它不相邻的两个内角之和，且大于其中任何一个。",
+      "difficulty": 2,
+      "tags": [
+        "三角形的外角及其性质"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-032"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中，BC 的延长线上有一点 D，∠ACD=130°，∠A=50°，求 ∠B 的度数。",
+      "answer": "80",
+      "analysis": "∠ACD 是 △ABC 的外角，∠ACD=∠A+∠B，所以 ∠B=130°-50°=80°。",
+      "difficulty": 3,
+      "tags": [
+        "三角形的外角及其性质"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-033"
+    },
+    {
+      "type": "fill",
+      "stem": "三角形的一个外角为 120°，与它不相邻的两个内角之比为 1:3，求其中较大的那个内角的度数。",
+      "answer": "90",
+      "analysis": "两内角之和为 120°，较大的角为 120°×3÷4=90°。",
+      "difficulty": 3,
+      "tags": [
+        "三角形的外角及其性质"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-034"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中，∠B=40°，∠C=60°，AD 平分 ∠BAC 交 BC 于 D，求 ∠ADC 的度数。",
+      "answer": "80",
+      "analysis": "∠BAC=80°，∠BAD=40°；∠ADC 是 △ABD 的外角，∠ADC=∠B+∠BAD=40°+40°=80°。",
+      "difficulty": 5,
+      "tags": [
+        "三角形的外角及其性质"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-035"
+    },
+    {
+      "type": "single",
+      "stem": "证明“三角形的外角和为 360°”需要写出哪几部分？",
+      "options": [
+        "求作、作法、证明",
+        "猜想、验证、结论",
+        "已知、求证、证明",
+        "画图、测量、结论"
+      ],
+      "answer": "C",
+      "analysis": "几何命题的证明格式包括“已知”“求证”“证明”三部分。",
+      "difficulty": 2,
+      "tags": [
+        "几何证明的基本格式"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-036"
+    },
+    {
+      "type": "single",
+      "stem": "把命题“对顶角相等”写成已知、求证的形式，其中“已知”应写为：",
+      "options": [
+        "∠1=∠2",
+        "∠1 与 ∠2 是对顶角",
+        "对顶角互补",
+        "∠1 与 ∠2 相等"
+      ],
+      "answer": "B",
+      "analysis": "命题的条件（题设）作为已知：∠1 与 ∠2 是对顶角；结论作为求证：∠1=∠2。",
+      "difficulty": 2,
+      "tags": [
+        "几何证明的基本格式"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-037"
+    },
+    {
+      "type": "single",
+      "stem": "证明中写“因为 AB∥CD（∠1 与 ∠2 是直线 AB、CD 被第三条直线所截的内错角），所以 ∠1=∠2”，其依据是：",
+      "options": [
+        "两直线平行，内错角相等",
+        "内错角相等，两直线平行",
+        "两直线平行，同旁内角互补",
+        "对顶角相等"
+      ],
+      "answer": "A",
+      "analysis": "已知两直线平行，推出内错角相等，用的是平行线的性质：两直线平行，内错角相等。",
+      "difficulty": 3,
+      "tags": [
+        "几何证明的基本格式"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-038"
+    },
+    {
+      "type": "single",
+      "stem": "几何证明的每一步都要有依据。下列哪一项不能作为推理的依据？",
+      "options": [
+        "已知条件",
+        "学过的定义、定理",
+        "图形看起来相等",
+        "已经证明过的结论"
+      ],
+      "answer": "C",
+      "analysis": "依据必须是已知条件、定义、公理、定理或已证结论，凭图形“看起来”相等不能作为依据。",
+      "difficulty": 3,
+      "tags": [
+        "几何证明的基本格式"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-039"
+    },
+    {
+      "type": "fill",
+      "stem": "证明“三角形的外角和为 360°”时，在 △ABC 每个顶点处取一个外角，每个顶点处的内角与外角互为邻补角。三个顶点处内角与外角的总和是多少度？",
+      "answer": "540",
+      "analysis": "每个顶点处内角与外角之和为 180°，三个顶点共 3×180°=540°；再减去内角和 180°，得外角和 360°。",
+      "difficulty": 3,
+      "tags": [
+        "几何证明的基本格式"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 13.3",
+      "id": "math-g8-r03-八上-040"
+    },
+    {
+      "type": "single",
+      "stem": "三角形薄板的重心在哪里？",
+      "options": [
+        "三条高的交点",
+        "三条角平分线的交点",
+        "三边垂直平分线的交点",
+        "三条中线的交点"
+      ],
+      "answer": "D",
+      "analysis": "匀质三角形薄板的重心是三条中线的交点。",
+      "difficulty": 2,
+      "tags": [
+        "综合与实践：确定匀质薄板的重心位置"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 综合与实践",
+      "id": "math-g8-r03-八上-041"
+    },
+    {
+      "type": "fill",
+      "stem": "用悬挂法找三角形薄板的重心：每次悬挂静止后，沿悬线在薄板上画一条线，重心就在这些线上。至少要悬挂几次，才能确定重心的位置？",
+      "answer": "2",
+      "analysis": "两条不平行的线相交于一点，悬挂 2 次得到两条线，它们的交点就是重心。",
+      "difficulty": 3,
+      "tags": [
+        "综合与实践：确定匀质薄板的重心位置"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 综合与实践",
+      "id": "math-g8-r03-八上-042"
+    },
+    {
+      "type": "fill",
+      "stem": "匀质三角形薄板 ABC 中，AD 是 BC 边上的中线，BC=12 cm，求 BD 的长（单位：cm）。",
+      "answer": "6",
+      "analysis": "中点把线段平分，BD=BC÷2=6。",
+      "difficulty": 2,
+      "tags": [
+        "综合与实践：确定匀质薄板的重心位置"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 综合与实践",
+      "id": "math-g8-r03-八上-043"
+    },
+    {
+      "type": "single",
+      "stem": "把匀质三角形薄板 ABC 从顶点 A 处悬挂，静止时悬线（竖直线）经过薄板的重心，它与 BC 边的交点是：",
+      "options": [
+        "BC 的中点",
+        "从 A 作 BC 的垂线的垂足",
+        "∠A 的平分线与 BC 的交点",
+        "BC 的三等分点"
+      ],
+      "answer": "A",
+      "analysis": "重心在 BC 边的中线 AD 上，悬线过 A 和重心，所以与 BC 的交点是 BC 的中点。",
+      "difficulty": 3,
+      "tags": [
+        "综合与实践：确定匀质薄板的重心位置"
+      ],
+      "source": "教材同步 · 八上 第十三章 三角形 综合与实践",
+      "id": "math-g8-r03-八上-044"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC≌△DEF，则点 A 的对应点是？",
+      "options": [
+        "D",
+        "E",
+        "F",
+        "无法确定"
+      ],
+      "answer": "A",
+      "analysis": "全等式中字母按对应顶点顺序书写，A 与 D 对应。",
+      "difficulty": 2,
+      "tags": [
+        "全等图形与全等三角形"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-045"
+    },
+    {
+      "type": "single",
+      "stem": "下列说法正确的是：",
+      "options": [
+        "面积相等的两个三角形全等",
+        "周长相等的两个三角形全等",
+        "能够完全重合的两个图形全等",
+        "形状相同的两个图形全等"
+      ],
+      "answer": "C",
+      "analysis": "全等图形的定义就是能够完全重合的图形；面积或周长相等、形状相同都不能保证完全重合。",
+      "difficulty": 2,
+      "tags": [
+        "全等图形与全等三角形"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-046"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC≌△CDE，则 AB 的对应边是：",
+      "options": [
+        "DE",
+        "CD",
+        "CE"
+      ],
+      "answer": "B",
+      "analysis": "对应顶点：A↔C，B↔D，C↔E，所以 AB 的对应边是 CD。",
+      "difficulty": 3,
+      "tags": [
+        "全等图形与全等三角形"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-047"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC≌△DEF，AB=5，DE 多长？（顶点按 A↔D，B↔E，C↔F 对应）",
+      "answer": "5",
+      "analysis": "全等三角形对应边相等，AB 与 DE 是对应边，DE=AB=5。",
+      "difficulty": 2,
+      "tags": [
+        "全等三角形的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-048"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC≌△DEF，∠B=70°，则 ∠E 是多少度？",
+      "answer": "70",
+      "analysis": "∠B 与 ∠E 是对应角，全等三角形对应角相等。",
+      "difficulty": 2,
+      "tags": [
+        "全等三角形的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-049"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC≌△DEF，∠A=40°，∠E=60°，求 ∠C 的度数。",
+      "answer": "80",
+      "analysis": "∠B=∠E=60°，所以 ∠C=180°-40°-60°=80°。",
+      "difficulty": 3,
+      "tags": [
+        "全等三角形的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-050"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC≌△DEF，AB=3，BC=4，△DEF 的周长为 12，求 AC 的长。",
+      "answer": "5",
+      "analysis": "全等三角形周长相等，△ABC 周长为 12，AC=12-3-4=5。",
+      "difficulty": 3,
+      "tags": [
+        "全等三角形的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-051"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC≌△DEF，AB=2x+1，DE=4x-7，求 x 的值。",
+      "answer": "4",
+      "analysis": "AB 与 DE 是对应边，相等：2x+1=4x-7，解得 x=4。",
+      "difficulty": 5,
+      "tags": [
+        "全等三角形的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.1",
+      "id": "math-g8-r03-八上-052"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 与 △DEF 三边分别相等，它们全等吗？依据？",
+      "options": [
+        "不一定全等",
+        "全等，依据 SAS",
+        "全等，依据 SSS",
+        "全等，依据 AAA"
+      ],
+      "answer": "C",
+      "analysis": "三边分别相等的两个三角形全等，依据是 SSS。",
+      "difficulty": 2,
+      "tags": [
+        "全等判定：边边边（SSS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-053"
+    },
+    {
+      "type": "single",
+      "stem": "下列条件中，一定能判定 △ABC≌△DEF 的是：",
+      "options": [
+        "AB=DE，BC=EF，∠A=∠D",
+        "AB=DE，BC=EF，AC=DF",
+        "∠A=∠D，∠B=∠E，∠C=∠F",
+        "AB=DE，AC=DF，∠B=∠E"
+      ],
+      "answer": "B",
+      "analysis": "B 是三边对应相等（SSS）。A、D 是 SSA，C 是 AAA，都不能判定全等。",
+      "difficulty": 2,
+      "tags": [
+        "全等判定：边边边（SSS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-054"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 与 △DEF 中，AB=DE，AC=DF，BC=2x+1，EF=13。若要用 SSS 判定它们全等，则 x 应等于多少？",
+      "answer": "6",
+      "analysis": "SSS 需要 BC=EF，即 2x+1=13，解得 x=6。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：边边边（SSS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-055"
+    },
+    {
+      "type": "single",
+      "stem": "四边形 ABCD 中，AB=CD，AD=CB，连接 AC，则 △ABC≌△CDA 的依据是：",
+      "options": [
+        "SSS",
+        "SAS",
+        "ASA",
+        "HL"
+      ],
+      "answer": "A",
+      "analysis": "AB=CD，BC=DA，AC=CA（公共边），三边分别相等，依据 SSS。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：边边边（SSS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-056"
+    },
+    {
+      "type": "fill",
+      "stem": "四边形 ABCD 中，AB=CD，AD=CB，∠B=70°，求 ∠D 的度数。",
+      "answer": "70",
+      "analysis": "连接 AC，由 SSS 得 △ABC≌△CDA，对应角 ∠B 与 ∠D 相等，所以 ∠D=70°。",
+      "difficulty": 5,
+      "tags": [
+        "全等判定：边边边（SSS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-057"
+    },
+    {
+      "type": "single",
+      "stem": "两边相等且一角相等，一定全等吗？",
+      "options": [
+        "一定全等",
+        "不一定，必须是两边的夹角",
+        "一定不全等",
+        "一定全等，依据 SSA"
+      ],
+      "answer": "B",
+      "analysis": "SAS 要求相等的角是两边的夹角；若是其中一边的对角（SSA），不能保证全等。",
+      "difficulty": 2,
+      "tags": [
+        "全等判定：边角边（SAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-058"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 与 △DEF 中，AB=DE，∠B=∠E，BC=EF，可判定它们全等，依据是：",
+      "options": [
+        "SSA",
+        "ASA",
+        "SAS",
+        "AAS"
+      ],
+      "answer": "C",
+      "analysis": "∠B 是 AB 与 BC 的夹角，∠E 是 DE 与 EF 的夹角，两边及其夹角对应相等，依据 SAS。",
+      "difficulty": 2,
+      "tags": [
+        "全等判定：边角边（SAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-059"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 与 △DEF 中，AB=DE，AC=DF，再添加下列哪个条件，可以用 SAS 判定两三角形全等？",
+      "options": [
+        "∠A=∠D",
+        "∠B=∠E",
+        "∠C=∠F",
+        "BC=EF"
+      ],
+      "answer": "A",
+      "analysis": "AB、AC 的夹角是 ∠A，DE、DF 的夹角是 ∠D，需要 ∠A=∠D；BC=EF 对应的是 SSS。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：边角边（SAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-060"
+    },
+    {
+      "type": "fill",
+      "stem": "线段 AC、BD 相交于点 O，OA=OC，OB=OD，AB=7，求 CD 的长。",
+      "answer": "7",
+      "analysis": "∠AOB=∠COD（对顶角），OA=OC，OB=OD，所以 △AOB≌△COD（SAS），CD=AB=7。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：边角边（SAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-061"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中，AB=AC，点 D、E 分别在 AB、AC 上，AD=AE，若 BE=6，求 CD 的长。",
+      "answer": "6",
+      "analysis": "△ABE 与 △ACD 中，AB=AC，∠A 公共，AE=AD，所以 △ABE≌△ACD（SAS），CD=BE=6。",
+      "difficulty": 5,
+      "tags": [
+        "全等判定：边角边（SAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-062"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 与 △DEF 中 ∠A=∠D，∠B=∠E，BC=EF，可用哪个判定？",
+      "options": [
+        "ASA",
+        "AAS",
+        "SAS",
+        "SSS"
+      ],
+      "answer": "B",
+      "analysis": "BC 是 ∠A 的对边，EF 是 ∠D 的对边，是两角及其中一角的对边对应相等，用 AAS。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：角边角（ASA）与角角边（AAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-063"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 与 △DEF 中，∠A=∠D，AB=DE，∠B=∠E，可判定全等，依据是：",
+      "options": [
+        "AAS",
+        "SAS",
+        "ASA",
+        "SSS"
+      ],
+      "answer": "C",
+      "analysis": "AB 是 ∠A、∠B 的公共夹边，DE 是 ∠D、∠E 的夹边，两角及其夹边对应相等，依据 ASA。",
+      "difficulty": 2,
+      "tags": [
+        "全等判定：角边角（ASA）与角角边（AAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-064"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 与 △DEF 中，∠A=∠D，AB=DE，再添加下列哪个条件，可以用 ASA 判定两三角形全等？",
+      "options": [
+        "∠C=∠F",
+        "AC=DF",
+        "BC=EF",
+        "∠B=∠E"
+      ],
+      "answer": "D",
+      "analysis": "ASA 需要两角及夹边：已有 ∠A=∠D 和夹边 AB=DE，还需另一个角 ∠B=∠E；∠C=∠F 对应的是 AAS。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：角边角（ASA）与角角边（AAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-065"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 与 △DEF 中，∠A=∠D=50°，∠B=∠E=60°，则 ∠F 是多少度？",
+      "answer": "70",
+      "analysis": "∠C=180°-50°-60°=70°，三个角分别相等，所以 ∠F=∠C=70°。这也说明有两角对应相等时第三角也相等，ASA 与 AAS 可相互推出。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：角边角（ASA）与角角边（AAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-066"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 与 △DEF 中，∠A=∠D，∠B=∠E，AC=DF=5，BC=4，求 EF 的长。",
+      "answer": "4",
+      "analysis": "AC 是 ∠B 的对边，DF 是 ∠E 的对边，由 AAS 得 △ABC≌△DEF，所以 EF=BC=4。",
+      "difficulty": 5,
+      "tags": [
+        "全等判定：角边角（ASA）与角角边（AAS）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-067"
+    },
+    {
+      "type": "single",
+      "stem": "直角三角形的 SSA 为什么这里可以用？（指两个直角三角形的斜边和一条直角边分别相等就全等）",
+      "options": [
+        "因为已有一个直角对应相等，斜边和直角边对应相等是 SSA 的特例，即 HL",
+        "因为任意两个三角形只要两边及其中一边的对角对应相等就全等",
+        "因为直角三角形的两个锐角互余，所以三个角都对应相等",
+        "因为直角三角形的斜边总是最短的边"
+      ],
+      "answer": "A",
+      "analysis": "一般的 SSA 不能判定全等，但在直角三角形中，直角（斜边的对角）已经相等，斜边和一条直角边对应相等即可全等，这就是 HL。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：斜边、直角边（HL）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-068"
+    },
+    {
+      "type": "single",
+      "stem": "两个直角三角形的斜边和一条直角边分别相等，可判定它们全等，依据是：",
+      "options": [
+        "SAS",
+        "HL",
+        "SSA",
+        "AAS"
+      ],
+      "answer": "B",
+      "analysis": "斜边、直角边对应相等的两个直角三角形全等，简写为 HL。",
+      "difficulty": 2,
+      "tags": [
+        "全等判定：斜边、直角边（HL）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-069"
+    },
+    {
+      "type": "single",
+      "stem": "两个直角三角形中，下列哪个条件只能用 HL 来判定它们全等？",
+      "options": [
+        "两条直角边分别相等",
+        "一个锐角和斜边分别相等",
+        "斜边和一条直角边分别相等",
+        "一个锐角和一条直角边分别相等"
+      ],
+      "answer": "C",
+      "analysis": "A 可用 SAS，B 可用 AAS，D 可用 ASA 或 AAS；只有斜边和一条直角边对应相等必须用 HL。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：斜边、直角边（HL）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-070"
+    },
+    {
+      "type": "fill",
+      "stem": "Rt△ABC 与 Rt△DEF 中，∠C=∠F=90°，AB=DE，AC=DF，∠A=35°，求 ∠E 的度数。",
+      "answer": "55",
+      "analysis": "AB=DE（斜边），AC=DF（直角边），由 HL 得 △ABC≌△DEF，∠E 与 ∠B 对应，∠B=90°-35°=55°，故 ∠E=55°。",
+      "difficulty": 3,
+      "tags": [
+        "全等判定：斜边、直角边（HL）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-071"
+    },
+    {
+      "type": "fill",
+      "stem": "四边形 ABCD 中，∠C=∠D=90°，AC=BD=8，BC=6，求 AD 的长。",
+      "answer": "6",
+      "analysis": "Rt△ABC 与 Rt△BAD 中，AB=BA（公共斜边），AC=BD（直角边），由 HL 得全等，所以 AD=BC=6。",
+      "difficulty": 5,
+      "tags": [
+        "全等判定：斜边、直角边（HL）"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-072"
+    },
+    {
+      "type": "single",
+      "stem": "已知 AB=AC，AD 是中线，证明 △ABD≌△ACD 用什么判定？",
+      "options": [
+        "SAS",
+        "SSS",
+        "AAS",
+        "HL"
+      ],
+      "answer": "B",
+      "analysis": "AB=AC，BD=CD（D 是 BC 中点），AD=AD（公共边），三边分别相等，用 SSS。",
+      "difficulty": 2,
+      "tags": [
+        "综合运用全等判定与规范书写"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-073"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 与 △DBC 中，BC=BC（公共边），∠ABC=∠DBC，∠ACB=∠DCB，证明两三角形全等用什么判定？",
+      "options": [
+        "SSS",
+        "SAS",
+        "ASA",
+        "HL"
+      ],
+      "answer": "C",
+      "analysis": "BC 是 ∠ABC 与 ∠ACB 的夹边，两角及其夹边对应相等，用 ASA。",
+      "difficulty": 2,
+      "tags": [
+        "综合运用全等判定与规范书写"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-074"
+    },
+    {
+      "type": "single",
+      "stem": "△ABC 中，AB=AC，AD 平分 ∠BAC 交 BC 于 D，证明 △ABD≌△ACD 的依据是：",
+      "options": [
+        "SAS",
+        "SSS",
+        "ASA",
+        "HL"
+      ],
+      "answer": "A",
+      "analysis": "AB=AC，∠BAD=∠CAD（角平分线），AD=AD（公共边），两边及其夹角对应相等，用 SAS。",
+      "difficulty": 3,
+      "tags": [
+        "综合运用全等判定与规范书写"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-075"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中，AB=AC，D 是 BC 的中点，求 ∠ADB 的度数。",
+      "answer": "90",
+      "analysis": "由 SSS 得 △ABD≌△ACD，所以 ∠ADB=∠ADC，又 ∠ADB+∠ADC=180°，故 ∠ADB=90°。",
+      "difficulty": 5,
+      "tags": [
+        "综合运用全等判定与规范书写"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-076"
+    },
+    {
+      "type": "single",
+      "stem": "Rt△ABC 与 Rt△DEF 中，∠C=∠F=90°，AB=DE，BC=EF，应选用哪个判定证明全等？",
+      "options": [
+        "SAS",
+        "SSS",
+        "AAS",
+        "HL"
+      ],
+      "answer": "D",
+      "analysis": "两个都是直角三角形，AB、DE 是斜边，BC、EF 是直角边，斜边和一条直角边对应相等，用 HL。",
+      "difficulty": 3,
+      "tags": [
+        "综合运用全等判定与规范书写"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2",
+      "id": "math-g8-r03-八上-077"
+    },
+    {
+      "type": "single",
+      "stem": "作角平分线时，作图依据哪个判定？",
+      "options": [
+        "SAS",
+        "ASA",
+        "HL",
+        "SSS"
+      ],
+      "answer": "D",
+      "analysis": "作图得到 OC=OD，CP=DP，OP=OP，所以 △OCP≌△ODP（SSS），从而 ∠COP=∠DOP。",
+      "difficulty": 2,
+      "tags": [
+        "基本尺规作图：作等角与角平分线"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2/14.3",
+      "id": "math-g8-r03-八上-078"
+    },
+    {
+      "type": "fill",
+      "stem": "用尺规作一个角等于已知角：在已知角两边上截取 OC=OD=4 cm，量得 CD=3 cm；在新角的一边上取 O'C'=4 cm，再作出 O'D'=4 cm，C'D'=CD，则 C'D' 的长是多少（单位：cm）？",
+      "answer": "3",
+      "analysis": "作等角时使 C'D'=CD，这样三边对应相等（SSS），△O'C'D'≌△OCD，所以 C'D'=3。",
+      "difficulty": 2,
+      "tags": [
+        "基本尺规作图：作等角与角平分线"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2/14.3",
+      "id": "math-g8-r03-八上-079"
+    },
+    {
+      "type": "single",
+      "stem": "用尺规作 ∠AOB 的平分线：先以 O 为圆心画弧交 OA、OB 于 C、D，再分别以 C、D 为圆心、相同的半径画弧，两弧在角内相交于 P。为使两弧一定能相交，这个半径必须：",
+      "options": [
+        "小于 CD 的一半",
+        "等于 CD 的一半",
+        "大于 CD 的一半",
+        "必须等于 CD"
+      ],
+      "answer": "C",
+      "analysis": "两圆要相交，半径之和须大于圆心距，即半径大于 CD 的一半；等于一半时只相切，并不要求必须等于 CD。",
+      "difficulty": 3,
+      "tags": [
+        "基本尺规作图：作等角与角平分线"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2/14.3",
+      "id": "math-g8-r03-八上-080"
+    },
+    {
+      "type": "fill",
+      "stem": "用尺规作 ∠AOB 的平分线 OP（OC=OD，CP=DP，P 在角内）。若 ∠AOB=70°，求 ∠AOP 的度数。",
+      "answer": "35",
+      "analysis": "由 SSS 得 △OCP≌△ODP，所以 OP 平分 ∠AOB，∠AOP=70°÷2=35°。",
+      "difficulty": 3,
+      "tags": [
+        "基本尺规作图：作等角与角平分线"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.2/14.3",
+      "id": "math-g8-r03-八上-081"
+    },
+    {
+      "type": "fill",
+      "stem": "点 P 在 ∠AOB 平分线上，P 到 OA 距离为 3，到 OB 距离？",
+      "answer": "3",
+      "analysis": "角平分线上的点到角两边的距离相等，所以 P 到 OB 的距离也是 3。",
+      "difficulty": 2,
+      "tags": [
+        "角平分线的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-082"
+    },
+    {
+      "type": "single",
+      "stem": "在角平分线的性质中，“点到角两边的距离”指的是：",
+      "options": [
+        "点到两边端点的距离",
+        "点到两边的垂线段的长度",
+        "点到顶点的距离",
+        "点到两边上任意一点的距离"
+      ],
+      "answer": "B",
+      "analysis": "点到直线的距离是垂线段的长度，所以是 P 到 OA、OB 的垂线段 PD、PE 的长。",
+      "difficulty": 2,
+      "tags": [
+        "角平分线的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-083"
+    },
+    {
+      "type": "fill",
+      "stem": "OP 平分 ∠AOB，PD⊥OA 于 D，PE⊥OB 于 E，PD=3x-2，PE=x+6，求 x 的值。",
+      "answer": "4",
+      "analysis": "角平分线上的点到两边距离相等，3x-2=x+6，解得 x=4。",
+      "difficulty": 3,
+      "tags": [
+        "角平分线的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-084"
+    },
+    {
+      "type": "fill",
+      "stem": "Rt△ABC 中，∠C=90°，AD 平分 ∠BAC 交 BC 于 D，DE⊥AB 于 E，BC=12，BD=7，求 DE 的长。",
+      "answer": "5",
+      "analysis": "CD=BC-BD=5。D 在 ∠BAC 的平分线上，DC⊥AC，DE⊥AB，所以 DE=DC=5。",
+      "difficulty": 3,
+      "tags": [
+        "角平分线的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-085"
+    },
+    {
+      "type": "fill",
+      "stem": "△ABC 中，∠ABC、∠ACB 的平分线交于点 P，P 到 BC 的距离为 3，△ABC 的周长为 18，求 △ABC 的面积。",
+      "answer": "27",
+      "analysis": "P 在两条角平分线上，到三边距离都为 3。面积=½×3×(AB+BC+CA)=½×3×18=27。",
+      "difficulty": 5,
+      "tags": [
+        "角平分线的性质"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-086"
+    },
+    {
+      "type": "single",
+      "stem": "若点 P 到 ∠AOB 两边的距离相等，P 一定在平分线上吗（P 在角内）？",
+      "options": [
+        "是，一定在平分线上",
+        "不一定，还要看 P 到顶点 O 的距离",
+        "不一定，只有 ∠AOB 是直角时才在平分线上",
+        "不是，一定不在平分线上"
+      ],
+      "answer": "A",
+      "analysis": "角的内部到角两边距离相等的点在角的平分线上，这就是角平分线的判定。",
+      "difficulty": 2,
+      "tags": [
+        "角平分线的判定"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-087"
+    },
+    {
+      "type": "fill",
+      "stem": "点 P 在 ∠AOB 内部，P 到 OA、OB 的距离都是 5，∠AOB=60°，求 ∠AOP 的度数。",
+      "answer": "30",
+      "analysis": "P 到角两边距离相等且在角内，所以 OP 平分 ∠AOB，∠AOP=60°÷2=30°。",
+      "difficulty": 2,
+      "tags": [
+        "角平分线的判定"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-088"
+    },
+    {
+      "type": "single",
+      "stem": "“角的内部到角两边距离相等的点在角的平分线上”是角平分线的：",
+      "options": [
+        "性质",
+        "判定",
+        "定义"
+      ],
+      "answer": "B",
+      "analysis": "由“距离相等”推出“在角平分线上”，是由结果判断位置，属于判定；性质则是由“在平分线上”推出“距离相等”。",
+      "difficulty": 3,
+      "tags": [
+        "角平分线的判定"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-089"
+    },
+    {
+      "type": "fill",
+      "stem": "点 P 在 ∠AOB 内，PD⊥OA 于 D，PE⊥OB 于 E，PD=PE，∠DOP=25°，求 ∠AOB 的度数。",
+      "answer": "50",
+      "analysis": "PD=PE，P 在角内，所以 OP 平分 ∠AOB，∠AOB=2×25°=50°。",
+      "difficulty": 3,
+      "tags": [
+        "角平分线的判定"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-090"
+    },
+    {
+      "type": "single",
+      "stem": "证明角平分线判定定理时，已知 PD⊥OA 于 D，PE⊥OB 于 E，PD=PE，证明 Rt△POD≌Rt△POE 的依据是：",
+      "options": [
+        "SAS",
+        "ASA",
+        "SSS",
+        "HL"
+      ],
+      "answer": "D",
+      "analysis": "OP 是两个直角三角形的公共斜边，PD=PE 是一组直角边，斜边和直角边对应相等，用 HL，进而得 ∠POD=∠POE。",
+      "difficulty": 5,
+      "tags": [
+        "角平分线的判定"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 14.3",
+      "id": "math-g8-r03-八上-091"
+    },
+    {
+      "type": "single",
+      "stem": "已知 AD 为 △ABC 中线，如何用倍长中线证明 AB+AC>2AD？",
+      "options": [
+        "作 AD 的垂线，证两个直角三角形全等",
+        "过 D 作 AB 的平行线，用同位角相等",
+        "取 AB 的中点 E，连接 DE，用三边关系",
+        "延长 AD 至 E 使 DE=AD，证 △ABD≌△ECD，再用三边关系"
+      ],
+      "answer": "D",
+      "analysis": "延长 AD 至 E 使 DE=AD，连接 CE，则 △ABD≌△ECD（SAS），CE=AB；在 △ACE 中 AC+CE>AE=2AD，即 AB+AC>2AD。",
+      "difficulty": 3,
+      "tags": [
+        "全等三角形的常见辅助线与模型"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 综合",
+      "id": "math-g8-r03-八上-092"
+    },
+    {
+      "type": "fill",
+      "stem": "延长 △ABC 的中线 AD 到点 E，使 DE=AD。若 AD=4，求 AE 的长。",
+      "answer": "8",
+      "analysis": "AE=AD+DE=4+4=8。",
+      "difficulty": 2,
+      "tags": [
+        "全等三角形的常见辅助线与模型"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 综合",
+      "id": "math-g8-r03-八上-093"
+    },
+    {
+      "type": "fill",
+      "stem": "AD 是 △ABC 的中线，AB=9，AC=5。延长 AD 至 E 使 DE=AD，连接 CE，可得 CE=AB。在 △ACE 中用三边关系得到 AE 的范围后，AD 为整数时，AD 可以取几个值？",
+      "answer": "4",
+      "analysis": "△ABD≌△ECD 得 CE=9。在 △ACE 中 9-5<AE<9+5，即 4<2AD<14，2<AD<7，整数为 3、4、5、6，共 4 个。",
+      "difficulty": 3,
+      "tags": [
+        "全等三角形的常见辅助线与模型"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 综合",
+      "id": "math-g8-r03-八上-094"
+    },
+    {
+      "type": "single",
+      "stem": "在证明线段的和、差关系（如 a=b+c）时，常用的辅助线方法是：",
+      "options": [
+        "倍长中线",
+        "作高线",
+        "截长补短",
+        "作角平分线"
+      ],
+      "answer": "C",
+      "analysis": "要证 a=b+c，可在长线段 a 上截取一段等于 b 证剩余等于 c（截长），或把 b 延长一段等于 c（补短），这就是截长补短。",
+      "difficulty": 2,
+      "tags": [
+        "全等三角形的常见辅助线与模型"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 综合",
+      "id": "math-g8-r03-八上-095"
+    },
+    {
+      "type": "fill",
+      "stem": "AD 是 △ABC 的中线，延长 AD 至 E 使 DE=AD，连接 CE。若 AB=7，求 CE 的长。",
+      "answer": "7",
+      "analysis": "BD=CD，∠ADB=∠EDC（对顶角），AD=ED，所以 △ABD≌△ECD（SAS），CE=AB=7。",
+      "difficulty": 3,
+      "tags": [
+        "全等三角形的常见辅助线与模型"
+      ],
+      "source": "教材同步 · 八上 第十四章 全等三角形 综合",
+      "id": "math-g8-r03-八上-096"
+    },
+    {
+      "type": "fill",
+      "stem": "等边三角形有几条对称轴？（填数字）",
+      "answer": "3",
+      "analysis": "等边三角形三条高（也是角平分线、中线）所在直线都是对称轴，共 3 条。",
+      "difficulty": 2,
+      "tags": [
+        "轴对称图形与两个图形成轴对称"
+      ],
+      "source": "教材同步 · 八上 第十五章 轴对称 15.1",
+      "id": "math-g8-r03-八上-097"
+    },
+    {
+      "type": "single",
+      "stem": "下列图形中，一定是轴对称图形的是：",
+      "options": [
+        "平行四边形",
+        "等腰三角形",
+        "直角三角形",
+        "任意梯形"
+      ],
+      "answer": "B",
+      "analysis": "等腰三角形沿底边上的高所在直线折叠两侧重合；一般的平行四边形、直角三角形、梯形不一定有对称轴。",
+      "difficulty": 2,
+      "tags": [
+        "轴对称图形与两个图形成轴对称"
+      ],
+      "source": "教材同步 · 八上 第十五章 轴对称 15.1",
+      "id": "math-g8-r03-八上-098"
+    },
+    {
+      "type": "single",
+      "stem": "关于“两个图形成轴对称”，下列说法正确的是：",
+      "options": [
+        "两个全等的图形一定成轴对称",
+        "成轴对称的两个图形必须有公共点",
+        "一个图形沿直线折叠后自身两侧重合，就说这两个图形成轴对称",
+        "成轴对称的两个图形一定全等"
+      ],
+      "answer": "D",
+      "analysis": "成轴对称的两个图形沿对称轴折叠后能够完全重合，所以一定全等；但全等图形不一定成轴对称，也不一定有公共点。",
+      "difficulty": 3,
+      "tags": [
+        "轴对称图形与两个图形成轴对称"
+      ],
+      "source": "教材同步 · 八上 第十五章 轴对称 15.1",
+      "id": "math-g8-r03-八上-099"
+    },
+    {
+      "type": "fill",
+      "stem": "长方形（长与宽不相等）有几条对称轴？（填数字）",
+      "answer": "2",
+      "analysis": "长方形的对称轴是过一组对边中点的两条直线，共 2 条；对角线所在直线不是对称轴。",
+      "difficulty": 3,
+      "tags": [
+        "轴对称图形与两个图形成轴对称"
+      ],
+      "source": "教材同步 · 八上 第十五章 轴对称 15.1",
+      "id": "math-g8-r03-八上-100"
+    }
+  ]
+}

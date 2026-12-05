@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "g9",
+  "id": "r05-九年级上册",
+  "title": "九年级上册",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「发音」？",
+      "options": [
+        "pronunciation",
+        "expression",
+        "repeat",
+        "patient"
+      ],
+      "answer": "A",
+      "analysis": "pronunciation 的意思是发音。",
+      "difficulty": 2,
+      "tags": [
+        "学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-001"
+    },
+    {
+      "type": "single",
+      "stem": "「expression」的中文意思是哪一个？",
+      "options": [
+        "发音",
+        "表达方式",
+        "重复",
+        "有耐心的"
+      ],
+      "answer": "B",
+      "analysis": "expression 的意思是表达方式。",
+      "difficulty": 2,
+      "tags": [
+        "学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-002"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「重复」的单词。",
+      "options": [
+        "pronunciation",
+        "expression",
+        "repeat",
+        "patient"
+      ],
+      "answer": "C",
+      "analysis": "表示重复的单词是 repeat。",
+      "difficulty": 3,
+      "tags": [
+        "学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-003"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「有耐心的」？",
+      "options": [
+        "pronunciation",
+        "expression",
+        "repeat",
+        "patient"
+      ],
+      "answer": "D",
+      "analysis": "patient 的意思是有耐心的。",
+      "difficulty": 3,
+      "tags": [
+        "学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-004"
+    },
+    {
+      "type": "single",
+      "stem": "我靠读课文学英语。哪一句正确？",
+      "options": [
+        "I study English by read the text.",
+        "I study English by reading the text.",
+        "I study English by to read the text.",
+        "I study English with reading the text for by."
+      ],
+      "answer": "B",
+      "analysis": "by 后面用 reading。",
+      "difficulty": 2,
+      "tags": [
+        "by 加动名词"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-005"
+    },
+    {
+      "type": "single",
+      "stem": "她靠听磁带提高发音。哪一句正确？",
+      "options": [
+        "She improves her pronunciation by listen to tapes.",
+        "She improves her pronunciation by to listen to tapes.",
+        "She improves her pronunciation by listening to tapes.",
+        "She improves her pronunciation by listened to tapes."
+      ],
+      "answer": "C",
+      "analysis": "by listening。",
+      "difficulty": 2,
+      "tags": [
+        "by 加动名词"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-006"
+    },
+    {
+      "type": "single",
+      "stem": "by doing 表示什么？",
+      "options": [
+        "过去的时间",
+        "比较的对象",
+        "被动的执行者一定是人",
+        "方式"
+      ],
+      "answer": "D",
+      "analysis": "by 加动名词说明用什么方法。",
+      "difficulty": 3,
+      "tags": [
+        "by 加动名词"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-007"
+    },
+    {
+      "type": "single",
+      "stem": "你可以靠小组合作来练习。哪一句正确？",
+      "options": [
+        "You can practice by working in a group.",
+        "You can practice by work in a group.",
+        "You can practice by to work in a group.",
+        "You can practice by worked in a group."
+      ],
+      "answer": "A",
+      "analysis": "by working。",
+      "difficulty": 3,
+      "tags": [
+        "by 加动名词"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-008"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方怎样学英语，哪一句合适？",
+      "options": [
+        "How do you studies English?",
+        "How are you study English?",
+        "How do you study English?",
+        "How you study English?"
+      ],
+      "answer": "C",
+      "analysis": "How do you study。",
+      "difficulty": 2,
+      "tags": [
+        "交流学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-009"
+    },
+    {
+      "type": "single",
+      "stem": "你靠做笔记，应怎么说？",
+      "options": [
+        "I learn by take notes.",
+        "I learn by to take notes.",
+        "I learn with taking notes.",
+        "I learn by taking notes."
+      ],
+      "answer": "D",
+      "analysis": "by taking notes。",
+      "difficulty": 2,
+      "tags": [
+        "交流学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-010"
+    },
+    {
+      "type": "single",
+      "stem": "What about reading aloud? 这句是在做什么？",
+      "options": [
+        "建议大声读",
+        "询问书的价格",
+        "描述昨天的考试分数",
+        "拒绝学习"
+      ],
+      "answer": "A",
+      "analysis": "What about 加动名词，用来提出一种方法。",
+      "difficulty": 3,
+      "tags": [
+        "交流学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-011"
+    },
+    {
+      "type": "single",
+      "stem": "想说老师很有耐心，哪一句合适？",
+      "options": [
+        "The teacher is patiently.",
+        "The teacher is patient.",
+        "The teacher are patient.",
+        "The teacher is a patient to the book."
+      ],
+      "answer": "B",
+      "analysis": "is patient。",
+      "difficulty": 3,
+      "tags": [
+        "交流学习方法"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-012"
+    },
+    {
+      "type": "single",
+      "stem": "Wei Fen studies English by reading aloud. She also learns new words by making word cards. 她怎样学英语？",
+      "options": [
+        "只靠看电视",
+        "从不读书",
+        "只在考试前睡觉",
+        "大声朗读"
+      ],
+      "answer": "D",
+      "analysis": "by reading aloud。",
+      "difficulty": 2,
+      "tags": [
+        "读学习建议"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-013"
+    },
+    {
+      "type": "single",
+      "stem": "Wei Fen studies English by reading aloud. She also learns new words by making word cards. 生词怎么记？",
+      "options": [
+        "做单词卡",
+        "把书扔掉",
+        "只问一次",
+        "不复习"
+      ],
+      "answer": "A",
+      "analysis": "by making word cards。",
+      "difficulty": 2,
+      "tags": [
+        "读学习建议"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-014"
+    },
+    {
+      "type": "single",
+      "stem": "Paul was not patient before. Now he studies by listening to tapes every night. 他现在每晚做什么？",
+      "options": [
+        "写小说",
+        "听磁带",
+        "去博物馆",
+        "不学习"
+      ],
+      "answer": "B",
+      "analysis": "listening to tapes every night。",
+      "difficulty": 3,
+      "tags": [
+        "读学习建议"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-015"
+    },
+    {
+      "type": "single",
+      "stem": "Paul was not patient before. Now he studies by listening to tapes. 哪一句和建议一致？",
+      "options": [
+        "Paul still refuses to study.",
+        "Wei Fen learns words only by sleeping.",
+        "Paul now learns by listening to tapes.",
+        "Paul has never listened to tapes."
+      ],
+      "answer": "C",
+      "analysis": "现在的方法是 listening to tapes。",
+      "difficulty": 3,
+      "tags": [
+        "读学习建议"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-016"
+    },
+    {
+      "type": "single",
+      "stem": "我认为月饼很好吃。哪一句正确？",
+      "options": [
+        "I think that mooncakes is delicious.",
+        "I think that mooncakes are delicious.",
+        "I think mooncakes are delicious that.",
+        "I think that are mooncakes delicious."
+      ],
+      "answer": "B",
+      "analysis": "that 后面用陈述语序，mooncakes 用 are。",
+      "difficulty": 2,
+      "tags": [
+        "that 引导宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-017"
+    },
+    {
+      "type": "single",
+      "stem": "她相信故事是真的。哪一句正确？",
+      "options": [
+        "She believes that is the story true.",
+        "She believes that the story true.",
+        "She believes that the story is true.",
+        "She believes that the story are true."
+      ],
+      "answer": "C",
+      "analysis": "the story is true。",
+      "difficulty": 2,
+      "tags": [
+        "that 引导宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-018"
+    },
+    {
+      "type": "single",
+      "stem": "that 引导的宾语从句用什么语序？",
+      "options": [
+        "疑问语序",
+        "祈使语序",
+        "倒装成 Are they",
+        "陈述语序"
+      ],
+      "answer": "D",
+      "analysis": "从句里主语在谓语前面。",
+      "difficulty": 3,
+      "tags": [
+        "that 引导宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-019"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句可以省略 that 后意思不变？",
+      "options": [
+        "I know that he likes lanterns.",
+        "I know that does he like lanterns.",
+        "I know he likes lanterns that the end.",
+        "That he likes lanterns I know are."
+      ],
+      "answer": "A",
+      "analysis": "I know he likes lanterns 可以省略 that。",
+      "difficulty": 3,
+      "tags": [
+        "that 引导宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-020"
+    },
+    {
+      "type": "single",
+      "stem": "我不知道他会不会来。哪一句正确？",
+      "options": [
+        "I don't know if will he come.",
+        "I don't know if he comes will.",
+        "I don't know if he will come.",
+        "I don't know if does he come."
+      ],
+      "answer": "C",
+      "analysis": "if he will come，主语 he 在 will 前面。",
+      "difficulty": 2,
+      "tags": [
+        "if 与 whether 宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-021"
+    },
+    {
+      "type": "single",
+      "stem": "她在问是否要带灯笼。哪一句正确？",
+      "options": [
+        "She asks whether should she bring a lantern.",
+        "She asks whether does she bring a lantern.",
+        "She asks whether she should brings a lantern.",
+        "She asks whether she should bring a lantern."
+      ],
+      "answer": "D",
+      "analysis": "whether she should bring。",
+      "difficulty": 2,
+      "tags": [
+        "if 与 whether 宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-022"
+    },
+    {
+      "type": "single",
+      "stem": "宾语从句里，if 的意思是哪一个？",
+      "options": [
+        "是否",
+        "如果就一定会",
+        "虽然",
+        "以便"
+      ],
+      "answer": "A",
+      "analysis": "作宾语从句时，if 表示是否。",
+      "difficulty": 3,
+      "tags": [
+        "if 与 whether 宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-023"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的语序正确？",
+      "options": [
+        "I wonder whether is the story true.",
+        "I wonder whether the story is true.",
+        "I wonder whether does the story true.",
+        "I wonder whether the story true is it."
+      ],
+      "answer": "B",
+      "analysis": "whether the story is true。",
+      "difficulty": 3,
+      "tags": [
+        "if 与 whether 宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第3单元 Smart Learning",
+      "id": "english-g9-r05-九年级上册-024"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「洗手间」？",
+      "options": [
+        "stamp",
+        "restroom",
+        "postcard",
+        "politely"
+      ],
+      "answer": "B",
+      "analysis": "restroom 的意思是洗手间。",
+      "difficulty": 2,
+      "tags": [
+        "公共场所"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-025"
+    },
+    {
+      "type": "single",
+      "stem": "「stamp」的中文意思是哪一个？",
+      "options": [
+        "洗手间",
+        "明信片",
+        "邮票",
+        "礼貌地"
+      ],
+      "answer": "C",
+      "analysis": "stamp 的意思是邮票。",
+      "difficulty": 2,
+      "tags": [
+        "公共场所"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-026"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「明信片」的单词。",
+      "options": [
+        "restroom",
+        "stamp",
+        "politely",
+        "postcard"
+      ],
+      "answer": "D",
+      "analysis": "表示明信片的单词是 postcard。",
+      "difficulty": 3,
+      "tags": [
+        "公共场所"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「礼貌地」？",
+      "options": [
+        "politely",
+        "restroom",
+        "stamp",
+        "postcard"
+      ],
+      "answer": "A",
+      "analysis": "politely 的意思是礼貌地。",
+      "difficulty": 3,
+      "tags": [
+        "公共场所"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-028"
+    },
+    {
+      "type": "single",
+      "stem": "请问洗手间在哪里。哪一句正确？",
+      "options": [
+        "Could you tell me where is the restroom?",
+        "Could you tell me where the restroom is it?",
+        "Could you tell me where the restroom is?",
+        "Could you tell me where does the restroom?"
+      ],
+      "answer": "C",
+      "analysis": "where the restroom is，be 动词放在主语后面。",
+      "difficulty": 2,
+      "tags": [
+        "疑问词宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-029"
+    },
+    {
+      "type": "single",
+      "stem": "我想知道银行在哪里。哪一句正确？",
+      "options": [
+        "I want to know where is the bank.",
+        "I want to know where the bank is there.",
+        "I want to know the bank where is.",
+        "I want to know where the bank is."
+      ],
+      "answer": "D",
+      "analysis": "where the bank is。",
+      "difficulty": 2,
+      "tags": [
+        "疑问词宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-030"
+    },
+    {
+      "type": "single",
+      "stem": "她问我什么时候出发。哪一句正确？",
+      "options": [
+        "She asks me when we leave.",
+        "She asks me when do we leave.",
+        "She asks me when we do leave tomorrow the question order.",
+        "She asks me when leave we."
+      ],
+      "answer": "A",
+      "analysis": "when we leave，不用 do we。",
+      "difficulty": 3,
+      "tags": [
+        "疑问词宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-031"
+    },
+    {
+      "type": "single",
+      "stem": "宾语从句为什么不用疑问语序？",
+      "options": [
+        "因为不能用 where",
+        "它是陈述的一部分，不是直接问句",
+        "因为必须省略主语",
+        "因为只能用过去时"
+      ],
+      "answer": "B",
+      "analysis": "嵌入后主语仍在谓语前面。",
+      "difficulty": 3,
+      "tags": [
+        "疑问词宾语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-032"
+    },
+    {
+      "type": "single",
+      "stem": "想礼貌地问邮局在哪里，哪一句合适？",
+      "options": [
+        "Could you please tell me where is the post office?",
+        "Tell me where is the post office now.",
+        "Could you please tell me where the post office?",
+        "Could you please tell me where the post office is?"
+      ],
+      "answer": "D",
+      "analysis": "礼貌请求加陈述语序。",
+      "difficulty": 2,
+      "tags": [
+        "礼貌问路"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-033"
+    },
+    {
+      "type": "single",
+      "stem": "直接问句哪一句正确？",
+      "options": [
+        "Where is the restroom?",
+        "Where the restroom is?",
+        "Where is restroom the?",
+        "Where the restroom is it?"
+      ],
+      "answer": "A",
+      "analysis": "直接提问时 is 可以放在 where 后面。",
+      "difficulty": 2,
+      "tags": [
+        "礼貌问路"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-034"
+    },
+    {
+      "type": "single",
+      "stem": "买一张邮票，哪一句合适？",
+      "options": [
+        "I need one stamps.",
+        "I need one stamp.",
+        "I need a stamps.",
+        "I need an stamp."
+      ],
+      "answer": "B",
+      "analysis": "one stamp。",
+      "difficulty": 3,
+      "tags": [
+        "礼貌问路"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-035"
+    },
+    {
+      "type": "single",
+      "stem": "Excuse me, I wonder if you can help me. 说话人的态度是什么？",
+      "options": [
+        "生气地命令",
+        "已经结束对话",
+        "礼貌",
+        "在描述过去的错误"
+      ],
+      "answer": "C",
+      "analysis": "Excuse me 和 wonder if 都比较委婉。",
+      "difficulty": 3,
+      "tags": [
+        "礼貌问路"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-036"
+    },
+    {
+      "type": "single",
+      "stem": "A: Could you tell me where the restroom is? B: Go along the hall and turn left. 问路人要去哪里？",
+      "options": [
+        "洗手间",
+        "邮局",
+        "银行",
+        "博物馆"
+      ],
+      "answer": "A",
+      "analysis": "where the restroom is。",
+      "difficulty": 2,
+      "tags": [
+        "读问路对话"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-037"
+    },
+    {
+      "type": "single",
+      "stem": "A: Could you tell me where the restroom is? B: Go along the hall and turn left. 怎么走？",
+      "options": [
+        "右转上楼",
+        "沿走廊走，然后左转",
+        "往回走",
+        "坐电梯到三楼"
+      ],
+      "answer": "B",
+      "analysis": "along the hall and turn left。",
+      "difficulty": 2,
+      "tags": [
+        "读问路对话"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-038"
+    },
+    {
+      "type": "single",
+      "stem": "Mary asks where she can buy a stamp. The clerk says the shop is next to the library. 邮票在哪里买？",
+      "options": [
+        "洗手间里",
+        "邮局楼上没有商店",
+        "图书馆旁边的商店",
+        "家里"
+      ],
+      "answer": "C",
+      "analysis": "next to the library。",
+      "difficulty": 3,
+      "tags": [
+        "读问路对话"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-039"
+    },
+    {
+      "type": "single",
+      "stem": "The clerk says the shop is next to the library. 哪一句和对话一致？",
+      "options": [
+        "The restroom is next to the library in this second text.",
+        "Mary already has a stamp.",
+        "The clerk tells her to turn right for the restroom.",
+        "The stamp shop is beside the library."
+      ],
+      "answer": "D",
+      "analysis": "商店在图书馆旁边。",
+      "difficulty": 3,
+      "tags": [
+        "读问路对话"
+      ],
+      "source": "教材同步 · 九年级上册 第4单元 Our Memory",
+      "id": "english-g9-r05-九年级上册-040"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「幽默的」？",
+      "options": [
+        "silent",
+        "humorous",
+        "score",
+        "background"
+      ],
+      "answer": "B",
+      "analysis": "humorous 的意思是幽默的。",
+      "difficulty": 2,
+      "tags": [
+        "今昔变化"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-041"
+    },
+    {
+      "type": "single",
+      "stem": "「silent」的中文意思是哪一个？",
+      "options": [
+        "幽默的",
+        "分数",
+        "沉默的",
+        "背景"
+      ],
+      "answer": "C",
+      "analysis": "silent 的意思是沉默的。",
+      "difficulty": 2,
+      "tags": [
+        "今昔变化"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-042"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「分数」的单词。",
+      "options": [
+        "humorous",
+        "silent",
+        "background",
+        "score"
+      ],
+      "answer": "D",
+      "analysis": "表示分数的单词是 score。",
+      "difficulty": 3,
+      "tags": [
+        "今昔变化"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-043"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「背景」？",
+      "options": [
+        "background",
+        "humorous",
+        "silent",
+        "score"
+      ],
+      "answer": "A",
+      "analysis": "background 的意思是背景。",
+      "difficulty": 3,
+      "tags": [
+        "今昔变化"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-044"
+    },
+    {
+      "type": "single",
+      "stem": "我以前怕黑。哪一句正确？",
+      "options": [
+        "I used to was afraid of the dark.",
+        "I use to be afraid of the dark.",
+        "I used to be afraid of the dark.",
+        "I used to being afraid of the dark."
+      ],
+      "answer": "C",
+      "analysis": "used to be。",
+      "difficulty": 2,
+      "tags": [
+        "used to 表示过去习惯"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-045"
+    },
+    {
+      "type": "single",
+      "stem": "她以前很沉默。哪一句正确？",
+      "options": [
+        "She used to silent.",
+        "She used to is silent.",
+        "She use to be silent.",
+        "She used to be silent."
+      ],
+      "answer": "D",
+      "analysis": "used to be silent。",
+      "difficulty": 2,
+      "tags": [
+        "used to 表示过去习惯"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-046"
+    },
+    {
+      "type": "single",
+      "stem": "used to 表示什么？",
+      "options": [
+        "过去常常，现在通常已改变",
+        "正在做",
+        "将来一定做",
+        "从未做过"
+      ],
+      "answer": "A",
+      "analysis": "used to 把过去和现在作对比。",
+      "difficulty": 3,
+      "tags": [
+        "used to 表示过去习惯"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-047"
+    },
+    {
+      "type": "single",
+      "stem": "你以前弹钢琴吗？哪一句正确？",
+      "options": [
+        "Did you used to play the piano?",
+        "Did you use to play the piano?",
+        "Did you use to played the piano?",
+        "Use you to play the piano?"
+      ],
+      "answer": "B",
+      "analysis": "疑问句里用 Did you use to。",
+      "difficulty": 3,
+      "tags": [
+        "used to 表示过去习惯"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-048"
+    },
+    {
+      "type": "single",
+      "stem": "想说以前怕黑，现在不怕了，哪一句合适？",
+      "options": [
+        "I used to be afraid of the dark, but I am not now yesterday.",
+        "I use to be afraid of the dark, but now I am not.",
+        "I used to afraid of the dark, but I am not now.",
+        "I used to be afraid of the dark, but I am not now."
+      ],
+      "answer": "D",
+      "analysis": "used to be，but I am not now。",
+      "difficulty": 2,
+      "tags": [
+        "比较过去和现在"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-049"
+    },
+    {
+      "type": "single",
+      "stem": "他现在更幽默了。哪一句合适？",
+      "options": [
+        "He is more humorous than he used to be.",
+        "He is more humorous than he used to was.",
+        "He is humorouser than he used to be.",
+        "He is more humorouser than he use to be."
+      ],
+      "answer": "A",
+      "analysis": "than he used to be。",
+      "difficulty": 2,
+      "tags": [
+        "比较过去和现在"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-050"
+    },
+    {
+      "type": "single",
+      "stem": "What did you use to do after school? 这句在问什么？",
+      "options": [
+        "你现在正在做什么",
+        "你过去放学后常常做什么",
+        "你明天放学做什么",
+        "你的分数是多少"
+      ],
+      "answer": "B",
+      "analysis": "did you use to do 问过去的习惯。",
+      "difficulty": 3,
+      "tags": [
+        "比较过去和现在"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-051"
+    },
+    {
+      "type": "single",
+      "stem": "想说分数比以前高，哪一句合适？",
+      "options": [
+        "My score is higher than it used to was.",
+        "My score is more high than it used to be.",
+        "My score is higher than it used to be.",
+        "My score is highest than it used to be."
+      ],
+      "answer": "C",
+      "analysis": "higher than it used to be。",
+      "difficulty": 3,
+      "tags": [
+        "比较过去和现在"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-052"
+    },
+    {
+      "type": "single",
+      "stem": "Andy used to be silent. Now he is humorous and talks a lot. 他以前怎么样？",
+      "options": [
+        "很沉默",
+        "很幽默",
+        "很吵",
+        "分数很高"
+      ],
+      "answer": "A",
+      "analysis": "used to be silent。",
+      "difficulty": 2,
+      "tags": [
+        "读变化短文"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-053"
+    },
+    {
+      "type": "single",
+      "stem": "Andy used to be silent. Now he is humorous and talks a lot. 他现在怎么样？",
+      "options": [
+        "仍然一言不发",
+        "幽默，话很多",
+        "害怕说话",
+        "短文没说现在"
+      ],
+      "answer": "B",
+      "analysis": "Now he is humorous。",
+      "difficulty": 2,
+      "tags": [
+        "读变化短文"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-054"
+    },
+    {
+      "type": "single",
+      "stem": "Tina used to hate tests. Her score is higher now. 分数怎样了？",
+      "options": [
+        "比以前低",
+        "没有变化",
+        "比以前高",
+        "短文没写分数"
+      ],
+      "answer": "C",
+      "analysis": "score is higher now。",
+      "difficulty": 3,
+      "tags": [
+        "读变化短文"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-055"
+    },
+    {
+      "type": "single",
+      "stem": "Tina used to hate tests. 哪一句和短文一致？",
+      "options": [
+        "Tina still hates talking and is silent.",
+        "Andy used to be humorous.",
+        "Tina's score is lower now.",
+        "Tina did not like tests before."
+      ],
+      "answer": "D",
+      "analysis": "used to hate tests。",
+      "difficulty": 3,
+      "tags": [
+        "读变化短文"
+      ],
+      "source": "教材同步 · 九年级上册 第1单元 The Changing World",
+      "id": "english-g9-r05-九年级上册-056"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「棉」？",
+      "options": [
+        "steel",
+        "cotton",
+        "produce",
+        "widely"
+      ],
+      "answer": "B",
+      "analysis": "cotton 的意思是棉。",
+      "difficulty": 2,
+      "tags": [
+        "材料"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-057"
+    },
+    {
+      "type": "single",
+      "stem": "「steel」的中文意思是哪一个？",
+      "options": [
+        "棉",
+        "生产",
+        "钢",
+        "广泛地"
+      ],
+      "answer": "C",
+      "analysis": "steel 的意思是钢。",
+      "difficulty": 2,
+      "tags": [
+        "材料"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-058"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「生产」的单词。",
+      "options": [
+        "cotton",
+        "steel",
+        "widely",
+        "produce"
+      ],
+      "answer": "D",
+      "analysis": "表示生产的单词是 produce。",
+      "difficulty": 3,
+      "tags": [
+        "材料"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-059"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「广泛地」？",
+      "options": [
+        "widely",
+        "cotton",
+        "steel",
+        "produce"
+      ],
+      "answer": "A",
+      "analysis": "widely 的意思是广泛地。",
+      "difficulty": 3,
+      "tags": [
+        "材料"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-060"
+    },
+    {
+      "type": "single",
+      "stem": "这件衬衫是棉做的。哪一句正确？",
+      "options": [
+        "This shirt is made from cotton as a visible cloth error.",
+        "This shirt is make of cotton.",
+        "This shirt is made of cotton.",
+        "This shirt made of cotton."
+      ],
+      "answer": "C",
+      "analysis": "is made of cotton。看得见的材料用 of。",
+      "difficulty": 2,
+      "tags": [
+        "一般现在时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-061"
+    },
+    {
+      "type": "single",
+      "stem": "茶叶种在中国很多地方。哪一句正确？",
+      "options": [
+        "Tea is grow in many places in China.",
+        "Tea grows by people in many places as a passive form.",
+        "Tea is grown by in China.",
+        "Tea is grown in many places in China."
+      ],
+      "answer": "D",
+      "analysis": "is grown。",
+      "difficulty": 2,
+      "tags": [
+        "一般现在时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-062"
+    },
+    {
+      "type": "single",
+      "stem": "一般现在时被动语态的结构是哪一个？",
+      "options": [
+        "am、is 或 are 加过去分词",
+        "do 加动词原形",
+        "have 加动词 ing",
+        "will 加过去式"
+      ],
+      "answer": "A",
+      "analysis": "be 的现在形式加 done。",
+      "difficulty": 3,
+      "tags": [
+        "一般现在时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-063"
+    },
+    {
+      "type": "single",
+      "stem": "这些包是钢做的吗？哪一句正确？",
+      "options": [
+        "Do these bags made of steel?",
+        "Are these bags made of steel?",
+        "Are these bags make of steel?",
+        "Are these bags made from steel if the steel is still clearly steel?"
+      ],
+      "answer": "B",
+      "analysis": "Are ... made of。",
+      "difficulty": 3,
+      "tags": [
+        "一般现在时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-064"
+    },
+    {
+      "type": "single",
+      "stem": "想问衬衫是什么做的，哪一句合适？",
+      "options": [
+        "What is the shirt made from of?",
+        "What does the shirt made of?",
+        "What is the shirt make of?",
+        "What is the shirt made of?"
+      ],
+      "answer": "D",
+      "analysis": "What is ... made of。",
+      "difficulty": 2,
+      "tags": [
+        "询问由什么制成"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-065"
+    },
+    {
+      "type": "single",
+      "stem": "它产于中国，应怎么说？",
+      "options": [
+        "It is produced in China.",
+        "It is produce in China.",
+        "It produced in China.",
+        "It is produced by China people the word order."
+      ],
+      "answer": "A",
+      "analysis": "is produced in China。",
+      "difficulty": 2,
+      "tags": [
+        "询问由什么制成"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-066"
+    },
+    {
+      "type": "single",
+      "stem": "Where is tea grown? 这句在问什么？",
+      "options": [
+        "谁喜欢喝茶",
+        "茶叶种在哪里",
+        "茶多少钱",
+        "茶是什么颜色"
+      ],
+      "answer": "B",
+      "analysis": "Where is ... grown 问产地。",
+      "difficulty": 3,
+      "tags": [
+        "询问由什么制成"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-067"
+    },
+    {
+      "type": "single",
+      "stem": "这种材料被广泛使用，哪一句合适？",
+      "options": [
+        "This material is widely use.",
+        "This material widely is used.",
+        "This material is widely used.",
+        "This material is wide used."
+      ],
+      "answer": "C",
+      "analysis": "is widely used。",
+      "difficulty": 3,
+      "tags": [
+        "询问由什么制成"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-068"
+    },
+    {
+      "type": "single",
+      "stem": "The shirt is made of cotton. It is produced in China. 衬衫是什么做的？",
+      "options": [
+        "棉",
+        "钢",
+        "玻璃",
+        "纸"
+      ],
+      "answer": "A",
+      "analysis": "made of cotton。",
+      "difficulty": 2,
+      "tags": [
+        "读产品介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-069"
+    },
+    {
+      "type": "single",
+      "stem": "The shirt is made of cotton. It is produced in China. 在哪里生产？",
+      "options": [
+        "法国",
+        "中国",
+        "日本",
+        "短文没说"
+      ],
+      "answer": "B",
+      "analysis": "produced in China。",
+      "difficulty": 2,
+      "tags": [
+        "读产品介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-070"
+    },
+    {
+      "type": "single",
+      "stem": "These forks are made of steel. They are used widely in restaurants. 叉子是什么做的？",
+      "options": [
+        "棉",
+        "木头",
+        "钢",
+        "银子以外的金"
+      ],
+      "answer": "C",
+      "analysis": "made of steel。",
+      "difficulty": 3,
+      "tags": [
+        "读产品介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-071"
+    },
+    {
+      "type": "single",
+      "stem": "These forks are made of steel. 哪一句和介绍一致？",
+      "options": [
+        "The forks are made of cotton.",
+        "The shirt is made of steel.",
+        "Tea is grown in the shirt factory.",
+        "The forks are steel products."
+      ],
+      "answer": "D",
+      "analysis": "forks are made of steel。",
+      "difficulty": 3,
+      "tags": [
+        "读产品介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-072"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「发明家」？",
+      "options": [
+        "mention",
+        "inventor",
+        "website",
+        "daily"
+      ],
+      "answer": "B",
+      "analysis": "inventor 的意思是发明家。",
+      "difficulty": 2,
+      "tags": [
+        "发明物"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-073"
+    },
+    {
+      "type": "single",
+      "stem": "「mention」的中文意思是哪一个？",
+      "options": [
+        "发明家",
+        "网站",
+        "提到",
+        "每日的"
+      ],
+      "answer": "C",
+      "analysis": "mention 的意思是提到。",
+      "difficulty": 2,
+      "tags": [
+        "发明物"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-074"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「网站」的单词。",
+      "options": [
+        "inventor",
+        "mention",
+        "daily",
+        "website"
+      ],
+      "answer": "D",
+      "analysis": "表示网站的单词是 website。",
+      "difficulty": 3,
+      "tags": [
+        "发明物"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-075"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「每日的」？",
+      "options": [
+        "daily",
+        "inventor",
+        "mention",
+        "website"
+      ],
+      "answer": "A",
+      "analysis": "daily 的意思是每日的。",
+      "difficulty": 3,
+      "tags": [
+        "发明物"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-076"
+    },
+    {
+      "type": "single",
+      "stem": "电话是贝尔发明的。哪一句正确？",
+      "options": [
+        "The telephone was invent by Bell.",
+        "The telephone is invented by Bell in the past sentence.",
+        "The telephone was invented by Bell.",
+        "The telephone invented by Bell."
+      ],
+      "answer": "C",
+      "analysis": "was invented by。",
+      "difficulty": 2,
+      "tags": [
+        "一般过去时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-077"
+    },
+    {
+      "type": "single",
+      "stem": "这些发明是什么时候被提到的？哪一句正确？",
+      "options": [
+        "When did the inventions mentioned?",
+        "When were the inventions mention?",
+        "When was the inventions mentioned?",
+        "When were the inventions mentioned?"
+      ],
+      "answer": "D",
+      "analysis": "复数 inventions 用 were mentioned。",
+      "difficulty": 2,
+      "tags": [
+        "一般过去时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-078"
+    },
+    {
+      "type": "single",
+      "stem": "一般过去时被动语态的结构是哪一个？",
+      "options": [
+        "was 或 were 加过去分词",
+        "is 加动词 ing",
+        "have 加过去分词",
+        "did 加过去分词"
+      ],
+      "answer": "A",
+      "analysis": "过去的 be 加 done。",
+      "difficulty": 3,
+      "tags": [
+        "一般过去时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-079"
+    },
+    {
+      "type": "single",
+      "stem": "网站是去年建立的。哪一句正确？",
+      "options": [
+        "The website was set up next year.",
+        "The website was set up last year.",
+        "The website set up last year by nobody the active error.",
+        "The website was set up last year by it."
+      ],
+      "answer": "B",
+      "analysis": "was set up last year。",
+      "difficulty": 3,
+      "tags": [
+        "一般过去时被动语态"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-080"
+    },
+    {
+      "type": "single",
+      "stem": "想问拉链是何时发明的，哪一句合适？",
+      "options": [
+        "When was the zipper invent?",
+        "When did the zipper invented?",
+        "When was the zipper invented by time?",
+        "When was the zipper invented?"
+      ],
+      "answer": "D",
+      "analysis": "When was ... invented。",
+      "difficulty": 2,
+      "tags": [
+        "询问发明时间"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-081"
+    },
+    {
+      "type": "single",
+      "stem": "它是偶然发明的，应怎么说？",
+      "options": [
+        "It was invented by accident.",
+        "It was invented by an accident person only.",
+        "It invented by accident.",
+        "It was invent by accident."
+      ],
+      "answer": "A",
+      "analysis": "was invented by accident。",
+      "difficulty": 2,
+      "tags": [
+        "询问发明时间"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-082"
+    },
+    {
+      "type": "single",
+      "stem": "Who was it invented by? 这句在问什么？",
+      "options": [
+        "它现在卖多少钱",
+        "它是谁发明的",
+        "它是什么颜色",
+        "它明天会不会坏"
+      ],
+      "answer": "B",
+      "analysis": "Who ... by 问发明者。",
+      "difficulty": 3,
+      "tags": [
+        "询问发明时间"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-083"
+    },
+    {
+      "type": "single",
+      "stem": "想说人们每天使用它，哪一句合适？",
+      "options": [
+        "People uses it in daily life.",
+        "People use it in daily life yesterday the tense.",
+        "People use it in daily life.",
+        "People are use it in daily life."
+      ],
+      "answer": "C",
+      "analysis": "use it in daily life。",
+      "difficulty": 3,
+      "tags": [
+        "询问发明时间"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-084"
+    },
+    {
+      "type": "single",
+      "stem": "The telephone was invented by Bell. It is used for talking to people far away. 谁发明了电话？",
+      "options": [
+        "贝尔",
+        "爱迪生",
+        "一位学生",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "invented by Bell。",
+      "difficulty": 2,
+      "tags": [
+        "读发明介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-085"
+    },
+    {
+      "type": "single",
+      "stem": "The telephone was invented by Bell. It is used for talking to people far away. 电话用来做什么？",
+      "options": [
+        "煮茶叶",
+        "和远处的人通话",
+        "印书",
+        "搬山"
+      ],
+      "answer": "B",
+      "analysis": "talking to people far away。",
+      "difficulty": 2,
+      "tags": [
+        "读发明介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-086"
+    },
+    {
+      "type": "single",
+      "stem": "Potato chips were invented by accident. A cook made them in a restaurant. 怎么发明的？",
+      "options": [
+        "按计划研究了十年",
+        "在网站上投票",
+        "偶然",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "by accident。",
+      "difficulty": 3,
+      "tags": [
+        "读发明介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-087"
+    },
+    {
+      "type": "single",
+      "stem": "Potato chips were invented by accident. 哪一句和介绍一致？",
+      "options": [
+        "Bell invented potato chips.",
+        "The telephone was invented by a cook.",
+        "Potato chips were invented on purpose in this text.",
+        "Potato chips were an accidental invention."
+      ],
+      "answer": "D",
+      "analysis": "by accident 就是偶然发明。",
+      "difficulty": 3,
+      "tags": [
+        "读发明介绍"
+      ],
+      "source": "教材同步 · 九年级上册 第5单元 Power of Ideas",
+      "id": "english-g9-r05-九年级上册-088"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「更喜欢」？",
+      "options": [
+        "lyrics",
+        "prefer",
+        "Australian",
+        "electronic"
+      ],
+      "answer": "B",
+      "analysis": "prefer 的意思是更喜欢。",
+      "difficulty": 2,
+      "tags": [
+        "音乐类型"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-089"
+    },
+    {
+      "type": "single",
+      "stem": "「lyrics」的中文意思是哪一个？",
+      "options": [
+        "更喜欢",
+        "澳大利亚的",
+        "歌词",
+        "电子的"
+      ],
+      "answer": "C",
+      "analysis": "lyrics 的意思是歌词。",
+      "difficulty": 2,
+      "tags": [
+        "音乐类型"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-090"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「澳大利亚的」的单词。",
+      "options": [
+        "prefer",
+        "lyrics",
+        "electronic",
+        "Australian"
+      ],
+      "answer": "D",
+      "analysis": "表示澳大利亚的的单词是 Australian。",
+      "difficulty": 3,
+      "tags": [
+        "音乐类型"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「电子的」？",
+      "options": [
+        "electronic",
+        "prefer",
+        "lyrics",
+        "Australian"
+      ],
+      "answer": "A",
+      "analysis": "electronic 的意思是电子的。",
+      "difficulty": 3,
+      "tags": [
+        "音乐类型"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-092"
+    },
+    {
+      "type": "single",
+      "stem": "我喜欢能跟着跳舞的音乐。哪一句正确？",
+      "options": [
+        "I like music who I can dance to.",
+        "I like music that I can dance to it.",
+        "I like music that I can dance to.",
+        "I like music which I can dance."
+      ],
+      "answer": "C",
+      "analysis": "music 是物，用 that，dance to 的 to 保留。",
+      "difficulty": 2,
+      "tags": [
+        "定语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-093"
+    },
+    {
+      "type": "single",
+      "stem": "正在说话的那个人是我的老师。哪一句正确？",
+      "options": [
+        "The man which is talking is my teacher.",
+        "The man who talking is my teacher.",
+        "The man who is talking he is my teacher.",
+        "The man who is talking is my teacher."
+      ],
+      "answer": "D",
+      "analysis": "人用 who，从句里不再重复 he。",
+      "difficulty": 2,
+      "tags": [
+        "定语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-094"
+    },
+    {
+      "type": "single",
+      "stem": "这是我昨天买的书。哪一句正确？",
+      "options": [
+        "This is the book which I bought yesterday.",
+        "This is the book who I bought yesterday.",
+        "This is the book which I bought it yesterday.",
+        "This is the book which I buy yesterday."
+      ],
+      "answer": "A",
+      "analysis": "物可用 which，bought 是过去式，不重复 it。",
+      "difficulty": 3,
+      "tags": [
+        "定语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-095"
+    },
+    {
+      "type": "single",
+      "stem": "修饰人时，哪一个关系词最合适？",
+      "options": [
+        "what",
+        "who",
+        "how",
+        "which"
+      ],
+      "answer": "B",
+      "analysis": "who 指人。",
+      "difficulty": 3,
+      "tags": [
+        "定语从句"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-096"
+    },
+    {
+      "type": "single",
+      "stem": "想说你更喜欢歌词清楚的歌，哪一句合适？",
+      "options": [
+        "I prefer songs who have clear lyrics.",
+        "I prefer songs that they have clear lyrics.",
+        "I prefer songs which has clear lyrics.",
+        "I prefer songs that have clear lyrics."
+      ],
+      "answer": "D",
+      "analysis": "songs that have。",
+      "difficulty": 2,
+      "tags": [
+        "说明喜欢的音乐"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-097"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方喜欢哪种音乐，哪一句合适？",
+      "options": [
+        "What kind of music do you like?",
+        "What kind of music do you like it?",
+        "What kind of music you like?",
+        "What kind of music are you like?"
+      ],
+      "answer": "A",
+      "analysis": "What kind of music do you like。",
+      "difficulty": 2,
+      "tags": [
+        "说明喜欢的音乐"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-098"
+    },
+    {
+      "type": "single",
+      "stem": "我喜欢能跟着唱的音乐。哪一句合适？",
+      "options": [
+        "I like music that I can sing along.",
+        "I like music that I can sing along with.",
+        "I like music who I can sing along with.",
+        "I like music that can I sing along with."
+      ],
+      "answer": "B",
+      "analysis": "sing along with。",
+      "difficulty": 3,
+      "tags": [
+        "说明喜欢的音乐"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-099"
+    },
+    {
+      "type": "single",
+      "stem": "He likes Australian singers. 这句说明什么？",
+      "options": [
+        "他是澳大利亚人所以不唱歌",
+        "他不喜欢歌手",
+        "他喜欢澳大利亚歌手",
+        "他只喜欢电子产品"
+      ],
+      "answer": "C",
+      "analysis": "Australian singers。",
+      "difficulty": 3,
+      "tags": [
+        "说明喜欢的音乐"
+      ],
+      "source": "教材同步 · 九年级上册 第7单元 Feel the Rhythm",
+      "id": "english-g9-r05-九年级上册-100"
+    }
+  ]
+}

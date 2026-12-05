@@ -1,0 +1,1234 @@
+{
+  "subject": "english",
+  "grade": "g8",
+  "id": "r03-八年级上册-p2",
+  "title": "八年级上册（2）",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "想问香蕉奶昔怎么做，哪一句合适？",
+      "options": [
+        "How do you make a banana milk shake?",
+        "How do you makes a banana milk shake?",
+        "How are you make a banana milk shake?",
+        "How did you make a banana milk shake tomorrow?"
+      ],
+      "answer": "A",
+      "analysis": "How do you make。",
+      "difficulty": 2,
+      "tags": [
+        "说明做法"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-001"
+    },
+    {
+      "type": "single",
+      "stem": "需要两勺蜂蜜，应怎么说？",
+      "options": [
+        "We need two spoon of honey.",
+        "We need two spoons of honey.",
+        "We need two spoons of honeys.",
+        "We need two spoon honey."
+      ],
+      "answer": "B",
+      "analysis": "two spoons of honey。",
+      "difficulty": 2,
+      "tags": [
+        "说明做法"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-002"
+    },
+    {
+      "type": "single",
+      "stem": "How much yogurt do we need? 这句在问什么？",
+      "options": [
+        "酸奶怎么拼",
+        "酸奶在哪里卖",
+        "需要多少酸奶",
+        "谁喜欢酸奶"
+      ],
+      "answer": "C",
+      "analysis": "How much 问不可数名词的量。",
+      "difficulty": 3,
+      "tags": [
+        "说明做法"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-003"
+    },
+    {
+      "type": "single",
+      "stem": "让对方打开搅拌器，哪一句合适？",
+      "options": [
+        "Turns on the blender.",
+        "Turning on the blender.",
+        "To turn on the blender.",
+        "Turn on the blender."
+      ],
+      "answer": "D",
+      "analysis": "祈使句用动词原形。",
+      "difficulty": 3,
+      "tags": [
+        "说明做法"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-004"
+    },
+    {
+      "type": "single",
+      "stem": "First, peel two bananas. Next, put them into the blender. Then add honey. 第一步做什么？",
+      "options": [
+        "加蜂蜜",
+        "剥香蕉",
+        "打开杯子",
+        "倒奶昔"
+      ],
+      "answer": "B",
+      "analysis": "First, peel two bananas。",
+      "difficulty": 2,
+      "tags": [
+        "读食谱"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-005"
+    },
+    {
+      "type": "single",
+      "stem": "First, peel two bananas. Next, put them into the blender. 香蕉放进哪里？",
+      "options": [
+        "杯子",
+        "勺子",
+        "搅拌器",
+        "冰箱"
+      ],
+      "answer": "C",
+      "analysis": "into the blender。",
+      "difficulty": 2,
+      "tags": [
+        "读食谱"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-006"
+    },
+    {
+      "type": "single",
+      "stem": "We need one spoon of honey and a cup of yogurt. 蜂蜜要多少？",
+      "options": [
+        "一杯",
+        "两勺",
+        "不要蜂蜜",
+        "一勺"
+      ],
+      "answer": "D",
+      "analysis": "one spoon of honey。",
+      "difficulty": 3,
+      "tags": [
+        "读食谱"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-007"
+    },
+    {
+      "type": "single",
+      "stem": "Finally, pour the milk shake into a glass. 哪一句和食谱一致？",
+      "options": [
+        "The last step is to pour it into a glass.",
+        "The first step is to pour it into a glass.",
+        "We do not use yogurt.",
+        "We peel the honey."
+      ],
+      "answer": "A",
+      "analysis": "Finally 是最后一步。",
+      "difficulty": 3,
+      "tags": [
+        "读食谱"
+      ],
+      "source": "教材同步 · 八年级上册 第5单元 What a Delicious Meal!",
+      "id": "english-g8-r03-八年级上册-p2-008"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「邀请」？",
+      "options": [
+        "preparation",
+        "concert",
+        "invitation",
+        "available"
+      ],
+      "answer": "C",
+      "analysis": "invitation 的意思是邀请。",
+      "difficulty": 2,
+      "tags": [
+        "聚会活动"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-009"
+    },
+    {
+      "type": "single",
+      "stem": "「preparation」的中文意思是哪一个？",
+      "options": [
+        "邀请",
+        "音乐会",
+        "有空的",
+        "准备"
+      ],
+      "answer": "D",
+      "analysis": "preparation 的意思是准备。",
+      "difficulty": 2,
+      "tags": [
+        "聚会活动"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-010"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「音乐会」的单词。",
+      "options": [
+        "concert",
+        "invitation",
+        "preparation",
+        "available"
+      ],
+      "answer": "A",
+      "analysis": "表示音乐会的单词是 concert。",
+      "difficulty": 3,
+      "tags": [
+        "聚会活动"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「有空的」？",
+      "options": [
+        "invitation",
+        "available",
+        "preparation",
+        "concert"
+      ],
+      "answer": "B",
+      "analysis": "available 的意思是有空的。",
+      "difficulty": 3,
+      "tags": [
+        "聚会活动"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-012"
+    },
+    {
+      "type": "single",
+      "stem": "邀请对方来聚会，哪一句正确？",
+      "options": [
+        "Can you to come to my party?",
+        "Do you can come to my party?",
+        "Can you coming to my party?",
+        "Can you come to my party?"
+      ],
+      "answer": "D",
+      "analysis": "Can you 后面用动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "用 can 发出邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-013"
+    },
+    {
+      "type": "single",
+      "stem": "你很乐意去，哪一句正确？",
+      "options": [
+        "Sure, I would love to.",
+        "Sure, I would love.",
+        "Sure, I would love coming.",
+        "Sure, I will love to went."
+      ],
+      "answer": "A",
+      "analysis": "would love to 后面省略了 come。",
+      "difficulty": 2,
+      "tags": [
+        "用 can 发出邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-014"
+    },
+    {
+      "type": "single",
+      "stem": "那天你得去看医生，哪一句正确？",
+      "options": [
+        "I have to seeing the doctor.",
+        "I have to see the doctor.",
+        "I has to see the doctor.",
+        "I have see the doctor."
+      ],
+      "answer": "B",
+      "analysis": "have to 后面用动词原形。",
+      "difficulty": 3,
+      "tags": [
+        "用 can 发出邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-015"
+    },
+    {
+      "type": "single",
+      "stem": "Can you come to the concert? 这句主要是在做什么？",
+      "options": [
+        "询问票价",
+        "描述过去",
+        "发出邀请",
+        "比较两场音乐会"
+      ],
+      "answer": "C",
+      "analysis": "Can you come 常用来邀请。",
+      "difficulty": 3,
+      "tags": [
+        "用 can 发出邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-016"
+    },
+    {
+      "type": "single",
+      "stem": "对方邀请你星期六来，你能来，应怎么说？",
+      "options": [
+        "Sure. I am available on Saturday.",
+        "Sure. I was available on Saturday tomorrow.",
+        "Sure. I am available in Saturday.",
+        "Sure. I available on Saturday."
+      ],
+      "answer": "A",
+      "analysis": "on Saturday，并且要有 am。",
+      "difficulty": 2,
+      "tags": [
+        "接受或拒绝邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-017"
+    },
+    {
+      "type": "single",
+      "stem": "你不能去，因为要准备考试。哪一句合适？",
+      "options": [
+        "Sorry, I have to preparing for a test.",
+        "Sorry, I have to prepare for a test.",
+        "Sorry, I has to prepare for a test.",
+        "Sorry, I have prepare for a test."
+      ],
+      "answer": "B",
+      "analysis": "have to prepare。",
+      "difficulty": 2,
+      "tags": [
+        "接受或拒绝邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-018"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方星期二是否有空，哪一句合适？",
+      "options": [
+        "Do you available on Tuesday?",
+        "Are you available in Tuesday?",
+        "Are you available on Tuesday?",
+        "Are you available at Tuesday?"
+      ],
+      "answer": "C",
+      "analysis": "星期前用 on，available 前面用 are。",
+      "difficulty": 3,
+      "tags": [
+        "接受或拒绝邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-019"
+    },
+    {
+      "type": "single",
+      "stem": "对方说 I might have to meet my friend. 这是什么意思？",
+      "options": [
+        "他一定能来",
+        "他昨天见了朋友",
+        "他不想有朋友",
+        "他可能得去见朋友"
+      ],
+      "answer": "D",
+      "analysis": "might have to 表示可能不得不。",
+      "difficulty": 3,
+      "tags": [
+        "接受或拒绝邀请"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-020"
+    },
+    {
+      "type": "single",
+      "stem": "Please come to my party on Sunday at 7. It is at my house. 聚会在星期几？",
+      "options": [
+        "星期六",
+        "星期日",
+        "星期一",
+        "星期五"
+      ],
+      "answer": "B",
+      "analysis": "on Sunday。",
+      "difficulty": 2,
+      "tags": [
+        "读邀请函"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-021"
+    },
+    {
+      "type": "single",
+      "stem": "Please come to my party on Sunday at 7. It is at my house. 在哪里举行？",
+      "options": [
+        "在学校",
+        "在音乐会",
+        "在我家里",
+        "在医院"
+      ],
+      "answer": "C",
+      "analysis": "at my house。",
+      "difficulty": 2,
+      "tags": [
+        "读邀请函"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-022"
+    },
+    {
+      "type": "single",
+      "stem": "Anna can come. Jeff has to prepare for a test, so he cannot come. 谁不能来？",
+      "options": [
+        "Anna",
+        "两个人都能来",
+        "短文没说",
+        "Jeff"
+      ],
+      "answer": "D",
+      "analysis": "Jeff cannot come。",
+      "difficulty": 3,
+      "tags": [
+        "读邀请函"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-023"
+    },
+    {
+      "type": "single",
+      "stem": "Anna can come. Jeff has to prepare for a test. 哪一句和邀请函一致？",
+      "options": [
+        "Jeff is not available because of a test.",
+        "Anna cannot come.",
+        "The party is on Monday.",
+        "Jeff will come to the party."
+      ],
+      "answer": "A",
+      "analysis": "Jeff 要准备考试，不能来。",
+      "difficulty": 3,
+      "tags": [
+        "读邀请函"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-024"
+    },
+    {
+      "type": "single",
+      "stem": "I went to the park with my father. 哪一种停顿更好？",
+      "options": [
+        "I went to / the park with my father.",
+        "I / went to the park with my father only after every word",
+        "I went to the park / with my father.",
+        "went to the / park"
+      ],
+      "answer": "C",
+      "analysis": "to the park 是一个意群，不宜在 to 后面断开。",
+      "difficulty": 2,
+      "tags": [
+        "意群停顿"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-025"
+    },
+    {
+      "type": "single",
+      "stem": "哪一个位置不适合停顿？",
+      "options": [
+        "句号后面",
+        "逗号后面",
+        "一个完整意群结束的地方",
+        "把 look at 拆成 look / at"
+      ],
+      "answer": "D",
+      "analysis": "look at 通常连在一起，不从中间拆开。",
+      "difficulty": 2,
+      "tags": [
+        "意群停顿"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-026"
+    },
+    {
+      "type": "single",
+      "stem": "If it rains, I will stay at home. 逗号处可以怎样处理？",
+      "options": [
+        "可以停顿",
+        "必须连读过去",
+        "必须重读逗号",
+        "不能换气"
+      ],
+      "answer": "A",
+      "analysis": "逗号常常是意群的边界。",
+      "difficulty": 3,
+      "tags": [
+        "意群停顿"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-027"
+    },
+    {
+      "type": "single",
+      "stem": "按意群朗读是为了什么？",
+      "options": [
+        "让每个字母都重读",
+        "让意思更清楚",
+        "取消所有停顿",
+        "只在单词中间停"
+      ],
+      "answer": "B",
+      "analysis": "意群停顿帮助听的人理解句子。",
+      "difficulty": 3,
+      "tags": [
+        "意群停顿"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-028"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「建议」？",
+      "options": [
+        "organize",
+        "upset",
+        "careless",
+        "advice"
+      ],
+      "answer": "D",
+      "analysis": "advice 的意思是建议。",
+      "difficulty": 2,
+      "tags": [
+        "建议用词"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-029"
+    },
+    {
+      "type": "single",
+      "stem": "「organize」的中文意思是哪一个？",
+      "options": [
+        "组织",
+        "建议",
+        "心烦的",
+        "粗心的"
+      ],
+      "answer": "A",
+      "analysis": "organize 的意思是组织。",
+      "difficulty": 2,
+      "tags": [
+        "建议用词"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-030"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「心烦的」的单词。",
+      "options": [
+        "advice",
+        "upset",
+        "organize",
+        "careless"
+      ],
+      "answer": "B",
+      "analysis": "表示心烦的的单词是 upset。",
+      "difficulty": 3,
+      "tags": [
+        "建议用词"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-031"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「粗心的」？",
+      "options": [
+        "advice",
+        "organize",
+        "careless",
+        "upset"
+      ],
+      "answer": "C",
+      "analysis": "careless 的意思是粗心的。",
+      "difficulty": 3,
+      "tags": [
+        "建议用词"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-032"
+    },
+    {
+      "type": "single",
+      "stem": "如果明天下雨，我就待在家里。哪一句正确？",
+      "options": [
+        "If it rains tomorrow, I will stay at home.",
+        "If it will rain tomorrow, I will stay at home.",
+        "If it rains tomorrow, I stayed at home.",
+        "If it rain tomorrow, I will stay at home."
+      ],
+      "answer": "A",
+      "analysis": "if 从句用 rains，主句用 will stay。",
+      "difficulty": 2,
+      "tags": [
+        "if 条件状语从句"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-033"
+    },
+    {
+      "type": "single",
+      "stem": "如果你去聚会，你会玩得很开心。哪一句正确？",
+      "options": [
+        "If you will go to the party, you have a great time.",
+        "If you go to the party, you will have a great time.",
+        "If you go to the party, you had a great time.",
+        "If you went to the party, you will have a great time tomorrow."
+      ],
+      "answer": "B",
+      "analysis": "从句 go，主句 will have。",
+      "difficulty": 2,
+      "tags": [
+        "if 条件状语从句"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-034"
+    },
+    {
+      "type": "single",
+      "stem": "if 条件从句表示将来时，动词常用哪一种时态？",
+      "options": [
+        "过去完成时",
+        "will 加动词",
+        "一般现在时",
+        "过去进行时"
+      ],
+      "answer": "C",
+      "analysis": "条件从句里通常不用 will。",
+      "difficulty": 3,
+      "tags": [
+        "if 条件状语从句"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-035"
+    },
+    {
+      "type": "single",
+      "stem": "如果他来，请告诉我。哪一句正确？",
+      "options": [
+        "If he will come, please tell me.",
+        "If he come, please tell me.",
+        "If he comes, please told me.",
+        "If he comes, please tell me."
+      ],
+      "answer": "D",
+      "analysis": "he 后面用 comes，祈使句用 tell。",
+      "difficulty": 3,
+      "tags": [
+        "if 条件状语从句"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-036"
+    },
+    {
+      "type": "single",
+      "stem": "想劝对方别吃太多，否则会不舒服，哪一句合适？",
+      "options": [
+        "If you will eat too much, you feel sick.",
+        "If you eat too much, you will feel sick.",
+        "If you eat too much, you felt sick tomorrow.",
+        "If you eats too much, you will feel sick."
+      ],
+      "answer": "B",
+      "analysis": "if you eat，主句 will feel。",
+      "difficulty": 2,
+      "tags": [
+        "用条件句给建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-037"
+    },
+    {
+      "type": "single",
+      "stem": "想说组织好聚会就会成功，哪一句合适？",
+      "options": [
+        "If you will organize it well, the party is great yesterday.",
+        "If you organize it well, the party was great tomorrow.",
+        "If you organize it well, the party will be great.",
+        "If you organizes it well, the party will be great."
+      ],
+      "answer": "C",
+      "analysis": "organize 用原形，主句用 will be。",
+      "difficulty": 2,
+      "tags": [
+        "用条件句给建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-038"
+    },
+    {
+      "type": "single",
+      "stem": "What will happen if they have the party today? 这句在问什么？",
+      "options": [
+        "他们昨天开了什么聚会",
+        "聚会在哪个教室",
+        "谁没有受到邀请",
+        "如果今天开聚会会发生什么"
+      ],
+      "answer": "D",
+      "analysis": "What will happen if 询问可能的结果。",
+      "difficulty": 3,
+      "tags": [
+        "用条件句给建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-039"
+    },
+    {
+      "type": "single",
+      "stem": "朋友很心烦，你想建议他离开吵闹的聚会。哪一句合适？",
+      "options": [
+        "If you leave now, you will feel better.",
+        "If you will leave now, you feel better.",
+        "If you leave now, you felt better.",
+        "If you leaving now, you will feel better."
+      ],
+      "answer": "A",
+      "analysis": "leave 用一般现在时，结果用 will feel。",
+      "difficulty": 3,
+      "tags": [
+        "用条件句给建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-040"
+    },
+    {
+      "type": "single",
+      "stem": "If you wear jeans, the teacher will not let you in. If you take a bus, you will be late. 穿牛仔裤会怎样？",
+      "options": [
+        "会很早到",
+        "会得到礼物",
+        "老师不让进",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "will not let you in。",
+      "difficulty": 2,
+      "tags": [
+        "读聚会建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-041"
+    },
+    {
+      "type": "single",
+      "stem": "If you wear jeans, the teacher will not let you in. If you take a bus, you will be late. 坐公交会怎样？",
+      "options": [
+        "会很安静",
+        "老师会表扬",
+        "不会迟到",
+        "会迟到"
+      ],
+      "answer": "D",
+      "analysis": "you will be late。",
+      "difficulty": 2,
+      "tags": [
+        "读聚会建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-042"
+    },
+    {
+      "type": "single",
+      "stem": "If we organize the games well, everyone will have fun. 大家会玩得开心的条件是什么？",
+      "options": [
+        "把游戏组织好",
+        "穿牛仔裤",
+        "迟到",
+        "不准备"
+      ],
+      "answer": "A",
+      "analysis": "If we organize the games well。",
+      "difficulty": 3,
+      "tags": [
+        "读聚会建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-043"
+    },
+    {
+      "type": "single",
+      "stem": "If we organize the games well, everyone will have fun. 哪一句和短文一致？",
+      "options": [
+        "Everyone will have fun if nobody organizes the games.",
+        "Good organization will help everyone have fun.",
+        "The teacher will let jeans in.",
+        "Taking a bus will make them early."
+      ],
+      "answer": "B",
+      "analysis": "组织好，大家就会玩得开心。",
+      "difficulty": 3,
+      "tags": [
+        "读聚会建议"
+      ],
+      "source": "教材同步 · 八年级上册 第8单元 Let's Communicate!",
+      "id": "english-g8-r03-八年级上册-p2-044"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「家务」？",
+      "options": [
+        "rubbish",
+        "fold",
+        "sweep",
+        "chore"
+      ],
+      "answer": "D",
+      "analysis": "chore 的意思是家务。",
+      "difficulty": 2,
+      "tags": [
+        "家务"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-045"
+    },
+    {
+      "type": "single",
+      "stem": "「rubbish」的中文意思是哪一个？",
+      "options": [
+        "垃圾",
+        "家务",
+        "折叠",
+        "清扫"
+      ],
+      "answer": "A",
+      "analysis": "rubbish 的意思是垃圾。",
+      "difficulty": 2,
+      "tags": [
+        "家务"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-046"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「折叠」的单词。",
+      "options": [
+        "chore",
+        "fold",
+        "rubbish",
+        "sweep"
+      ],
+      "answer": "B",
+      "analysis": "表示折叠的单词是 fold。",
+      "difficulty": 3,
+      "tags": [
+        "家务"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-047"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「清扫」？",
+      "options": [
+        "chore",
+        "rubbish",
+        "sweep",
+        "fold"
+      ],
+      "answer": "C",
+      "analysis": "sweep 的意思是清扫。",
+      "difficulty": 3,
+      "tags": [
+        "家务"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-048"
+    },
+    {
+      "type": "single",
+      "stem": "请你打扫房间，好吗？哪一句正确？",
+      "options": [
+        "Could you please clean your room?",
+        "Could you please to clean your room?",
+        "Could you please cleaning your room?",
+        "Could you please cleaned your room?"
+      ],
+      "answer": "A",
+      "analysis": "Could you please 后面用动词原形。",
+      "difficulty": 2,
+      "tags": [
+        "could 表示请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-049"
+    },
+    {
+      "type": "single",
+      "stem": "同意请求，哪一句合适？",
+      "options": [
+        "Yes, I could please.",
+        "Yes, sure.",
+        "No, here you are not doing.",
+        "Yes, I couldn't do it gladly."
+      ],
+      "answer": "B",
+      "analysis": "Yes, sure 表示同意。",
+      "difficulty": 2,
+      "tags": [
+        "could 表示请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-050"
+    },
+    {
+      "type": "single",
+      "stem": "你不想出去倒垃圾。哪一句正确？",
+      "options": [
+        "I don't want take out the rubbish.",
+        "I don't want to taking out the rubbish.",
+        "I don't want to take out the rubbish.",
+        "I doesn't want to take out the rubbish."
+      ],
+      "answer": "C",
+      "analysis": "want to take。",
+      "difficulty": 3,
+      "tags": [
+        "could 表示请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-051"
+    },
+    {
+      "type": "single",
+      "stem": "Could you please 比 Can you 怎样？",
+      "options": [
+        "只能用于过去",
+        "后面必须加 ing",
+        "不能用来请求",
+        "更礼貌"
+      ],
+      "answer": "D",
+      "analysis": "could 使请求更委婉。",
+      "difficulty": 3,
+      "tags": [
+        "could 表示请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-052"
+    },
+    {
+      "type": "single",
+      "stem": "想请弟弟叠衣服，哪一句合适？",
+      "options": [
+        "Could you please folds the clothes?",
+        "Could you please fold the clothes?",
+        "Could you please to fold the clothes?",
+        "Do you could fold the clothes?"
+      ],
+      "answer": "B",
+      "analysis": "Could you please fold。",
+      "difficulty": 2,
+      "tags": [
+        "礼貌提出请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-053"
+    },
+    {
+      "type": "single",
+      "stem": "你正在做作业，不能扫地，应怎么说？",
+      "options": [
+        "Sorry, I do my homework now yesterday.",
+        "Sorry, I doing my homework.",
+        "Sorry, I am doing my homework.",
+        "Sorry, I am do my homework."
+      ],
+      "answer": "C",
+      "analysis": "am doing 表示正在做。",
+      "difficulty": 2,
+      "tags": [
+        "礼貌提出请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-054"
+    },
+    {
+      "type": "single",
+      "stem": "Could I go out for dinner? 这句是在做什么？",
+      "options": [
+        "命令别人做饭",
+        "描述昨天的晚饭",
+        "比较两家餐馆",
+        "请求允许外出吃饭"
+      ],
+      "answer": "D",
+      "analysis": "Could I 用来请求允许。",
+      "difficulty": 3,
+      "tags": [
+        "礼貌提出请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-055"
+    },
+    {
+      "type": "single",
+      "stem": "同意弟弟借用自行车，哪一句合适？",
+      "options": [
+        "Yes, you can. But please return it later.",
+        "Yes, you could please return yesterday.",
+        "No, you can take it and never say.",
+        "Yes, you can returns it."
+      ],
+      "answer": "A",
+      "analysis": "同意后可以补上一句请稍后归还。",
+      "difficulty": 3,
+      "tags": [
+        "礼貌提出请求"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-056"
+    },
+    {
+      "type": "single",
+      "stem": "Mom: Could you please sweep the floor? Peter: Sure. 妈妈请 Peter 做什么？",
+      "options": [
+        "倒垃圾",
+        "叠衣服",
+        "扫地",
+        "洗碗"
+      ],
+      "answer": "C",
+      "analysis": "sweep the floor。",
+      "difficulty": 2,
+      "tags": [
+        "读家务对话"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-057"
+    },
+    {
+      "type": "single",
+      "stem": "Mom: Could you please sweep the floor? Peter: Sure. Peter 同意了吗？",
+      "options": [
+        "拒绝了",
+        "还没回答",
+        "让妈妈去做",
+        "同意了"
+      ],
+      "answer": "D",
+      "analysis": "Sure 表示同意。",
+      "difficulty": 2,
+      "tags": [
+        "读家务对话"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-058"
+    },
+    {
+      "type": "single",
+      "stem": "Lucy has to fold the clothes and take out the rubbish. She will not wash the car. 她要洗车吗？",
+      "options": [
+        "不要",
+        "要",
+        "只洗车",
+        "短文没说"
+      ],
+      "answer": "A",
+      "analysis": "will not wash the car。",
+      "difficulty": 3,
+      "tags": [
+        "读家务对话"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-059"
+    },
+    {
+      "type": "single",
+      "stem": "Lucy has to fold the clothes and take out the rubbish. 哪一句和短文一致？",
+      "options": [
+        "Lucy will wash the car.",
+        "Lucy will fold the clothes.",
+        "Peter will not sweep the floor.",
+        "Lucy does not take out the rubbish."
+      ],
+      "answer": "B",
+      "analysis": "fold the clothes 是她要做的。",
+      "difficulty": 3,
+      "tags": [
+        "读家务对话"
+      ],
+      "source": "教材同步 · 八年级上册 第2单元 Home Sweet Home",
+      "id": "english-g8-r03-八年级上册-p2-060"
+    },
+    {
+      "type": "single",
+      "stem": "I bought ____ for my parents. 我给父母买了点东西。",
+      "options": [
+        "something",
+        "everything",
+        "nothing",
+        "anything"
+      ],
+      "answer": "A",
+      "analysis": "肯定句里一般用 something。",
+      "difficulty": 2,
+      "tags": [
+        "不定代词 something 与 anything"
+      ],
+      "source": "教材同步 · 八年级上册 第1单元 Happy Holiday",
+      "id": "english-g8-r03-八年级上册-p2-061"
+    },
+    {
+      "type": "single",
+      "stem": "Did you go ____ interesting on vacation?",
+      "options": [
+        "somewhere",
+        "nowhere",
+        "everywhere",
+        "anywhere"
+      ],
+      "answer": "D",
+      "analysis": "一般疑问句里一般用 anywhere。",
+      "difficulty": 2,
+      "tags": [
+        "不定代词 something 与 anything"
+      ],
+      "source": "教材同步 · 八年级上册 第1单元 Happy Holiday",
+      "id": "english-g8-r03-八年级上册-p2-062"
+    },
+    {
+      "type": "single",
+      "stem": "「没有什么事可做」哪一句正确？",
+      "options": [
+        "There was anything to do.",
+        "There was nothing to do.",
+        "There was nothing do.",
+        "There wasn't nothing to do."
+      ],
+      "answer": "B",
+      "analysis": "nothing to do，表示没有事可做。",
+      "difficulty": 3,
+      "tags": [
+        "不定代词 something 与 anything"
+      ],
+      "source": "教材同步 · 八年级上册 第1单元 Happy Holiday",
+      "id": "english-g8-r03-八年级上册-p2-063"
+    },
+    {
+      "type": "single",
+      "stem": "Everyone ____ having a good time.",
+      "options": [
+        "were",
+        "be",
+        "was",
+        "are"
+      ],
+      "answer": "C",
+      "analysis": "everyone 作主语，谓语用单数。",
+      "difficulty": 3,
+      "tags": [
+        "不定代词 something 与 anything"
+      ],
+      "source": "教材同步 · 八年级上册 第1单元 Happy Holiday",
+      "id": "english-g8-r03-八年级上册-p2-064"
+    },
+    {
+      "type": "single",
+      "stem": "Tom is as ____ as his brother.",
+      "options": [
+        "more tall",
+        "tall",
+        "tallest",
+        "taller"
+      ],
+      "answer": "B",
+      "analysis": "as ... as 中间用原级。",
+      "difficulty": 2,
+      "tags": [
+        "as ... as 同级比较"
+      ],
+      "source": "教材同步 · 八年级上册 第3单元 Same or Different?",
+      "id": "english-g8-r03-八年级上册-p2-065"
+    },
+    {
+      "type": "single",
+      "stem": "I am not as outgoing as my sister. 意思是？",
+      "options": [
+        "我不如姐姐外向",
+        "我和姐姐一样外向",
+        "我比姐姐外向",
+        "姐姐不外向"
+      ],
+      "answer": "A",
+      "analysis": "not as ... as 是「不如」。",
+      "difficulty": 2,
+      "tags": [
+        "as ... as 同级比较"
+      ],
+      "source": "教材同步 · 八年级上册 第3单元 Same or Different?",
+      "id": "english-g8-r03-八年级上册-p2-066"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句正确？",
+      "options": [
+        "She runs as faster as Lily.",
+        "She runs so fast as Lily.",
+        "She runs as fast than Lily.",
+        "She runs as fast as Lily."
+      ],
+      "answer": "D",
+      "analysis": "as fast as 是一样快。",
+      "difficulty": 3,
+      "tags": [
+        "as ... as 同级比较"
+      ],
+      "source": "教材同步 · 八年级上册 第3单元 Same or Different?",
+      "id": "english-g8-r03-八年级上册-p2-067"
+    },
+    {
+      "type": "single",
+      "stem": "My bag is as heavy as ____.",
+      "options": [
+        "your bag's",
+        "you",
+        "your",
+        "yours"
+      ],
+      "answer": "D",
+      "analysis": "比较的是两个书包，用 yours。",
+      "difficulty": 3,
+      "tags": [
+        "as ... as 同级比较"
+      ],
+      "source": "教材同步 · 八年级上册 第3单元 Same or Different?",
+      "id": "english-g8-r03-八年级上册-p2-068"
+    }
+  ]
+}

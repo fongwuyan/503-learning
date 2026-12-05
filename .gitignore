@@ -1,0 +1,9 @@
+# 只把题库推到 GitHub，其余工程文件留在本地
+/app/
+/build/
+/docs/
+/tools/
+/*.apk
+/*.idsig
+*.keystore
+*.log

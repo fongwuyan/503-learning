@@ -1,0 +1,1810 @@
+{
+  "subject": "english",
+  "grade": "g7",
+  "id": "r01-七年级上册",
+  "title": "七年级上册",
+  "origin": "taxonomy-junior-high-english",
+  "license": "CC-BY-NC-4.0",
+  "questions": [
+    {
+      "type": "single",
+      "stem": "teacher 的重音在第几个音节？",
+      "options": [
+        "第二个音节",
+        "两个音节同样重",
+        "第一个音节",
+        "没有重音"
+      ],
+      "answer": "C",
+      "analysis": "tea-cher 的重音在 tea。",
+      "difficulty": 2,
+      "tags": [
+        "单词重音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-001"
+    },
+    {
+      "type": "single",
+      "stem": "about 的重音在第几个音节？",
+      "options": [
+        "第一个音节",
+        "两个音节同样重",
+        "没有重音",
+        "第二个音节"
+      ],
+      "answer": "D",
+      "analysis": "a-bout 的重音在 bout。",
+      "difficulty": 2,
+      "tags": [
+        "单词重音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-002"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的重音在第二个音节？",
+      "options": [
+        "begin",
+        "student",
+        "China",
+        "apple"
+      ],
+      "answer": "A",
+      "analysis": "be-gin 的重音在 gin，其余三个词的重音在第一个音节。",
+      "difficulty": 3,
+      "tags": [
+        "单词重音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-003"
+    },
+    {
+      "type": "single",
+      "stem": "computer 的重音在第几个音节？",
+      "options": [
+        "第一个音节",
+        "第二个音节",
+        "第三个音节",
+        "三个音节同样重"
+      ],
+      "answer": "B",
+      "analysis": "com-pu-ter 的重音在 pu。",
+      "difficulty": 3,
+      "tags": [
+        "单词重音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-004"
+    },
+    {
+      "type": "single",
+      "stem": "一般疑问句 Are you a student? 句末通常用什么语调？",
+      "options": [
+        "降调",
+        "先降后升",
+        "每个词都重读",
+        "升调"
+      ],
+      "answer": "D",
+      "analysis": "一般疑问句句末通常用升调。",
+      "difficulty": 2,
+      "tags": [
+        "句末升降调"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-005"
+    },
+    {
+      "type": "single",
+      "stem": "陈述句 My name is Gina. 句末通常用什么语调？",
+      "options": [
+        "降调",
+        "升调",
+        "先升后降再升",
+        "没有语调"
+      ],
+      "answer": "A",
+      "analysis": "陈述句句末通常用降调。",
+      "difficulty": 2,
+      "tags": [
+        "句末升降调"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-006"
+    },
+    {
+      "type": "single",
+      "stem": "特殊疑问句 Where is she? 句末通常用什么语调？",
+      "options": [
+        "升调",
+        "降调",
+        "和一般疑问句相同的升调",
+        "只在 where 上升"
+      ],
+      "answer": "B",
+      "analysis": "特殊疑问句句末通常用降调。",
+      "difficulty": 3,
+      "tags": [
+        "句末升降调"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-007"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句朗读时句末通常用升调？",
+      "options": [
+        "He is my friend.",
+        "Where is your friend?",
+        "Is he your friend?",
+        "She is Gina."
+      ],
+      "answer": "C",
+      "analysis": "Is he your friend 是一般疑问句，句末用升调。",
+      "difficulty": 3,
+      "tags": [
+        "句末升降调"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-008"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「名字」？",
+      "options": [
+        "name",
+        "friend",
+        "girl",
+        "boy"
+      ],
+      "answer": "A",
+      "analysis": "name 的意思是名字。",
+      "difficulty": 2,
+      "tags": [
+        "姓名与称呼"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-009"
+    },
+    {
+      "type": "single",
+      "stem": "「friend」的中文意思是哪一个？",
+      "options": [
+        "名字",
+        "朋友",
+        "女孩",
+        "男孩"
+      ],
+      "answer": "B",
+      "analysis": "friend 的意思是朋友。",
+      "difficulty": 2,
+      "tags": [
+        "姓名与称呼"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-010"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「女孩」的单词。",
+      "options": [
+        "name",
+        "friend",
+        "girl",
+        "boy"
+      ],
+      "answer": "C",
+      "analysis": "表示女孩的单词是 girl。",
+      "difficulty": 3,
+      "tags": [
+        "姓名与称呼"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-011"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「男孩」？",
+      "options": [
+        "name",
+        "friend",
+        "girl",
+        "boy"
+      ],
+      "answer": "D",
+      "analysis": "boy 的意思是男孩。",
+      "difficulty": 3,
+      "tags": [
+        "姓名与称呼"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-012"
+    },
+    {
+      "type": "single",
+      "stem": "I ___ Gina. 横线处填哪一个？",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": "B",
+      "analysis": "I 后面用 am。",
+      "difficulty": 2,
+      "tags": [
+        "be 动词 am、is、are"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-013"
+    },
+    {
+      "type": "single",
+      "stem": "She ___ my friend. 横线处填哪一个？",
+      "options": [
+        "am",
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": "C",
+      "analysis": "She 后面用 is。",
+      "difficulty": 2,
+      "tags": [
+        "be 动词 am、is、are"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-014"
+    },
+    {
+      "type": "single",
+      "stem": "They ___ students. 横线处填哪一个？",
+      "options": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "answer": "D",
+      "analysis": "They 后面用 are。",
+      "difficulty": 3,
+      "tags": [
+        "be 动词 am、is、are"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-015"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "He is a boy.",
+        "He am a boy.",
+        "He are a boy.",
+        "He be a boy."
+      ],
+      "answer": "A",
+      "analysis": "He 和 is 搭配。",
+      "difficulty": 3,
+      "tags": [
+        "be 动词 am、is、are"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-016"
+    },
+    {
+      "type": "single",
+      "stem": "初次见面，对方说 Nice to meet you. 你应回答什么？",
+      "options": [
+        "Good night.",
+        "See you yesterday.",
+        "Nice to meet you, too.",
+        "Nice to meeting you, too."
+      ],
+      "answer": "C",
+      "analysis": "回答 Nice to meet you 时加上 too。",
+      "difficulty": 2,
+      "tags": [
+        "问候与自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-017"
+    },
+    {
+      "type": "single",
+      "stem": "想告诉别人自己叫 Gina，哪一句合适？",
+      "options": [
+        "Your name is Gina.",
+        "She name is Gina.",
+        "My name are Gina.",
+        "My name is Gina."
+      ],
+      "answer": "D",
+      "analysis": "说自己的名字用 My name is。",
+      "difficulty": 2,
+      "tags": [
+        "问候与自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-018"
+    },
+    {
+      "type": "single",
+      "stem": "早上见面，哪一句是问候？",
+      "options": [
+        "Good morning.",
+        "Good mornings.",
+        "Goodbye.",
+        "Good afternoon."
+      ],
+      "answer": "A",
+      "analysis": "Good morning 用来问候早晨。",
+      "difficulty": 3,
+      "tags": [
+        "问候与自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-019"
+    },
+    {
+      "type": "single",
+      "stem": "对方问 What's your name? 你叫 Tom，应回答什么？",
+      "options": [
+        "His name is Tom.",
+        "My name is Tom.",
+        "I name Tom.",
+        "You are Tom?"
+      ],
+      "answer": "B",
+      "analysis": "询问你的名字时，用 My name is 回答。",
+      "difficulty": 3,
+      "tags": [
+        "问候与自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元1 Hello!",
+      "id": "english-g7-r01-七年级上册-020"
+    },
+    {
+      "type": "single",
+      "stem": "Hello. My name is Gina. I am 12. I am a student. 她叫什么？",
+      "options": [
+        "Alice",
+        "Tom",
+        "Jack",
+        "Gina"
+      ],
+      "answer": "D",
+      "analysis": "短文写 My name is Gina。",
+      "difficulty": 2,
+      "tags": [
+        "读自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-021"
+    },
+    {
+      "type": "single",
+      "stem": "Hello. My name is Gina. I am 12. I am a student. 她是做什么的？",
+      "options": [
+        "学生",
+        "老师",
+        "医生",
+        "司机"
+      ],
+      "answer": "A",
+      "analysis": "I am a student 是学生。",
+      "difficulty": 2,
+      "tags": [
+        "读自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-022"
+    },
+    {
+      "type": "single",
+      "stem": "Hi. I am Jack. I am a boy. My friend is Gina. Jack 的朋友是谁？",
+      "options": [
+        "Tom",
+        "Gina",
+        "Alice",
+        "Mike"
+      ],
+      "answer": "B",
+      "analysis": "短文写 My friend is Gina。",
+      "difficulty": 3,
+      "tags": [
+        "读自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-023"
+    },
+    {
+      "type": "single",
+      "stem": "Hi. I am Jack. I am a boy. My friend is Gina. 哪一句和短文一致？",
+      "options": [
+        "Jack is a girl.",
+        "Gina is Jack.",
+        "Jack is a boy.",
+        "Jack is 12."
+      ],
+      "answer": "C",
+      "analysis": "短文只说 Jack is a boy，没有说他 12 岁。",
+      "difficulty": 3,
+      "tags": [
+        "读自我介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-024"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「家庭」？",
+      "options": [
+        "family",
+        "parent",
+        "sister",
+        "brother"
+      ],
+      "answer": "A",
+      "analysis": "family 的意思是家庭。",
+      "difficulty": 2,
+      "tags": [
+        "家庭成员"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-025"
+    },
+    {
+      "type": "single",
+      "stem": "「parent」的中文意思是哪一个？",
+      "options": [
+        "家庭",
+        "父或母",
+        "姐姐或妹妹",
+        "哥哥或弟弟"
+      ],
+      "answer": "B",
+      "analysis": "parent 的意思是父或母。",
+      "difficulty": 2,
+      "tags": [
+        "家庭成员"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-026"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「姐姐或妹妹」的单词。",
+      "options": [
+        "family",
+        "parent",
+        "sister",
+        "brother"
+      ],
+      "answer": "C",
+      "analysis": "表示姐姐或妹妹的单词是 sister。",
+      "difficulty": 3,
+      "tags": [
+        "家庭成员"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-027"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「哥哥或弟弟」？",
+      "options": [
+        "family",
+        "parent",
+        "sister",
+        "brother"
+      ],
+      "answer": "D",
+      "analysis": "brother 的意思是哥哥或弟弟。",
+      "difficulty": 3,
+      "tags": [
+        "家庭成员"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-028"
+    },
+    {
+      "type": "single",
+      "stem": "近处一只兔子，哪一句正确？",
+      "options": [
+        "These are a rabbit.",
+        "This is a rabbit.",
+        "This are a rabbit.",
+        "These is a rabbit."
+      ],
+      "answer": "B",
+      "analysis": "近处单数用 This is。",
+      "difficulty": 2,
+      "tags": [
+        "指示代词 this、that、these、those"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-029"
+    },
+    {
+      "type": "single",
+      "stem": "远处那些是树，哪一句正确？",
+      "options": [
+        "That are trees.",
+        "Those is trees.",
+        "Those are trees.",
+        "This are trees."
+      ],
+      "answer": "C",
+      "analysis": "远处复数用 Those are。",
+      "difficulty": 2,
+      "tags": [
+        "指示代词 this、that、these、those"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-030"
+    },
+    {
+      "type": "single",
+      "stem": "What are these? 这些是胡萝卜，应回答什么？",
+      "options": [
+        "It is carrots.",
+        "This are carrots.",
+        "They is carrots.",
+        "They are carrots."
+      ],
+      "answer": "D",
+      "analysis": "these 用 They are 回答。",
+      "difficulty": 3,
+      "tags": [
+        "指示代词 this、that、these、those"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-031"
+    },
+    {
+      "type": "single",
+      "stem": "What's that? 远处是一只鹅，哪一句正确？",
+      "options": [
+        "It's a goose.",
+        "They're a goose.",
+        "This are a goose.",
+        "Those are a goose."
+      ],
+      "answer": "A",
+      "analysis": "that 指单数，用 It's。",
+      "difficulty": 3,
+      "tags": [
+        "指示代词 this、that、these、those"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-032"
+    },
+    {
+      "type": "single",
+      "stem": "tomato 的复数是哪一个？",
+      "options": [
+        "tomatos",
+        "tomatoies",
+        "tomatoes",
+        "tomato"
+      ],
+      "answer": "C",
+      "analysis": "以 o 结尾的 tomato 加 es。",
+      "difficulty": 2,
+      "tags": [
+        "名词复数"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-033"
+    },
+    {
+      "type": "single",
+      "stem": "sheep 的复数是哪一个？",
+      "options": [
+        "sheeps",
+        "sheepes",
+        "sheepies",
+        "sheep"
+      ],
+      "answer": "D",
+      "analysis": "sheep 单复数同形。",
+      "difficulty": 2,
+      "tags": [
+        "名词复数"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-034"
+    },
+    {
+      "type": "single",
+      "stem": "goose 的复数是哪一个？",
+      "options": [
+        "geese",
+        "gooses",
+        "geeses",
+        "goose"
+      ],
+      "answer": "A",
+      "analysis": "goose 的复数是 geese。",
+      "difficulty": 3,
+      "tags": [
+        "名词复数"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-035"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句的名词复数是正确的？",
+      "options": [
+        "I see two rabbit.",
+        "I see two rabbits.",
+        "I see two rabites.",
+        "I see two rabbites."
+      ],
+      "answer": "B",
+      "analysis": "two 后面用 rabbits。",
+      "difficulty": 3,
+      "tags": [
+        "名词复数"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元3 Welcome!",
+      "id": "english-g7-r01-七年级上册-036"
+    },
+    {
+      "type": "single",
+      "stem": "books 词尾 s 的读音和哪一个同类？",
+      "options": [
+        "pens",
+        "bags",
+        "buses",
+        "maps"
+      ],
+      "answer": "D",
+      "analysis": "books 和 maps 的词尾都读 /s/。",
+      "difficulty": 2,
+      "tags": [
+        "词尾 s 的读音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-037"
+    },
+    {
+      "type": "single",
+      "stem": "bags 词尾 s 的读音和哪一个同类？",
+      "options": [
+        "pens",
+        "books",
+        "maps",
+        "buses"
+      ],
+      "answer": "A",
+      "analysis": "bags 和 pens 的词尾都读 /z/。",
+      "difficulty": 2,
+      "tags": [
+        "词尾 s 的读音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-038"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的词尾读 /ɪz/？",
+      "options": [
+        "books",
+        "buses",
+        "bags",
+        "maps"
+      ],
+      "answer": "B",
+      "analysis": "buses 的 -es 读 /ɪz/。",
+      "difficulty": 3,
+      "tags": [
+        "词尾 s 的读音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-039"
+    },
+    {
+      "type": "single",
+      "stem": "boxes 的词尾和哪个词的读音相同？",
+      "options": [
+        "cats",
+        "dogs",
+        "watches",
+        "birds"
+      ],
+      "answer": "C",
+      "analysis": "boxes 和 watches 的词尾都读 /ɪz/。",
+      "difficulty": 3,
+      "tags": [
+        "词尾 s 的读音"
+      ],
+      "source": "教材同步 · 七年级上册 待核",
+      "id": "english-g7-r01-七年级上册-040"
+    },
+    {
+      "type": "single",
+      "stem": "想把姐姐介绍给同学，哪一句合适？",
+      "options": [
+        "This is my sister.",
+        "These are my sister.",
+        "She is my parent?",
+        "I am your sister."
+      ],
+      "answer": "A",
+      "analysis": "介绍一个人用 This is。",
+      "difficulty": 2,
+      "tags": [
+        "介绍家人"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-041"
+    },
+    {
+      "type": "single",
+      "stem": "对方问 Who is he? 他是你的弟弟，应回答什么？",
+      "options": [
+        "She is my brother.",
+        "He is my brother.",
+        "He are my brother.",
+        "This are my brother."
+      ],
+      "answer": "B",
+      "analysis": "弟弟是 he，用 is。",
+      "difficulty": 2,
+      "tags": [
+        "介绍家人"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-042"
+    },
+    {
+      "type": "single",
+      "stem": "These are my parents. 说话人在介绍谁？",
+      "options": [
+        "同学",
+        "老师",
+        "父母",
+        "朋友的书"
+      ],
+      "answer": "C",
+      "analysis": "parents 是父母。",
+      "difficulty": 3,
+      "tags": [
+        "介绍家人"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-043"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句能用来介绍照片里的一家人？",
+      "options": [
+        "This is my schoolbag.",
+        "These are my pens.",
+        "This are my family.",
+        "This is my family."
+      ],
+      "answer": "D",
+      "analysis": "family 是家庭。",
+      "difficulty": 3,
+      "tags": [
+        "介绍家人"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-044"
+    },
+    {
+      "type": "single",
+      "stem": "This is my family. These are my parents. This is my sister, Gina. 说话人的姐姐是谁？",
+      "options": [
+        "Tom",
+        "Gina",
+        "Alice",
+        "Jack"
+      ],
+      "answer": "B",
+      "analysis": "This is my sister, Gina 说明姐姐是 Gina。",
+      "difficulty": 2,
+      "tags": [
+        "读家庭介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-045"
+    },
+    {
+      "type": "single",
+      "stem": "This is my family. These are my parents. This is my sister, Gina. 哪一句和短文一致？",
+      "options": [
+        "Gina is the speaker's brother.",
+        "The speaker has no parents.",
+        "Gina is the speaker's sister.",
+        "Gina is a parent."
+      ],
+      "answer": "C",
+      "analysis": "短文说 This is my sister, Gina。",
+      "difficulty": 2,
+      "tags": [
+        "读家庭介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-046"
+    },
+    {
+      "type": "single",
+      "stem": "I have a brother. His name is Tom. I have no sister. 说话人有姐姐吗？",
+      "options": [
+        "有一个",
+        "有两个",
+        "短文没说",
+        "没有"
+      ],
+      "answer": "D",
+      "analysis": "I have no sister 是没有姐姐或妹妹。",
+      "difficulty": 3,
+      "tags": [
+        "读家庭介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-047"
+    },
+    {
+      "type": "single",
+      "stem": "I have a brother. His name is Tom. I have no sister. Tom 是谁？",
+      "options": [
+        "说话人的弟弟或哥哥",
+        "说话人的姐姐",
+        "说话人的父母",
+        "说话人的老师"
+      ],
+      "answer": "A",
+      "analysis": "His name is Tom 指 brother。",
+      "difficulty": 3,
+      "tags": [
+        "读家庭介绍"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-048"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「钥匙」？",
+      "options": [
+        "cap",
+        "pencil",
+        "key",
+        "ruler"
+      ],
+      "answer": "C",
+      "analysis": "key 的意思是钥匙。",
+      "difficulty": 2,
+      "tags": [
+        "学习用品"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-049"
+    },
+    {
+      "type": "single",
+      "stem": "「cap」的中文意思是哪一个？",
+      "options": [
+        "钥匙",
+        "铅笔",
+        "尺子",
+        "帽子"
+      ],
+      "answer": "D",
+      "analysis": "cap 的意思是帽子。",
+      "difficulty": 2,
+      "tags": [
+        "学习用品"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-050"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「铅笔」的单词。",
+      "options": [
+        "pencil",
+        "key",
+        "cap",
+        "ruler"
+      ],
+      "answer": "A",
+      "analysis": "表示铅笔的单词是 pencil。",
+      "difficulty": 3,
+      "tags": [
+        "学习用品"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-051"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「尺子」？",
+      "options": [
+        "key",
+        "ruler",
+        "cap",
+        "pencil"
+      ],
+      "answer": "B",
+      "analysis": "ruler 的意思是尺子。",
+      "difficulty": 3,
+      "tags": [
+        "学习用品"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-052"
+    },
+    {
+      "type": "single",
+      "stem": "这是她的名字。哪一句正确？",
+      "options": [
+        "This is she name.",
+        "This is hers name.",
+        "This is her a name.",
+        "This is her name."
+      ],
+      "answer": "D",
+      "analysis": "her 后面直接加名词。",
+      "difficulty": 2,
+      "tags": [
+        "形容词性物主代词"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-053"
+    },
+    {
+      "type": "single",
+      "stem": "___ friend is Tom. 朋友是男生 Tom 的，横线处填哪一个？",
+      "options": [
+        "His",
+        "He",
+        "Him",
+        "Her"
+      ],
+      "answer": "A",
+      "analysis": "Tom 是男性，形容词性物主代词用 His。",
+      "difficulty": 2,
+      "tags": [
+        "形容词性物主代词"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-054"
+    },
+    {
+      "type": "single",
+      "stem": "I 的形容词性物主代词是哪一个？",
+      "options": [
+        "me",
+        "my",
+        "mine",
+        "myself"
+      ],
+      "answer": "B",
+      "analysis": "I 对应 my，不能用 myself。",
+      "difficulty": 3,
+      "tags": [
+        "形容词性物主代词"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-055"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "You book is here.",
+        "Your is book here.",
+        "Your book is here.",
+        "Yours book is here."
+      ],
+      "answer": "C",
+      "analysis": "your 修饰 book，名词性物主代词 yours 后面不再加名词。",
+      "difficulty": 3,
+      "tags": [
+        "形容词性物主代词"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-056"
+    },
+    {
+      "type": "single",
+      "stem": "She is your classmate. 改成一般疑问句，哪一句正确？",
+      "options": [
+        "Is she your classmate?",
+        "Does she is your classmate?",
+        "Is she your classmate.",
+        "Are she your classmate?"
+      ],
+      "answer": "A",
+      "analysis": "be 动词提到句首，she 仍用 is。",
+      "difficulty": 2,
+      "tags": [
+        "be 动词一般疑问句"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-057"
+    },
+    {
+      "type": "single",
+      "stem": "Are you Tom? 肯定简答是哪一句？",
+      "options": [
+        "Yes, I are.",
+        "Yes, I am.",
+        "Yes, I'm.",
+        "Yes, I is."
+      ],
+      "answer": "B",
+      "analysis": "简答 Yes, I am 不能缩写 am。",
+      "difficulty": 2,
+      "tags": [
+        "be 动词一般疑问句"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-058"
+    },
+    {
+      "type": "single",
+      "stem": "Is he your friend? 否定简答是哪一句？",
+      "options": [
+        "No, he aren't.",
+        "No, he not.",
+        "No, he isn't.",
+        "No, he doesn't."
+      ],
+      "answer": "C",
+      "analysis": "he 和 is 对应，否定用 isn't。",
+      "difficulty": 3,
+      "tags": [
+        "be 动词一般疑问句"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-059"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是一般疑问句？",
+      "options": [
+        "They are your classmates.",
+        "Your classmates are they.",
+        "What they are?",
+        "Are they your classmates?"
+      ],
+      "answer": "D",
+      "analysis": "Are they 把 are 放在句首。",
+      "difficulty": 3,
+      "tags": [
+        "be 动词一般疑问句"
+      ],
+      "source": "教材同步 · 七年级上册 第1单元 You and Me",
+      "id": "english-g7-r01-七年级上册-060"
+    },
+    {
+      "type": "single",
+      "stem": "想问这顶帽子是不是对方的，哪一句合适？",
+      "options": [
+        "This is your cap.",
+        "Is this your cap?",
+        "Are this your cap?",
+        "What your cap?"
+      ],
+      "answer": "B",
+      "analysis": "询问用 Is this your cap。",
+      "difficulty": 2,
+      "tags": [
+        "确认物品是谁的"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-061"
+    },
+    {
+      "type": "single",
+      "stem": "对方问 Is this your key? 是你的，应回答什么？",
+      "options": [
+        "Yes, it are.",
+        "No, it is mine.",
+        "Yes, it is.",
+        "Yes, I am."
+      ],
+      "answer": "C",
+      "analysis": "物品用 it，肯定是 Yes, it is。",
+      "difficulty": 2,
+      "tags": [
+        "确认物品是谁的"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-062"
+    },
+    {
+      "type": "single",
+      "stem": "想说这把钥匙是他的，哪一句合适？",
+      "options": [
+        "This is he key.",
+        "This is him key.",
+        "This are his key.",
+        "This is his key."
+      ],
+      "answer": "D",
+      "analysis": "his 修饰 key。",
+      "difficulty": 3,
+      "tags": [
+        "确认物品是谁的"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-063"
+    },
+    {
+      "type": "single",
+      "stem": "Whose cap is this? 这句在问什么？",
+      "options": [
+        "这顶帽子是谁的",
+        "帽子在哪里",
+        "帽子多少钱",
+        "帽子是什么颜色"
+      ],
+      "answer": "A",
+      "analysis": "Whose 问所属。",
+      "difficulty": 3,
+      "tags": [
+        "确认物品是谁的"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-064"
+    },
+    {
+      "type": "single",
+      "stem": "This is my desk. The pencil is mine. The cap is his. The key is in the bag. 铅笔是谁的？",
+      "options": [
+        "他",
+        "老师",
+        "说话人自己",
+        "短文没说"
+      ],
+      "answer": "C",
+      "analysis": "The pencil is mine 是说话人自己的。",
+      "difficulty": 2,
+      "tags": [
+        "读物品归属"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-065"
+    },
+    {
+      "type": "single",
+      "stem": "This is my desk. The pencil is mine. The cap is his. The key is in the bag. 帽子是谁的？",
+      "options": [
+        "说话人自己",
+        "老师",
+        "Mary",
+        "他"
+      ],
+      "answer": "D",
+      "analysis": "The cap is his。",
+      "difficulty": 2,
+      "tags": [
+        "读物品归属"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-066"
+    },
+    {
+      "type": "single",
+      "stem": "This is my desk. The pencil is mine. The cap is his. The key is in the bag. 钥匙在哪里？",
+      "options": [
+        "在包里",
+        "在帽子上",
+        "在铅笔盒外的地上",
+        "在书桌上，短文没这么写"
+      ],
+      "answer": "A",
+      "analysis": "The key is in the bag。",
+      "difficulty": 3,
+      "tags": [
+        "读物品归属"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-067"
+    },
+    {
+      "type": "single",
+      "stem": "This is my desk. The pencil is mine. The cap is his. The key is in the bag. 哪一句和短文一致？",
+      "options": [
+        "The cap is mine.",
+        "The key is in the bag.",
+        "The pencil is his.",
+        "The desk is his."
+      ],
+      "answer": "B",
+      "analysis": "钥匙在包里，帽子是他的，铅笔是我的。",
+      "difficulty": 3,
+      "tags": [
+        "读物品归属"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-068"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「房间」？",
+      "options": [
+        "bed",
+        "table",
+        "chair",
+        "room"
+      ],
+      "answer": "D",
+      "analysis": "room 的意思是房间。",
+      "difficulty": 2,
+      "tags": [
+        "房间与家具"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-069"
+    },
+    {
+      "type": "single",
+      "stem": "「bed」的中文意思是哪一个？",
+      "options": [
+        "床",
+        "房间",
+        "桌子",
+        "椅子"
+      ],
+      "answer": "A",
+      "analysis": "bed 的意思是床。",
+      "difficulty": 2,
+      "tags": [
+        "房间与家具"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-070"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「桌子」的单词。",
+      "options": [
+        "room",
+        "table",
+        "bed",
+        "chair"
+      ],
+      "answer": "B",
+      "analysis": "表示桌子的单词是 table。",
+      "difficulty": 3,
+      "tags": [
+        "房间与家具"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-071"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「椅子」？",
+      "options": [
+        "room",
+        "bed",
+        "chair",
+        "table"
+      ],
+      "answer": "C",
+      "analysis": "chair 的意思是椅子。",
+      "difficulty": 3,
+      "tags": [
+        "房间与家具"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-072"
+    },
+    {
+      "type": "single",
+      "stem": "礼堂在教学楼前面。哪一句正确？",
+      "options": [
+        "The hall is in front of the building.",
+        "The hall is in the front building.",
+        "The hall are in front of the building.",
+        "The hall is front the building."
+      ],
+      "answer": "A",
+      "analysis": "在……前面用 in front of。",
+      "difficulty": 2,
+      "tags": [
+        "方位介词"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-073"
+    },
+    {
+      "type": "single",
+      "stem": "教学楼在礼堂对面。哪一句正确？",
+      "options": [
+        "The building is across to the hall.",
+        "The building is across from the hall.",
+        "The building across from the hall.",
+        "The building is across from hall the."
+      ],
+      "answer": "B",
+      "analysis": "在对面用 across from。",
+      "difficulty": 2,
+      "tags": [
+        "方位介词"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-074"
+    },
+    {
+      "type": "single",
+      "stem": "Where is the hall? 这句在问什么？",
+      "options": [
+        "礼堂是什么颜色",
+        "礼堂多少钱",
+        "礼堂在哪里",
+        "礼堂是谁的"
+      ],
+      "answer": "C",
+      "analysis": "Where 问地点。",
+      "difficulty": 3,
+      "tags": [
+        "方位介词"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-075"
+    },
+    {
+      "type": "single",
+      "stem": "餐厅在教学楼旁边。哪一句正确？",
+      "options": [
+        "The dining hall is next the building.",
+        "The dining hall next to the building.",
+        "The dining hall are next to the building.",
+        "The dining hall is next to the building."
+      ],
+      "answer": "D",
+      "analysis": "在旁边用 next to。",
+      "difficulty": 3,
+      "tags": [
+        "方位介词"
+      ],
+      "source": "教材同步 · 七年级上册 第3单元 My School",
+      "id": "english-g7-r01-七年级上册-076"
+    },
+    {
+      "type": "single",
+      "stem": "找不到书包，哪一句用来询问？",
+      "options": [
+        "What is my schoolbag?",
+        "Where is my schoolbag?",
+        "Where are my schoolbag?",
+        "Who is my schoolbag?"
+      ],
+      "answer": "B",
+      "analysis": "单数物品用 Where is。",
+      "difficulty": 2,
+      "tags": [
+        "询问位置"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-077"
+    },
+    {
+      "type": "single",
+      "stem": "书包在椅子下面，应回答什么？",
+      "options": [
+        "It are under the chair.",
+        "It is the under chair.",
+        "It is under the chair.",
+        "They is under the chair."
+      ],
+      "answer": "C",
+      "analysis": "单数用 It is under。",
+      "difficulty": 2,
+      "tags": [
+        "询问位置"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-078"
+    },
+    {
+      "type": "single",
+      "stem": "对方说 Where are my books? 书在桌子上，应回答什么？",
+      "options": [
+        "It is on the table.",
+        "They is on the table.",
+        "They are in the table.",
+        "They are on the table."
+      ],
+      "answer": "D",
+      "analysis": "books 用 they are，在桌面上用 on。",
+      "difficulty": 3,
+      "tags": [
+        "询问位置"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-079"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是在请对方看床底下？",
+      "options": [
+        "Look under the bed.",
+        "Look the bed under.",
+        "Look on name.",
+        "See you under."
+      ],
+      "answer": "A",
+      "analysis": "Look under the bed 是看床底下。",
+      "difficulty": 3,
+      "tags": [
+        "询问位置"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-080"
+    },
+    {
+      "type": "single",
+      "stem": "This is my room. The book is on the table. The bag is under the chair. 书在哪里？",
+      "options": [
+        "在椅子下面",
+        "在书包里",
+        "在桌子上",
+        "在床上"
+      ],
+      "answer": "C",
+      "analysis": "The book is on the table。",
+      "difficulty": 2,
+      "tags": [
+        "读房间描述"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-081"
+    },
+    {
+      "type": "single",
+      "stem": "This is my room. The book is on the table. The bag is under the chair. 包在哪里？",
+      "options": [
+        "在桌子上",
+        "在床上",
+        "在书里面",
+        "在椅子下面"
+      ],
+      "answer": "D",
+      "analysis": "The bag is under the chair。",
+      "difficulty": 2,
+      "tags": [
+        "读房间描述"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-082"
+    },
+    {
+      "type": "single",
+      "stem": "The keys are in the schoolbag. The schoolbag is on the bed. 钥匙在哪里？",
+      "options": [
+        "在书包里",
+        "在床底下",
+        "在桌子上",
+        "在椅子上"
+      ],
+      "answer": "A",
+      "analysis": "The keys are in the schoolbag。",
+      "difficulty": 3,
+      "tags": [
+        "读房间描述"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-083"
+    },
+    {
+      "type": "single",
+      "stem": "The keys are in the schoolbag. The schoolbag is on the bed. 哪一句和短文一致？",
+      "options": [
+        "The keys are on the bed.",
+        "The schoolbag is on the bed.",
+        "The schoolbag is under the bed.",
+        "The keys are under the chair."
+      ],
+      "answer": "B",
+      "analysis": "书包在床上，钥匙在书包里，不是直接在床上。",
+      "difficulty": 3,
+      "tags": [
+        "读房间描述"
+      ],
+      "source": "教材同步 · 七年级上册 预备单元2 Keep Tidy!",
+      "id": "english-g7-r01-七年级上册-084"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「篮球」？",
+      "options": [
+        "soccer",
+        "tennis",
+        "volleyball",
+        "basketball"
+      ],
+      "answer": "D",
+      "analysis": "basketball 的意思是篮球。",
+      "difficulty": 2,
+      "tags": [
+        "球类运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-085"
+    },
+    {
+      "type": "single",
+      "stem": "「soccer」的中文意思是哪一个？",
+      "options": [
+        "足球",
+        "篮球",
+        "网球",
+        "排球"
+      ],
+      "answer": "A",
+      "analysis": "soccer 的意思是足球。",
+      "difficulty": 2,
+      "tags": [
+        "球类运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-086"
+    },
+    {
+      "type": "single",
+      "stem": "选择表示「网球」的单词。",
+      "options": [
+        "basketball",
+        "tennis",
+        "soccer",
+        "volleyball"
+      ],
+      "answer": "B",
+      "analysis": "表示网球的单词是 tennis。",
+      "difficulty": 3,
+      "tags": [
+        "球类运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-087"
+    },
+    {
+      "type": "single",
+      "stem": "哪个单词的意思是「排球」？",
+      "options": [
+        "basketball",
+        "soccer",
+        "volleyball",
+        "tennis"
+      ],
+      "answer": "C",
+      "analysis": "volleyball 的意思是排球。",
+      "difficulty": 3,
+      "tags": [
+        "球类运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-088"
+    },
+    {
+      "type": "single",
+      "stem": "I ___ a brother. 横线处填哪一个？",
+      "options": [
+        "have",
+        "has",
+        "am",
+        "is"
+      ],
+      "answer": "A",
+      "analysis": "I 后面用 have。",
+      "difficulty": 2,
+      "tags": [
+        "have 与 has"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-089"
+    },
+    {
+      "type": "single",
+      "stem": "She ___ a red hat. 横线处填哪一个？",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "haves"
+      ],
+      "answer": "B",
+      "analysis": "She 后面用 has。",
+      "difficulty": 2,
+      "tags": [
+        "have 与 has"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-090"
+    },
+    {
+      "type": "single",
+      "stem": "They ___ two sons. 横线处填哪一个？",
+      "options": [
+        "has",
+        "haves",
+        "have",
+        "is"
+      ],
+      "answer": "C",
+      "analysis": "They 后面用 have。",
+      "difficulty": 3,
+      "tags": [
+        "have 与 has"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-091"
+    },
+    {
+      "type": "single",
+      "stem": "哪一句是正确的？",
+      "options": [
+        "He have a ping-pong bat.",
+        "He haves a ping-pong bat.",
+        "He have bat a.",
+        "He has a ping-pong bat."
+      ],
+      "answer": "D",
+      "analysis": "He 用 has。",
+      "difficulty": 3,
+      "tags": [
+        "have 与 has"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-092"
+    },
+    {
+      "type": "single",
+      "stem": "___ you play chess? 横线处填哪一个？",
+      "options": [
+        "Does",
+        "Do",
+        "Are",
+        "Is"
+      ],
+      "answer": "B",
+      "analysis": "you 用 Do。",
+      "difficulty": 2,
+      "tags": [
+        "do 与 does"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-093"
+    },
+    {
+      "type": "single",
+      "stem": "___ she have a piano? 横线处填哪一个？",
+      "options": [
+        "Do",
+        "Is",
+        "Does",
+        "Has"
+      ],
+      "answer": "C",
+      "analysis": "she 用 Does，后面动词用原形 have。",
+      "difficulty": 2,
+      "tags": [
+        "do 与 does"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-094"
+    },
+    {
+      "type": "single",
+      "stem": "他不踢足球。哪一句正确？",
+      "options": [
+        "He don't play football.",
+        "He doesn't plays football.",
+        "He not play football.",
+        "He doesn't play football."
+      ],
+      "answer": "D",
+      "analysis": "doesn't 后面用动词原形 play。",
+      "difficulty": 3,
+      "tags": [
+        "do 与 does"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-095"
+    },
+    {
+      "type": "single",
+      "stem": "Do they read every evening? 肯定简答是哪一句？",
+      "options": [
+        "Yes, they do.",
+        "Yes, they have.",
+        "Yes, they does.",
+        "Yes, they are."
+      ],
+      "answer": "A",
+      "analysis": "Do 提问用 do 回答。",
+      "difficulty": 3,
+      "tags": [
+        "do 与 does"
+      ],
+      "source": "教材同步 · 七年级上册 第2单元 We're Family!",
+      "id": "english-g7-r01-七年级上册-096"
+    },
+    {
+      "type": "single",
+      "stem": "想问对方会不会打篮球，哪一句合适？",
+      "options": [
+        "Are you play basketball?",
+        "Do you can play basketball?",
+        "Can you play basketball?",
+        "Can you plays basketball?"
+      ],
+      "answer": "C",
+      "analysis": "能力用 Can you play。",
+      "difficulty": 2,
+      "tags": [
+        "谈论社团运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-097"
+    },
+    {
+      "type": "single",
+      "stem": "对方问 Can you play tennis? 你会，应回答什么？",
+      "options": [
+        "Yes, I can to.",
+        "Yes, I am.",
+        "Yes, I does.",
+        "Yes, I can."
+      ],
+      "answer": "D",
+      "analysis": "Can you 的肯定简答是 Yes, I can。",
+      "difficulty": 2,
+      "tags": [
+        "谈论社团运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-098"
+    },
+    {
+      "type": "single",
+      "stem": "想说你想加入体育社团，哪一句合适？",
+      "options": [
+        "I want to join the sports club.",
+        "I want join the sports club.",
+        "I wants to join the sports club.",
+        "I want to joining the sports club."
+      ],
+      "answer": "A",
+      "analysis": "want to 后面用动词原形 join。",
+      "difficulty": 3,
+      "tags": [
+        "谈论社团运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-099"
+    },
+    {
+      "type": "single",
+      "stem": "Let's play soccer. 这句是在做什么？",
+      "options": [
+        "询问足球的价格",
+        "建议去踢足球",
+        "说自己没有足球",
+        "介绍一个姐姐"
+      ],
+      "answer": "B",
+      "analysis": "Let's 用来提出建议。",
+      "difficulty": 3,
+      "tags": [
+        "谈论社团运动"
+      ],
+      "source": "教材同步 · 七年级上册 第5单元 Fun Clubs",
+      "id": "english-g7-r01-七年级上册-100"
+    }
+  ]
+}
