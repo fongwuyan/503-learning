@@ -1266,6 +1266,27 @@
           "count": 50
         },
         {
+          "id": "g7-ch05",
+          "grade": "g7",
+          "title": "宋元时期",
+          "file": "g7/ch05.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch06",
+          "grade": "g7",
+          "title": "明清时期",
+          "file": "g7/ch06.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch07",
+          "grade": "g7",
+          "title": "中国古代科技与文化",
+          "file": "g7/ch07.json",
+          "count": 50
+        },
+        {
           "id": "g7-r01-七年级上册",
           "grade": "g7",
           "title": "七年级上册",
@@ -1280,6 +1301,55 @@
           "count": 80
         },
         {
+          "id": "g8-ch01",
+          "grade": "g8",
+          "title": "列强侵略与民族抗争",
+          "file": "g8/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch02",
+          "grade": "g8",
+          "title": "近代化的探索",
+          "file": "g8/ch02.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch03",
+          "grade": "g8",
+          "title": "新民主主义革命的兴起",
+          "file": "g8/ch03.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch04",
+          "grade": "g8",
+          "title": "抗日战争",
+          "file": "g8/ch04.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch05",
+          "grade": "g8",
+          "title": "人民解放战争",
+          "file": "g8/ch05.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch06",
+          "grade": "g8",
+          "title": "中华人民共和国的成立与建设",
+          "file": "g8/ch06.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch07",
+          "grade": "g8",
+          "title": "改革开放与社会主义现代化",
+          "file": "g8/ch07.json",
+          "count": 50
+        },
+        {
           "id": "g8-r03-八年级上册",
           "grade": "g8",
           "title": "八年级上册",
@@ -1292,6 +1362,13 @@
           "title": "八年级下册",
           "file": "g8/r04-八年级下册.json",
           "count": 94
+        },
+        {
+          "id": "g9-ch01",
+          "grade": "g9",
+          "title": "古代世界文明",
+          "file": "g9/ch01.json",
+          "count": 50
         },
         {
           "id": "g9-r05-九年级上册",
