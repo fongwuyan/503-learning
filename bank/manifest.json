@@ -1075,6 +1075,41 @@
           "count": 50
         },
         {
+          "id": "g9-ch16",
+          "grade": "g9",
+          "title": "气体的制取与净化",
+          "file": "g9/ch16.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch17",
+          "grade": "g9",
+          "title": "物质的检验与鉴别",
+          "file": "g9/ch17.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch18",
+          "grade": "g9",
+          "title": "图像与曲线题",
+          "file": "g9/ch18.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch19",
+          "grade": "g9",
+          "title": "化学与传统文化",
+          "file": "g9/ch19.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch20",
+          "grade": "g9",
+          "title": "综合计算与易错题",
+          "file": "g9/ch20.json",
+          "count": 50
+        },
+        {
           "id": "g9-r01-九年级上册",
           "grade": "g9",
           "title": "九年级上册",
