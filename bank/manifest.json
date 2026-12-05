@@ -1485,6 +1485,55 @@
       "desc": "成长 · 法治 · 国情 · 时政",
       "chapters": [
         {
+          "id": "g7-ch01",
+          "grade": "g7",
+          "title": "成长的节拍",
+          "file": "g7/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch02",
+          "grade": "g7",
+          "title": "友谊的天空",
+          "file": "g7/ch02.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch03",
+          "grade": "g7",
+          "title": "师长情谊",
+          "file": "g7/ch03.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch04",
+          "grade": "g7",
+          "title": "生命的思考",
+          "file": "g7/ch04.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch05",
+          "grade": "g7",
+          "title": "青春时光",
+          "file": "g7/ch05.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch06",
+          "grade": "g7",
+          "title": "做情绪情感的主人",
+          "file": "g7/ch06.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch07",
+          "grade": "g7",
+          "title": "在集体中成长",
+          "file": "g7/ch07.json",
+          "count": 50
+        },
+        {
           "id": "g7-r01-七年级上册",
           "grade": "g7",
           "title": "七年级上册",
@@ -1499,6 +1548,55 @@
           "count": 72
         },
         {
+          "id": "g8-ch01",
+          "grade": "g8",
+          "title": "走进社会生活",
+          "file": "g8/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch02",
+          "grade": "g8",
+          "title": "遵守社会规则",
+          "file": "g8/ch02.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch03",
+          "grade": "g8",
+          "title": "责任与角色同在",
+          "file": "g8/ch03.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch04",
+          "grade": "g8",
+          "title": "维护国家利益",
+          "file": "g8/ch04.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch05",
+          "grade": "g8",
+          "title": "公民基本权利",
+          "file": "g8/ch05.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch06",
+          "grade": "g8",
+          "title": "公民基本义务",
+          "file": "g8/ch06.json",
+          "count": 50
+        },
+        {
+          "id": "g8-ch07",
+          "grade": "g8",
+          "title": "崇尚法治精神",
+          "file": "g8/ch07.json",
+          "count": 50
+        },
+        {
           "id": "g8-r03-八年级上册",
           "grade": "g8",
           "title": "八年级上册",
@@ -1511,6 +1609,48 @@
           "title": "八年级下册",
           "file": "g8/r04-八年级下册.json",
           "count": 96
+        },
+        {
+          "id": "g9-ch01",
+          "grade": "g9",
+          "title": "富强与创新",
+          "file": "g9/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch02",
+          "grade": "g9",
+          "title": "民主与法治",
+          "file": "g9/ch02.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch03",
+          "grade": "g9",
+          "title": "文明与家园",
+          "file": "g9/ch03.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch04",
+          "grade": "g9",
+          "title": "和谐与梦想",
+          "file": "g9/ch04.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch05",
+          "grade": "g9",
+          "title": "我们共同的世界",
+          "file": "g9/ch05.json",
+          "count": 50
+        },
+        {
+          "id": "g9-ch06",
+          "grade": "g9",
+          "title": "走向未来的少年",
+          "file": "g9/ch06.json",
+          "count": 50
         },
         {
           "id": "h3-r01-2013",
