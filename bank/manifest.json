@@ -1238,6 +1238,34 @@
       "desc": "中国史 · 世界史 · 史料分析",
       "chapters": [
         {
+          "id": "g7-ch01",
+          "grade": "g7",
+          "title": "史前时期与夏商周",
+          "file": "g7/ch01.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch02",
+          "grade": "g7",
+          "title": "秦汉时期",
+          "file": "g7/ch02.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch03",
+          "grade": "g7",
+          "title": "三国两晋南北朝",
+          "file": "g7/ch03.json",
+          "count": 50
+        },
+        {
+          "id": "g7-ch04",
+          "grade": "g7",
+          "title": "隋唐时期",
+          "file": "g7/ch04.json",
+          "count": 50
+        },
+        {
           "id": "g7-r01-七年级上册",
           "grade": "g7",
           "title": "七年级上册",
